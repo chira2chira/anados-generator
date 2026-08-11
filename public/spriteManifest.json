@@ -25358,6 +25358,248 @@
         "/static/image/sprite/ginji/skin068/fg_ginji012_skin068.webp",
         "/static/image/sprite/ginji/skin068/fg_ginji002_skin068.webp"
       ]
+    },
+    {
+      "id": "skin074",
+      "nameJa": "光の君親衛隊長 水着",
+      "nameEn": "Captain of Team Shining Prince Swimwear",
+      "nameZh": "光之君親衛隊長 泳裝",
+      "images": [
+        "/static/image/sprite/ginji/skin074/fg_ginji001_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji003_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji005_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji006_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji007_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji009_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji008_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji011_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji014_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji010_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji004_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji013_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji012_skin074.webp",
+        "/static/image/sprite/ginji/skin074/fg_ginji002_skin074.webp"
+      ]
+    },
+    {
+      "id": "skin076",
+      "nameJa": "光の君親衛隊長 水着２",
+      "nameEn": "Captain of Team Shining Prince Swimwear 2",
+      "nameZh": "光之君親衛隊長 泳裝２",
+      "images": [
+        "/static/image/sprite/ginji/skin076/fg_ginji001_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji003_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji005_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji006_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji007_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji009_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji008_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji011_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji014_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji010_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji004_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji013_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji012_skin076.webp",
+        "/static/image/sprite/ginji/skin076/fg_ginji002_skin076.webp"
+      ]
+    },
+    {
+      "id": "skin078",
+      "nameJa": "光の君親衛隊長 水着３痛バッグ",
+      "nameEn": "Captain of Team Shining Prince Swimwear 3 - Holding Ita Bag",
+      "nameZh": "光之君親衛隊長 泳裝３拿痛包",
+      "images": [
+        "/static/image/sprite/ginji/skin078/fg_ginji001_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji003_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji005_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji006_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji007_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji009_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji008_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji011_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji014_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji010_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji004_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji013_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji012_skin078.webp",
+        "/static/image/sprite/ginji/skin078/fg_ginji002_skin078.webp"
+      ]
+    },
+    {
+      "id": "skin080",
+      "nameJa": "光の君親衛隊長 水着ペンライト持ち",
+      "nameEn": "Captain of Team Shining Prince Swimwear - Holding Light Stick",
+      "nameZh": "光之君親衛隊長 泳裝拿應援棒",
+      "images": [
+        "/static/image/sprite/ginji/skin080/fg_ginji001_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji003_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji005_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji006_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji007_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji009_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji008_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji011_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji014_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji010_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji004_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji013_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji012_skin080.webp",
+        "/static/image/sprite/ginji/skin080/fg_ginji002_skin080.webp"
+      ]
+    },
+    {
+      "id": "skin082",
+      "nameJa": "光の君親衛隊長 水着２ペンライト持ち",
+      "nameEn": "Captain of Team Shining Prince Swimwear 2 - Holding Light Stick",
+      "nameZh": "光之君親衛隊長 泳裝２拿應援棒",
+      "images": [
+        "/static/image/sprite/ginji/skin082/fg_ginji001_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji003_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji005_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji006_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji007_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji009_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji008_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji011_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji014_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji010_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji004_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji013_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji012_skin082.webp",
+        "/static/image/sprite/ginji/skin082/fg_ginji002_skin082.webp"
+      ]
+    },
+    {
+      "id": "skin084",
+      "nameJa": "光の君親衛隊長 水着３ペンライト",
+      "nameEn": "Captain of Team Shining Prince Swimwear 3 - Holding Light Stick",
+      "nameZh": "光之君親衛隊長 泳裝３拿應援棒",
+      "images": [
+        "/static/image/sprite/ginji/skin084/fg_ginji001_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji003_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji005_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji006_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji007_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji009_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji008_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji011_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji014_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji010_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji004_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji013_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji012_skin084.webp",
+        "/static/image/sprite/ginji/skin084/fg_ginji002_skin084.webp"
+      ]
+    },
+    {
+      "id": "skin086",
+      "nameJa": "光の君親衛隊長 水着痛バッグなし",
+      "nameEn": "Captain of Team Shining Prince Swimwear - No Ita Bag",
+      "nameZh": "光之君親衛隊長 泳裝没痛包",
+      "images": [
+        "/static/image/sprite/ginji/skin086/fg_ginji001_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji003_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji005_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji006_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji007_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji009_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji008_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji011_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji014_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji010_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji004_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji013_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji012_skin086.webp",
+        "/static/image/sprite/ginji/skin086/fg_ginji002_skin086.webp"
+      ]
+    },
+    {
+      "id": "skin088",
+      "nameJa": "光の君親衛隊長 水着２痛バッグなし",
+      "nameEn": "Captain of Team Shining Prince Swimwear 2 - No Ita Bag",
+      "nameZh": "光之君親衛隊長 泳裝２没痛包",
+      "images": [
+        "/static/image/sprite/ginji/skin088/fg_ginji001_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji003_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji005_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji006_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji007_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji009_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji008_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji011_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji014_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji010_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji004_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji013_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji012_skin088.webp",
+        "/static/image/sprite/ginji/skin088/fg_ginji002_skin088.webp"
+      ]
+    },
+    {
+      "id": "skin090",
+      "nameJa": "光の君親衛隊長 水着３",
+      "nameEn": "Captain of Team Shining Prince Swimwear 3",
+      "nameZh": "光之君親衛隊長 泳裝３",
+      "images": [
+        "/static/image/sprite/ginji/skin090/fg_ginji001_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji003_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji005_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji006_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji007_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji009_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji008_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji011_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji014_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji010_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji004_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji013_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji012_skin090.webp",
+        "/static/image/sprite/ginji/skin090/fg_ginji002_skin090.webp"
+      ]
+    },
+    {
+      "id": "skin092",
+      "nameJa": "光の君親衛隊長 水着３抱き枕",
+      "nameEn": "Captain of Team Shining Prince Swimwear 3 - Holding Dakimakura",
+      "nameZh": "光之君親衛隊長 泳裝３拿抱枕",
+      "images": [
+        "/static/image/sprite/ginji/skin092/fg_ginji001_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji003_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji005_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji006_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji007_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji009_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji008_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji011_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji014_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji010_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji004_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji013_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji012_skin092.webp",
+        "/static/image/sprite/ginji/skin092/fg_ginji002_skin092.webp"
+      ]
+    },
+    {
+      "id": "skin094",
+      "nameJa": "光の君親衛隊長 水着３手ぶら",
+      "nameEn": "Captain of Team Shining Prince Swimwear 3 - Empty-Handed",
+      "nameZh": "光之君親衛隊長 泳裝３空手",
+      "images": [
+        "/static/image/sprite/ginji/skin094/fg_ginji001_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji003_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji005_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji006_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji007_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji009_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji008_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji011_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji014_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji010_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji004_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji013_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji012_skin094.webp",
+        "/static/image/sprite/ginji/skin094/fg_ginji002_skin094.webp"
+      ]
     }
   ],
   "6131": [

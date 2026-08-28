@@ -3373,6 +3373,24 @@
         "fg_balista011_skin054.webp",
         "fg_balista010_skin054.webp"
       ]
+    },
+    "skin064": {
+      "ja": "暗闇堕ちの傭兵 水着",
+      "en": "Mercenary Fallen into Darkness Swimwear",
+      "files": [
+        "fg_bolt001_skin064.webp",
+        "fg_bolt002_skin064.webp",
+        "fg_bolt003_skin064.webp",
+        "fg_bolt004_skin064.webp",
+        "fg_bolt005_skin064.webp",
+        "fg_bolt007_skin064.webp",
+        "fg_bolt006_skin064.webp",
+        "fg_bolt009_skin064.webp",
+        "fg_bolt012_skin064.webp",
+        "fg_bolt008_skin064.webp",
+        "fg_bolt011_skin064.webp",
+        "fg_bolt010_skin064.webp"
+      ]
     }
   },
   "billfordcrew_bonvoy": {
@@ -5605,6 +5623,25 @@
         "fg_dward013_skin006.webp",
         "fg_dward014_skin006.webp"
       ]
+    },
+    "skin050": {
+      "ja": "トロピカルスター",
+      "en": "Tropical Star",
+      "files": [
+        "fg_dward004_skin050.webp",
+        "fg_dward001_skin050.webp",
+        "fg_dward002_skin050.webp",
+        "fg_dward003_skin050.webp",
+        "fg_dward006_skin050.webp",
+        "fg_dward005_skin050.webp",
+        "fg_dward007_skin050.webp",
+        "fg_dward012_skin050.webp",
+        "fg_dward008_skin050.webp",
+        "fg_dward010_skin050.webp",
+        "fg_dward011_skin050.webp",
+        "fg_dward013_skin050.webp",
+        "fg_dward014_skin050.webp"
+      ]
     }
   },
   "dyne": {
@@ -6360,6 +6397,188 @@
         "fg_eternion004_skin005.webp",
         "fg_eternion007_skin005.webp",
         "fg_eternion009_skin005.webp"
+      ]
+    }
+  },
+  "fafnir": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_fafnir001_skin001.webp",
+        "fg_fafnir002_skin001.webp",
+        "fg_fafnir003_skin001.webp",
+        "fg_fafnir004_skin001.webp",
+        "fg_fafnir005_skin001.webp",
+        "fg_fafnir007_skin001.webp",
+        "fg_fafnir006_skin001.webp",
+        "fg_fafnir009_skin001.webp",
+        "fg_fafnir012_skin001.webp",
+        "fg_fafnir008_skin001.webp",
+        "fg_fafnir011_skin001.webp",
+        "fg_fafnir010_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "眼鏡なし",
+      "en": "No Glasses",
+      "files": [
+        "fg_fafnir001_skin002.webp",
+        "fg_fafnir002_skin002.webp",
+        "fg_fafnir003_skin002.webp",
+        "fg_fafnir004_skin002.webp",
+        "fg_fafnir005_skin002.webp",
+        "fg_fafnir007_skin002.webp",
+        "fg_fafnir006_skin002.webp",
+        "fg_fafnir009_skin002.webp",
+        "fg_fafnir012_skin002.webp",
+        "fg_fafnir008_skin002.webp",
+        "fg_fafnir011_skin002.webp",
+        "fg_fafnir010_skin002.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "アクセサリーなし",
+      "en": "No Chains",
+      "files": [
+        "fg_fafnir001_skin003.webp",
+        "fg_fafnir002_skin003.webp",
+        "fg_fafnir003_skin003.webp",
+        "fg_fafnir004_skin003.webp",
+        "fg_fafnir005_skin003.webp",
+        "fg_fafnir007_skin003.webp",
+        "fg_fafnir006_skin003.webp",
+        "fg_fafnir009_skin003.webp",
+        "fg_fafnir012_skin003.webp",
+        "fg_fafnir008_skin003.webp",
+        "fg_fafnir011_skin003.webp",
+        "fg_fafnir010_skin003.webp"
+      ]
+    },
+    "skin004": {
+      "ja": "眼鏡なしアクセサリーなし",
+      "en": "No Chains & No Glasses",
+      "files": [
+        "fg_fafnir001_skin004.webp",
+        "fg_fafnir002_skin004.webp",
+        "fg_fafnir003_skin004.webp",
+        "fg_fafnir004_skin004.webp",
+        "fg_fafnir005_skin004.webp",
+        "fg_fafnir007_skin004.webp",
+        "fg_fafnir006_skin004.webp",
+        "fg_fafnir009_skin004.webp",
+        "fg_fafnir012_skin004.webp",
+        "fg_fafnir008_skin004.webp",
+        "fg_fafnir011_skin004.webp",
+        "fg_fafnir010_skin004.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_fafnir001_skin005.webp",
+        "fg_fafnir002_skin005.webp",
+        "fg_fafnir003_skin005.webp",
+        "fg_fafnir004_skin005.webp",
+        "fg_fafnir005_skin005.webp",
+        "fg_fafnir007_skin005.webp",
+        "fg_fafnir006_skin005.webp",
+        "fg_fafnir009_skin005.webp",
+        "fg_fafnir012_skin005.webp",
+        "fg_fafnir008_skin005.webp",
+        "fg_fafnir011_skin005.webp",
+        "fg_fafnir010_skin005.webp"
+      ]
+    },
+    "skin006": {
+      "ja": "水着シャツなし",
+      "en": "Swimwear - Shirtless",
+      "files": [
+        "fg_fafnir001_skin006.webp",
+        "fg_fafnir002_skin006.webp",
+        "fg_fafnir003_skin006.webp",
+        "fg_fafnir004_skin006.webp",
+        "fg_fafnir005_skin006.webp",
+        "fg_fafnir007_skin006.webp",
+        "fg_fafnir006_skin006.webp",
+        "fg_fafnir009_skin006.webp",
+        "fg_fafnir012_skin006.webp",
+        "fg_fafnir008_skin006.webp",
+        "fg_fafnir011_skin006.webp",
+        "fg_fafnir010_skin006.webp"
+      ]
+    },
+    "skin007": {
+      "ja": "水着アクセサリーなし",
+      "en": "Swimwear - No Chains",
+      "files": [
+        "fg_fafnir001_skin007.webp",
+        "fg_fafnir002_skin007.webp",
+        "fg_fafnir003_skin007.webp",
+        "fg_fafnir004_skin007.webp",
+        "fg_fafnir005_skin007.webp",
+        "fg_fafnir007_skin007.webp",
+        "fg_fafnir006_skin007.webp",
+        "fg_fafnir009_skin007.webp",
+        "fg_fafnir012_skin007.webp",
+        "fg_fafnir008_skin007.webp",
+        "fg_fafnir011_skin007.webp",
+        "fg_fafnir010_skin007.webp"
+      ]
+    },
+    "skin008": {
+      "ja": "水着シャツなしアクセサリーなし",
+      "en": "Swimwear - Shirtless & No Chains",
+      "files": [
+        "fg_fafnir001_skin008.webp",
+        "fg_fafnir002_skin008.webp",
+        "fg_fafnir003_skin008.webp",
+        "fg_fafnir004_skin008.webp",
+        "fg_fafnir005_skin008.webp",
+        "fg_fafnir007_skin008.webp",
+        "fg_fafnir006_skin008.webp",
+        "fg_fafnir009_skin008.webp",
+        "fg_fafnir012_skin008.webp",
+        "fg_fafnir008_skin008.webp",
+        "fg_fafnir011_skin008.webp",
+        "fg_fafnir010_skin008.webp"
+      ]
+    },
+    "skin009": {
+      "ja": "水着飾りなし",
+      "en": "Swimwear - No Accessories",
+      "files": [
+        "fg_fafnir001_skin009.webp",
+        "fg_fafnir002_skin009.webp",
+        "fg_fafnir003_skin009.webp",
+        "fg_fafnir004_skin009.webp",
+        "fg_fafnir005_skin009.webp",
+        "fg_fafnir007_skin009.webp",
+        "fg_fafnir006_skin009.webp",
+        "fg_fafnir009_skin009.webp",
+        "fg_fafnir012_skin009.webp",
+        "fg_fafnir008_skin009.webp",
+        "fg_fafnir011_skin009.webp",
+        "fg_fafnir010_skin009.webp"
+      ]
+    },
+    "skin010": {
+      "ja": "水着シャツなし飾りなし",
+      "en": "Swimwear - Shirtless & No Accessories",
+      "files": [
+        "fg_fafnir001_skin010.webp",
+        "fg_fafnir002_skin010.webp",
+        "fg_fafnir003_skin010.webp",
+        "fg_fafnir004_skin010.webp",
+        "fg_fafnir005_skin010.webp",
+        "fg_fafnir007_skin010.webp",
+        "fg_fafnir006_skin010.webp",
+        "fg_fafnir009_skin010.webp",
+        "fg_fafnir012_skin010.webp",
+        "fg_fafnir008_skin010.webp",
+        "fg_fafnir011_skin010.webp",
+        "fg_fafnir010_skin010.webp"
       ]
     }
   },
@@ -11605,6 +11824,42 @@
         "fg_archaeologist008_skin001.webp",
         "fg_archaeologist011_skin001.webp",
         "fg_archaeologist010_skin001.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_archaeologist001_skin005.webp",
+        "fg_archaeologist002_skin005.webp",
+        "fg_archaeologist003_skin005.webp",
+        "fg_archaeologist004_skin005.webp",
+        "fg_archaeologist005_skin005.webp",
+        "fg_archaeologist007_skin005.webp",
+        "fg_archaeologist006_skin005.webp",
+        "fg_archaeologist009_skin005.webp",
+        "fg_archaeologist012_skin005.webp",
+        "fg_archaeologist008_skin005.webp",
+        "fg_archaeologist011_skin005.webp",
+        "fg_archaeologist010_skin005.webp"
+      ]
+    },
+    "skin007": {
+      "ja": "水着ボンベなし",
+      "en": "Swimwear - No Air Tank",
+      "files": [
+        "fg_archaeologist001_skin007.webp",
+        "fg_archaeologist002_skin007.webp",
+        "fg_archaeologist003_skin007.webp",
+        "fg_archaeologist004_skin007.webp",
+        "fg_archaeologist005_skin007.webp",
+        "fg_archaeologist007_skin007.webp",
+        "fg_archaeologist006_skin007.webp",
+        "fg_archaeologist009_skin007.webp",
+        "fg_archaeologist012_skin007.webp",
+        "fg_archaeologist008_skin007.webp",
+        "fg_archaeologist011_skin007.webp",
+        "fg_archaeologist010_skin007.webp"
       ]
     }
   },
@@ -21612,6 +21867,158 @@
         "fg_tsukimaru009_skin015.webp",
         "fg_tsukimaru016_skin015.webp",
         "fg_tsukimaru017_skin015.webp"
+      ]
+    }
+  },
+  "bigtough": {
+    "skin001": {
+      "ja": "ちょっと大きくなった",
+      "en": "Tad Bigger",
+      "files": [
+        "fg_bigtough001_skin001.webp",
+        "fg_bigtough002_skin001.webp",
+        "fg_bigtough003_skin001.webp",
+        "fg_bigtough004_skin001.webp",
+        "fg_bigtough005_skin001.webp",
+        "fg_bigtough009_skin001.webp",
+        "fg_bigtough007_skin001.webp",
+        "fg_bigtough023_skin001.webp",
+        "fg_bigtough015_skin001.webp",
+        "fg_bigtough013_skin001.webp",
+        "fg_bigtough024_skin001.webp",
+        "fg_bigtough011_skin001.webp",
+        "fg_bigtough022_skin001.webp",
+        "fg_bigtough021_skin001.webp",
+        "fg_bigtough012_skin001.webp",
+        "fg_bigtough010_skin001.webp",
+        "fg_bigtough006_skin001.webp",
+        "fg_bigtough008_skin001.webp",
+        "fg_bigtough016_skin001.webp",
+        "fg_bigtough020_skin001.webp",
+        "fg_bigtough019_skin001.webp",
+        "fg_bigtough014_skin001.webp",
+        "fg_bigtough017_skin001.webp",
+        "fg_bigtough018_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "ちょっと大きくなった フードなし",
+      "en": "Tad Bigger No Hood",
+      "files": [
+        "fg_bigtough001_skin002.webp",
+        "fg_bigtough002_skin002.webp",
+        "fg_bigtough003_skin002.webp",
+        "fg_bigtough004_skin002.webp",
+        "fg_bigtough005_skin002.webp",
+        "fg_bigtough009_skin002.webp",
+        "fg_bigtough007_skin002.webp",
+        "fg_bigtough023_skin002.webp",
+        "fg_bigtough015_skin002.webp",
+        "fg_bigtough013_skin002.webp",
+        "fg_bigtough024_skin002.webp",
+        "fg_bigtough011_skin002.webp",
+        "fg_bigtough022_skin002.webp",
+        "fg_bigtough021_skin002.webp",
+        "fg_bigtough012_skin002.webp",
+        "fg_bigtough010_skin002.webp",
+        "fg_bigtough006_skin002.webp",
+        "fg_bigtough008_skin002.webp",
+        "fg_bigtough016_skin002.webp",
+        "fg_bigtough020_skin002.webp",
+        "fg_bigtough019_skin002.webp",
+        "fg_bigtough014_skin002.webp",
+        "fg_bigtough017_skin002.webp",
+        "fg_bigtough018_skin002.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "ちょっと大きくなった 私服",
+      "en": "Tad Bigger Casual Outfit",
+      "files": [
+        "fg_bigtough001_skin003.webp",
+        "fg_bigtough002_skin003.webp",
+        "fg_bigtough003_skin003.webp",
+        "fg_bigtough004_skin003.webp",
+        "fg_bigtough005_skin003.webp",
+        "fg_bigtough009_skin003.webp",
+        "fg_bigtough007_skin003.webp",
+        "fg_bigtough023_skin003.webp",
+        "fg_bigtough015_skin003.webp",
+        "fg_bigtough013_skin003.webp",
+        "fg_bigtough024_skin003.webp",
+        "fg_bigtough011_skin003.webp",
+        "fg_bigtough022_skin003.webp",
+        "fg_bigtough021_skin003.webp",
+        "fg_bigtough012_skin003.webp",
+        "fg_bigtough010_skin003.webp",
+        "fg_bigtough006_skin003.webp",
+        "fg_bigtough008_skin003.webp",
+        "fg_bigtough016_skin003.webp",
+        "fg_bigtough020_skin003.webp",
+        "fg_bigtough019_skin003.webp",
+        "fg_bigtough014_skin003.webp",
+        "fg_bigtough017_skin003.webp",
+        "fg_bigtough018_skin003.webp"
+      ]
+    },
+    "skin004": {
+      "ja": "ちょっと大きくなった 私服装備なし",
+      "en": "Tad Bigger Casual Outfit - No Equipment",
+      "files": [
+        "fg_bigtough001_skin004.webp",
+        "fg_bigtough002_skin004.webp",
+        "fg_bigtough003_skin004.webp",
+        "fg_bigtough004_skin004.webp",
+        "fg_bigtough005_skin004.webp",
+        "fg_bigtough009_skin004.webp",
+        "fg_bigtough007_skin004.webp",
+        "fg_bigtough023_skin004.webp",
+        "fg_bigtough015_skin004.webp",
+        "fg_bigtough013_skin004.webp",
+        "fg_bigtough024_skin004.webp",
+        "fg_bigtough011_skin004.webp",
+        "fg_bigtough022_skin004.webp",
+        "fg_bigtough021_skin004.webp",
+        "fg_bigtough012_skin004.webp",
+        "fg_bigtough010_skin004.webp",
+        "fg_bigtough006_skin004.webp",
+        "fg_bigtough008_skin004.webp",
+        "fg_bigtough016_skin004.webp",
+        "fg_bigtough020_skin004.webp",
+        "fg_bigtough019_skin004.webp",
+        "fg_bigtough014_skin004.webp",
+        "fg_bigtough017_skin004.webp",
+        "fg_bigtough018_skin004.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "ちょっと大きくなった 水着",
+      "en": "Tad Bigger Swimwear",
+      "files": [
+        "fg_bigtough001_skin005.webp",
+        "fg_bigtough002_skin005.webp",
+        "fg_bigtough003_skin005.webp",
+        "fg_bigtough004_skin005.webp",
+        "fg_bigtough005_skin005.webp",
+        "fg_bigtough009_skin005.webp",
+        "fg_bigtough007_skin005.webp",
+        "fg_bigtough023_skin005.webp",
+        "fg_bigtough015_skin005.webp",
+        "fg_bigtough013_skin005.webp",
+        "fg_bigtough024_skin005.webp",
+        "fg_bigtough011_skin005.webp",
+        "fg_bigtough022_skin005.webp",
+        "fg_bigtough021_skin005.webp",
+        "fg_bigtough012_skin005.webp",
+        "fg_bigtough010_skin005.webp",
+        "fg_bigtough006_skin005.webp",
+        "fg_bigtough008_skin005.webp",
+        "fg_bigtough016_skin005.webp",
+        "fg_bigtough020_skin005.webp",
+        "fg_bigtough019_skin005.webp",
+        "fg_bigtough014_skin005.webp",
+        "fg_bigtough017_skin005.webp",
+        "fg_bigtough018_skin005.webp"
       ]
     }
   },

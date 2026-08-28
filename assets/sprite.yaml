@@ -274,6 +274,10 @@
   sortIndex: e
   nameJa: エターニオン
   nameEn: Eternion
+- id: fafnir
+  sortIndex: f
+  nameJa: ファフニル
+  nameEn: Fafnir
 - id: fager
   sortIndex: f
   nameJa: ファガー
@@ -882,6 +886,10 @@
   sortIndex: t
   nameJa: ツキマル
   nameEn: Tsukimaru
+- id: bigtough
+  sortIndex: t
+  nameJa: タフ
+  nameEn: Tuff
 - id: youngtraveler
   sortIndex: u
   nameJa: 不運な冒険者

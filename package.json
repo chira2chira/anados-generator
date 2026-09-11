@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "build:sprite-names": "node scripts/buildSpriteNames.js"
+    "build:sprite-names": "node scripts/buildSpriteNames.js",
+    "build:sprite-files": "node scripts/buildSpriteFiles.js"
   },
   "dependencies": {
     "@blueprintjs/core": "^5.3.1",

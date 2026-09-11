@@ -5,6 +5,7 @@ import Konva from "konva";
 import useThrottle from "@/hooks/useThrottle";
 import { addAdditionalImage } from "@/utils/talkCanvasUtil";
 import type { SpriteInfo } from "@/utils/loadSprite";
+import { SPRITE_BASE_URL } from "@/utils/env";
 import { css } from "@emotion/react";
 import ImageControll from "../ImageControll";
 
@@ -73,7 +74,7 @@ function SpriteAdd(props: {
       const oldScale = imageRef.current?.scale();
       const image = await addAdditionalImage(
         layer,
-        `/static/image/sprite/${spriteId}/${filePath}`,
+        `${SPRITE_BASE_URL}/${spriteId}/${filePath}`,
         getAnchorColor(uniqueId),
         handleTransform
       );

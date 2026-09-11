@@ -156,6 +156,10 @@ export function addAdditionalImage(
   const scaleY = applyScaleYFunc(layer);
   return new Promise((resolve) => {
     const img = new Image();
+    // 立ち絵は外部オリジン (R2) から読み込むため、CORS 付きで取得しないと canvas が
+    // tainted になり stage.toDataURL() (画像ダウンロード) が SecurityError で失敗する。
+    // 同一オリジンや data URL (ImageAdd のアップロード画像) に付けても影響はない。
+    img.crossOrigin = "anonymous";
     img.src = charImage;
 
     img.onload = () => {

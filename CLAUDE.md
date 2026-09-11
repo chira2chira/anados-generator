@@ -20,6 +20,7 @@
 assets/
   sprite.yaml             # キャラID/表示名/sortIndexのマスター (リポ管理)
   spriteNames.json        # buildSpriteNames.js で生成する skin 表示名 (リポ管理)
+  spriteFiles.json        # buildSpriteFiles.js で生成する立ち絵画像のファイル一覧 (リポ管理)
   data/                   # マスターデータJSON置き場 (.gitignore 済)
     .gitkeep              # ディレクトリ存続用
 
@@ -27,7 +28,8 @@ public/
   spriteManifest.json     # buildSpriteNames.js で生成する unit_id ベースの立ち絵 manifest
                           # (リポ管理 / 外部から直接 fetch される静的配信ファイル)
   static/image/sprite/<spriteId>/<skinFolder>/fg_***.webp
-                          # 立ち絵画像 (リポに大量にコミットされている)
+                          # 立ち絵画像 (リポにコミット / ~2.1GB)。GitHub Actions で
+                          # Cloudflare R2 に同期し、本番は R2 から配信する
   locales/{ja,en}/common.json  # next-i18next 翻訳
 
 src/
@@ -51,15 +53,22 @@ src/
     useThrottle.ts
     usePageView.ts
   utils/
-    loadSprite.ts         # サーバ側で sprite.yaml + spriteNames.json + 画像ディレクトリを集約
+    loadSprite.ts         # サーバ側で sprite.yaml + spriteNames.json + spriteFiles.json を集約
     spriteManifest.ts     # spriteManifest.json を静的 import し getSkins/getImages を提供 (API 用)
     apiCors.ts            # API ルート共通の CORS / OPTIONS ハンドリング
     talkCanvasUtil.ts     # Konva 描画ユーティリティ (会話ウィンドウ / スチル / エリア名 / ルビ)
-    gtag.ts env.ts
+    env.ts                # SPRITE_BASE_URL (立ち絵の配信元) など
+    gtag.ts
   styles/
 
 scripts/
   buildSpriteNames.js     # 巨大マスター → spriteNames.json + spriteManifest.json 生成 (手動実行)
+  buildSpriteFiles.js     # 画像ディレクトリ → spriteFiles.json 生成 (sprite 追加時に必ず実行)
+
+.github/workflows/
+  sync-r2.yml             # master push で立ち絵画像を R2 に同期 + spriteFiles.json の更新漏れチェック
+
+.env.production           # NEXT_PUBLIC_SPRITE_BASE_URL (本番の立ち絵配信元 = R2) (リポ管理)
 ```
 
 ## データフロー (重要)
@@ -69,10 +78,30 @@ scripts/
    - `<br>` タグは空白に正規化。マッチしない skin はログに warn を出し JSON から除外 (= アプリ側で連番フォールバック)。
    - **表情ソート**: `UAnadosCharacter.Pattern` (各ファイルの表情名) と `master_galleries.expression_list` (スペース区切りの表情順リスト) を組み合わせ、各スキンの画像ファイルをゲーム内と同じ順にソートしてから JSON に書き出す。Pattern が expression_list に存在しない場合はファイル名順で末尾に置く。
    - `spriteNames.json` は `spriteId → { skinFolder → { ja, en, files[] } }` 構造。`files` はソート済みファイル名リスト。
-   - `public/spriteManifest.json` は `unit_id → [{ id, nameJa, nameEn, nameZh, images[] }]` 構造。`images` も expression_list 順でソート済み。**unit_id は skin 単位で紐付く**ため、1 sprite フォルダ内の skin が複数 unit_id に分かれたり、1 unit_id が複数 sprite フォルダにまたがる (多対多)。同一 unit_id 内で skin フォルダ名が衝突する場合は 2 件目以降の id に `_<spriteId>` を付与して一意化する (warn 出力)。各 unit_id 内の skin 配列は `master_galleries.sort_no` (ゲーム内の skin 表示順) で並べる (同値は追加順 = sprite.yaml 順 → フォルダ名順)。
-2. `src/utils/loadSprite.ts` の `loadSprites()` がサーバ側 (getStaticProps) で `sprite.yaml` を読み、各 sprite の skin フォルダ列挙 + `spriteNames.json` の名前・ファイル順を付与して `SpriteInfo[]` を返す。`spriteNames.json` に `files` が存在する skin はその順序を使い、ない場合はファイルシステム列挙順にフォールバック。
+   - `public/spriteManifest.json` は `unit_id → [{ id, nameJa, nameEn, nameZh, images[] }]` 構造。`images` も expression_list 順でソート済みで、`.env.production` の `NEXT_PUBLIC_SPRITE_BASE_URL` を前置した R2 の絶対 URL (`@next/env` の `loadEnvConfig` で読む)。**unit_id は skin 単位で紐付く**ため、1 sprite フォルダ内の skin が複数 unit_id に分かれたり、1 unit_id が複数 sprite フォルダにまたがる (多対多)。同一 unit_id 内で skin フォルダ名が衝突する場合は 2 件目以降の id に `_<spriteId>` を付与して一意化する (warn 出力)。各 unit_id 内の skin 配列は `master_galleries.sort_no` (ゲーム内の skin 表示順) で並べる (同値は追加順 = sprite.yaml 順 → フォルダ名順)。
+2. `src/utils/loadSprite.ts` の `loadSprites()` がサーバ側 (getStaticProps) で `sprite.yaml` を読み、`spriteFiles.json` (画像ディレクトリの一覧) から skin / ファイルを取り出し、`spriteNames.json` の名前・ファイル順を付与して `SpriteInfo[]` を返す。`spriteNames.json` に `files` が存在する skin はその順序を使い、ない場合は `spriteFiles.json` の並び (ファイル名順) にフォールバック。
+   - **画像ディレクトリを fs 列挙しないこと**。本番ビルドには画像が含まれない前提 (R2 配信)。また fs 列挙すると @vercel/nft が画像全体をサーバ関数に同梱し serverless function のサイズ上限を超える (過去は `outputFileTracingExcludes` で回避していたが、`spriteFiles.json` 化で不要になり削除した)。
+   - `spriteFiles.json` は `scripts/buildSpriteFiles.js` が生成。readdir の列挙順は OS 依存のため明示的に `sort()` している。
    - `getStaticProps` の戻り値は JSON シリアライズされるため、`nameJa`/`nameEn` は値があるときだけスプレッドで付ける (`undefined` 不可)。
-3. ブラウザ側の `SpriteAdd` が `i18n.language` に応じて `nameJa` / `nameEn` を表示。未設定 skin は `t("ui.text.spriteSkin") + paddingZero(...)` で連番フォールバック。
+3. ブラウザ側の `SpriteAdd` が `i18n.language` に応じて `nameJa` / `nameEn` を表示。未設定 skin は `t("ui.text.spriteSkin") + paddingZero(...)` で連番フォールバック。画像 URL は `SPRITE_BASE_URL` (`src/utils/env.ts`) + `/<spriteId>/<file>`。
+
+## 立ち絵画像の配信 (Cloudflare R2)
+
+立ち絵画像 (~2.1GB) を Vercel のデプロイに含めると 1 デプロイで数 GB の Deployment Storage (Plan 上限 10GB) を消費するため、Cloudflare R2 から配信する。
+
+- バケット `anados-sprites` / カスタムドメイン `https://sprites.you-kai.net`。オブジェクトキーは `public/static/image/sprite/` 以下のパスそのまま (`<spriteId>/<skinFolder>/fg_***.webp`)。
+- 同期: `.github/workflows/sync-r2.yml` が master への push (画像 / spriteFiles.json 変更時) で `aws s3 sync` を実行。手動実行 (workflow_dispatch) も可。GitHub Secrets `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` が必要。アプリ (Vercel) と画像 (R2) の反映には数分の時差がある (許容済み)。
+  - `--size-only` 必須。checkout でファイルの mtime が更新されるため、デフォルト判定だと毎回全件再アップロードになる。
+  - `--delete` なし。既存ファイルは上書きせず追加のみの運用 (sync 時にオブジェクトへ Cache-Control `max-age=31536000, immutable` を付与しているため)。
+  - 同 workflow の `check-sprite-files` ジョブが `spriteFiles.json` の更新漏れを検出して失敗する。
+- 配信元は `NEXT_PUBLIC_SPRITE_BASE_URL` (`.env.production`) で切り替え。未設定の `yarn dev` では `/static/image/sprite` (public/) から配信されるので、push 前に新規 sprite をローカル確認できる。`yarn build` / `yarn start` は R2 を参照する。
+- **CORS 必須**: 立ち絵は `stage.toDataURL()` で合成画像にするため、`addAdditionalImage` (`talkCanvasUtil.ts`) で `crossOrigin = "anonymous"` を付けて読み込む。レスポンスに `Access-Control-Allow-Origin` がないと画像の読み込み自体が失敗する。
+  - R2 バケットの CORS ポリシーで `AllowedOrigins: ["*"]` / `AllowedMethods: ["GET", "HEAD"]` を許可する。公開画像なので全許可で問題ない。Vercel の Preview URL はデプロイごとにサブドメインが変わるため、個別指定だと Preview で立ち絵が出ない。
+  - Cloudflare の CDN キャッシュはキャッシュキーに `Origin` ヘッダーを含むため、Origin なしのリクエスト (直リンク / you-kai.net の `<img>`) でキャッシュされたレスポンスが CORS リクエストに返ることはない。実測済み: Origin なしで `HIT` している URL に Origin 付きで GET すると `MISS` になり、`Access-Control-Allow-Origin: *` 付きの別エントリとしてキャッシュされる (Origin の値ごとに別エントリ)。
+  - キャッシュの確認は GET で行うこと (`curl -s -o /dev/null -D - <URL>`)。`curl -I` (HEAD) ではキャッシュに乗らず `cf-cache-status: DYNAMIC` と表示される。
+  - ただし R2 は `Vary: Origin` を返さないため、**ブラウザの HTTP キャッシュ**では同一ページ内で同じ URL を `crossOrigin` あり / なしで混在して読むと CORS エラーになりうる。立ち絵を読み込む箇所には必ず `crossOrigin = "anonymous"` を付けること。
+  - Transform Rule で `Access-Control-Allow-Origin` を付与する方式は使えない (Cloudflare が `'set' is not a valid value for operation because it cannot be used on header 'Access-Control-Allow-Origin'` で拒否する)。
+- (移行中) 検証後に `.vercelignore` で `public/static/image/sprite` をデプロイから除外する。ビルド時に画像ファイルそのものが必要な処理を追加しないこと。
 
 ## 立ち絵データの外部公開
 
@@ -80,7 +109,7 @@ scripts/
 
 ### 静的 JSON 配信 (推奨)
 
-`GET https://anados-generator.vercel.app/spriteManifest.json` で manifest 全体 (`unit_id → skin[]`、画像パス込み) をそのまま取得する。`src/middleware.ts` で `Cache-Control: public, max-age=28800` (8 時間) と CORS 全許可を付与済み。
+`GET https://anados-generator.vercel.app/spriteManifest.json` で manifest 全体 (`unit_id → skin[]`、R2 の画像絶対 URL 込み) をそのまま取得する。you-kai.net 側は相対パス / 絶対 URL のどちらでも表示できるよう対応済み。`src/middleware.ts` で `Cache-Control: public, max-age=28800` (8 時間) と CORS 全許可を付与済み。
 
 - 全部入りで生 1.3MB だが gzip 92KB / brotli 46KB。ブラウザキャッシュが効くので実質 8 時間に 1 リクエスト。
 - API 版の 2 エンドポイント (skin 一覧 → 画像一覧) を 1 リクエストに畳める。
@@ -91,10 +120,10 @@ scripts/
 `src/pages/api/sprites/**`。`public/spriteManifest.json` を静的 import して返すだけのステートレスな実装。CORS は全許可 (`Access-Control-Allow-Origin: *`)。**you-kai.net が静的 JSON 方式に移行完了したら削除してよい** (現状これが唯一の利用者)。
 
 - `GET /api/sprites/<unit_id>` → `{ "skins": [{ "id", "nameJa", "nameEn", "nameZh" }] }`。該当 unit_id なしでも `200 { "skins": [] }`。
-- `GET /api/sprites/<unit_id>/<skin_id>` → `{ "images": ["/static/image/sprite/<spriteId>/<skinFolder>/fg_***.webp"] }`。unit_id / skin_id が見つからなければ `404`。
+- `GET /api/sprites/<unit_id>/<skin_id>` → `{ "images": ["https://sprites.you-kai.net/<spriteId>/<skinFolder>/fg_***.webp"] }`。unit_id / skin_id が見つからなければ `404`。
 
 実装メモ:
-- Vercel の serverless 関数は `public/` をランタイム fs 列挙できない (トレース外) ため、ビルド時に確定させた `public/spriteManifest.json` を `src/utils/spriteManifest.ts` で静的 import する (静的 import は webpack バンドルに取り込まれるので `outputFileTracingExcludes` の影響を受けない)。よって **`public/spriteManifest.json` は必ずコミットしておく** (未コミットだとビルド失敗)。
+- Vercel の serverless 関数は `public/` をランタイム fs 列挙できない (トレース外) ため、ビルド時に確定させた `public/spriteManifest.json` を `src/utils/spriteManifest.ts` で静的 import する (静的 import は webpack バンドルに取り込まれる)。よって **`public/spriteManifest.json` は必ずコミットしておく** (未コミットだとビルド失敗)。
 - skin 名の言語: `nameJa`=title_jp / `nameEn`=title_en / `nameZh`=title_tw。
 
 ## よく使うコマンド
@@ -105,14 +134,17 @@ yarn build                # 本番ビルド
 yarn start                # 本番ビルド起動
 yarn lint                 # next lint
 yarn build:sprite-names   # assets/data/* から assets/spriteNames.json + public/spriteManifest.json を再生成
+yarn build:sprite-files   # public/static/image/sprite の一覧から assets/spriteFiles.json を再生成
 ```
 
 ## 新しい sprite を追加するときの流れ
 
 1. `public/static/image/sprite/<spriteId>/<skinFolder>/fg_***.webp` を配置。
 2. `assets/sprite.yaml` に `id` / `sortIndex` / `nameJa` / `nameEn` を追記。
-3. (skin 名をマスターから反映 / 外部配信に反映したい場合) `assets/data/` を最新化し、`yarn build:sprite-names` を実行して `assets/spriteNames.json` と `public/spriteManifest.json` を更新。
-4. `yarn dev` で動作確認。
+3. `yarn build:sprite-files` を実行して `assets/spriteFiles.json` を更新 (**必須**。忘れるとアプリに新 sprite が出ない。GitHub Actions の `check-sprite-files` ジョブが失敗して気付ける)。
+4. (skin 名をマスターから反映 / 外部配信に反映したい場合) `assets/data/` を最新化し、`yarn build:sprite-names` を実行して `assets/spriteNames.json` と `public/spriteManifest.json` を更新。
+5. `yarn dev` で動作確認 (ローカルは public/ から配信)。
+6. master に push → Vercel がアプリを、GitHub Actions が画像を R2 に反映する。
 
 ## 注意点
 
@@ -123,7 +155,6 @@ yarn build:sprite-names   # assets/data/* から assets/spriteNames.json + publi
   - **`next.config.js` の `headers()` も `vercel.json` の `headers` も public/ 配下の静的ファイルには適用されない**。どちらも実際に Vercel にデプロイして `Cache-Control: public, max-age=0, must-revalidate` のまま変わらないことを確認済み (`routes-manifest.json` には headers が出力されているのに効かない)。静的アセット配信がルーティング層より手前で Cache-Control を確定させるため。**この 2 つで再挑戦しないこと。**
   - middleware はレスポンス生成後にヘッダーを差し替えられるため唯一効く経路。`matcher` で `/static/image/sprite/:path*` と `/spriteManifest.json` に限定しており、ページ (i18n locale prefix 付き) や `/_next/static` には影響しない。
   - middleware は `next start` でローカル検証できる (`curl -I http://localhost:3000/spriteManifest.json`)。
-  - 立ち絵画像は `max-age=31536000, immutable`。**既存ファイルを上書きせず追加のみ**という運用が前提。同名ファイルの差し替えをする場合はこの設定を見直すこと。
+  - 立ち絵画像は `max-age=31536000, immutable`。**既存ファイルを上書きせず追加のみ**という運用が前提。同名ファイルの差し替えをする場合はこの設定を見直すこと。本番の立ち絵は R2 配信のため、実際に効く Cache-Control は sync 時にオブジェクトへ付与したもの。middleware の `/static/image/sprite/` 分岐は移行期間中の旧 URL 向けで、`.vercelignore` 導入時に削除する。
   - `/spriteManifest.json` は sprite 追加で内容が変わるため `max-age=28800` (8 時間)。
-- `loadSprite.ts` の getStaticProps が `public/static/image/sprite` を fs 列挙するため、@vercel/nft が画像ディレクトリ全体 (~1.8GB) を index ページのサーバ関数に同梱し serverless function サイズ上限を超える。`next.config.js` の `experimental.outputFileTracingExcludes` で `public/**` を関数トレースから除外して回避している。**Windows ローカルの `yarn build` ではこの除外が空振りし `.next/server/pages/index.js.nft.json` に画像が残るが、デプロイ先 (Vercel = Linux) では正しく除外される** (Next 内部の picomatch がパス区切りに依存するため)。
 - Konva 描画は `TalkGenerator` で Stage を 1 つ作り、`bgLayer` (背景) / 任意の追加 Layer (Image/Sprite) / `uiLayer` (会話ウィンドウ) の順で重ねる。レイヤー順は `SpriteAdd` の上下ボタンで `moveUp` / `moveDown` する。

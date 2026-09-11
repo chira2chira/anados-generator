@@ -16,6 +16,12 @@ const OUTPUT = path.join(ROOT, "assets/spriteNames.json");
 // public/ 直下に置く。API ルートも同じファイルを静的 import して参照する。
 const MANIFEST_OUTPUT = path.join(ROOT, "public/spriteManifest.json");
 
+// manifest は外部から直接参照されるため、画像パスは配信元 (Cloudflare R2) の絶対 URL で書き出す。
+// 配信元はアプリ本体と共通の .env.production の NEXT_PUBLIC_SPRITE_BASE_URL から読む。
+const { loadEnvConfig } = require("@next/env");
+loadEnvConfig(ROOT, false);
+const SPRITE_BASE_URL = process.env.NEXT_PUBLIC_SPRITE_BASE_URL;
+
 function loadJson(file) {
   return JSON.parse(fs.readFileSync(file, "utf-8"));
 }
@@ -85,6 +91,11 @@ function buildGalleryMap(master) {
 }
 
 function main() {
+  if (!SPRITE_BASE_URL) {
+    throw new Error(
+      "NEXT_PUBLIC_SPRITE_BASE_URL が未設定。.env.production に立ち絵の配信元 URL を設定すること"
+    );
+  }
   const sprites = yaml.load(fs.readFileSync(SPRITE_YAML, "utf-8"));
   const uCharacterList = loadJson(UCHARACTER_JSON);
   const master = loadJson(MASTER_JSON);
@@ -179,7 +190,7 @@ function main() {
         nameEn: title.en,
         nameZh: title.zh,
         images: sortedImages.map(
-          (img) => `/static/image/sprite/${sprite.id}/${skinFolder}/${img}`
+          (img) => `${SPRITE_BASE_URL}/${sprite.id}/${skinFolder}/${img}`
         ),
         // 並べ替え用。書き出し前に削除する。
         sortNo: title.sortNo,

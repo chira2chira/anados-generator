@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
 
 // public/ 配下の静的ファイルのキャッシュ制御。
 //
@@ -12,27 +11,22 @@ import type { NextRequest } from "next/server";
 // ルーティング層より手前で Cache-Control を確定させてしまうため。
 // middleware はレスポンス生成後にヘッダーを差し替えられるのでこれが唯一効く経路。
 //
+// 立ち絵画像は Cloudflare R2 から配信し (Cache-Control は R2 のオブジェクトに付与済み)、
+// Vercel のデプロイには含めないため、対象は spriteManifest.json のみ。
+//
 // matcher で対象パスを絞っているため、ページ (i18n locale prefix 付き) や
 // /_next/static には一切影響しない。ブラウザキャッシュが効いた後は
 // リクエスト自体が飛ばないので middleware invocation も発生しない。
-export function middleware(req: NextRequest) {
+export function middleware() {
   const res = NextResponse.next();
-  const { pathname } = req.nextUrl;
-
-  if (pathname.startsWith("/static/image/sprite/")) {
-    // 立ち絵画像は追加のみで既存ファイルを上書きしない運用のため immutable 可。
-    res.headers.set("Cache-Control", "public, max-age=31536000, immutable");
-  } else if (pathname === "/spriteManifest.json") {
-    // 外部 (you-kai.net 等) が直接 fetch する立ち絵 manifest。
-    // sprite 追加時に内容が変わるため immutable にはせず 8 時間で再取得させる。
-    res.headers.set("Cache-Control", "public, max-age=28800");
-    // Vercel は静的ファイルに ACAO: * を付けるが、その挙動に依存せず明示する。
-    res.headers.set("Access-Control-Allow-Origin", "*");
-  }
-
+  // 外部 (you-kai.net 等) が直接 fetch する立ち絵 manifest。
+  // sprite 追加時に内容が変わるため immutable にはせず 8 時間で再取得させる。
+  res.headers.set("Cache-Control", "public, max-age=28800");
+  // Vercel は静的ファイルに ACAO: * を付けるが、その挙動に依存せず明示する。
+  res.headers.set("Access-Control-Allow-Origin", "*");
   return res;
 }
 
 export const config = {
-  matcher: ["/static/image/sprite/:path*", "/spriteManifest.json"],
+  matcher: ["/spriteManifest.json"],
 };

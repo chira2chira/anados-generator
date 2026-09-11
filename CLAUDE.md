@@ -30,6 +30,7 @@ public/
   static/image/sprite/<spriteId>/<skinFolder>/fg_***.webp
                           # 立ち絵画像 (リポにコミット / ~2.1GB)。GitHub Actions で
                           # Cloudflare R2 に同期し、本番は R2 から配信する
+                          # (.vercelignore で Vercel のデプロイからは除外)
   locales/{ja,en}/common.json  # next-i18next 翻訳
 
 src/
@@ -69,6 +70,7 @@ scripts/
   sync-r2.yml             # master push で立ち絵画像を R2 に同期 + spriteFiles.json の更新漏れチェック
 
 .env.production           # NEXT_PUBLIC_SPRITE_BASE_URL (本番の立ち絵配信元 = R2) (リポ管理)
+.vercelignore             # public/static/image/sprite を Vercel のデプロイから除外 (R2 配信のため)
 ```
 
 ## データフロー (重要)
@@ -101,7 +103,7 @@ scripts/
   - キャッシュの確認は GET で行うこと (`curl -s -o /dev/null -D - <URL>`)。`curl -I` (HEAD) ではキャッシュに乗らず `cf-cache-status: DYNAMIC` と表示される。
   - ただし R2 は `Vary: Origin` を返さないため、**ブラウザの HTTP キャッシュ**では同一ページ内で同じ URL を `crossOrigin` あり / なしで混在して読むと CORS エラーになりうる。立ち絵を読み込む箇所には必ず `crossOrigin = "anonymous"` を付けること。
   - Transform Rule で `Access-Control-Allow-Origin` を付与する方式は使えない (Cloudflare が `'set' is not a valid value for operation because it cannot be used on header 'Access-Control-Allow-Origin'` で拒否する)。
-- (移行中) 検証後に `.vercelignore` で `public/static/image/sprite` をデプロイから除外する。ビルド時に画像ファイルそのものが必要な処理を追加しないこと。
+- `.vercelignore` で `public/static/image/sprite` を Vercel のデプロイから除外している。**Vercel のビルド環境には立ち絵画像が存在しない**ので、ビルド時に画像ファイルそのものが必要な処理を追加しないこと (必要な情報は `spriteFiles.json` / `spriteNames.json` 経由で渡す)。
 
 ## 立ち絵データの外部公開
 
@@ -153,8 +155,8 @@ yarn build:sprite-files   # public/static/image/sprite の一覧から assets/sp
 - `public/spriteManifest.json` はビルド時の master データ依存の生成物。新規 sprite 画像だけコミットして `yarn build:sprite-names` を再実行しないと manifest (= 外部公開されるデータ) が古いままになる。
 - **public/ 配下のキャッシュ制御は `src/middleware.ts` で行う**。Vercel のデフォルトは `public, max-age=0, must-revalidate` でブラウザキャッシュが効かず、再訪のたびに条件付き GET が飛び 304 でも Edge Requests を 1 消費するため、明示指定が必須。
   - **`next.config.js` の `headers()` も `vercel.json` の `headers` も public/ 配下の静的ファイルには適用されない**。どちらも実際に Vercel にデプロイして `Cache-Control: public, max-age=0, must-revalidate` のまま変わらないことを確認済み (`routes-manifest.json` には headers が出力されているのに効かない)。静的アセット配信がルーティング層より手前で Cache-Control を確定させるため。**この 2 つで再挑戦しないこと。**
-  - middleware はレスポンス生成後にヘッダーを差し替えられるため唯一効く経路。`matcher` で `/static/image/sprite/:path*` と `/spriteManifest.json` に限定しており、ページ (i18n locale prefix 付き) や `/_next/static` には影響しない。
+  - middleware はレスポンス生成後にヘッダーを差し替えられるため唯一効く経路。`matcher` で `/spriteManifest.json` に限定しており、ページ (i18n locale prefix 付き) や `/_next/static` には影響しない。
   - middleware は `next start` でローカル検証できる (`curl -I http://localhost:3000/spriteManifest.json`)。
-  - 立ち絵画像は `max-age=31536000, immutable`。**既存ファイルを上書きせず追加のみ**という運用が前提。同名ファイルの差し替えをする場合はこの設定を見直すこと。本番の立ち絵は R2 配信のため、実際に効く Cache-Control は sync 時にオブジェクトへ付与したもの。middleware の `/static/image/sprite/` 分岐は移行期間中の旧 URL 向けで、`.vercelignore` 導入時に削除する。
+  - 立ち絵画像は R2 配信のため middleware の対象外。Cache-Control (`max-age=31536000, immutable`) は sync 時に R2 のオブジェクトへ付与している。**既存ファイルを上書きせず追加のみ**という運用が前提。同名ファイルを差し替える場合は、この設定の見直しに加え、sync が `--size-only` なのでサイズが同じだと上書きされない点と、Cloudflare のキャッシュ削除が必要な点に注意。
   - `/spriteManifest.json` は sprite 追加で内容が変わるため `max-age=28800` (8 時間)。
 - Konva 描画は `TalkGenerator` で Stage を 1 つ作り、`bgLayer` (背景) / 任意の追加 Layer (Image/Sprite) / `uiLayer` (会話ウィンドウ) の順で重ねる。レイヤー順は `SpriteAdd` の上下ボタンで `moveUp` / `moveDown` する。

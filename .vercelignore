@@ -1,0 +1,4 @@
+# 立ち絵画像 (~2.1GB) は Cloudflare R2 から配信するため Vercel のデプロイに含めない。
+# 含めると 1 デプロイで数 GB の Deployment Storage を消費する。
+# ビルドは assets/spriteFiles.json を参照するので画像がなくても通る。
+/public/static/image/sprite/

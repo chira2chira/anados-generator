@@ -69,7 +69,7 @@ scripts/
    - `<br>` タグは空白に正規化。マッチしない skin はログに warn を出し JSON から除外 (= アプリ側で連番フォールバック)。
    - **表情ソート**: `UAnadosCharacter.Pattern` (各ファイルの表情名) と `master_galleries.expression_list` (スペース区切りの表情順リスト) を組み合わせ、各スキンの画像ファイルをゲーム内と同じ順にソートしてから JSON に書き出す。Pattern が expression_list に存在しない場合はファイル名順で末尾に置く。
    - `spriteNames.json` は `spriteId → { skinFolder → { ja, en, files[] } }` 構造。`files` はソート済みファイル名リスト。
-   - `public/spriteManifest.json` は `unit_id → [{ id, nameJa, nameEn, nameZh, images[] }]` 構造。`images` も expression_list 順でソート済み。**unit_id は skin 単位で紐付く**ため、1 sprite フォルダ内の skin が複数 unit_id に分かれたり、1 unit_id が複数 sprite フォルダにまたがる (多対多)。同一 unit_id 内で skin フォルダ名が衝突する場合は 2 件目以降の id に `_<spriteId>` を付与して一意化する (warn 出力)。
+   - `public/spriteManifest.json` は `unit_id → [{ id, nameJa, nameEn, nameZh, images[] }]` 構造。`images` も expression_list 順でソート済み。**unit_id は skin 単位で紐付く**ため、1 sprite フォルダ内の skin が複数 unit_id に分かれたり、1 unit_id が複数 sprite フォルダにまたがる (多対多)。同一 unit_id 内で skin フォルダ名が衝突する場合は 2 件目以降の id に `_<spriteId>` を付与して一意化する (warn 出力)。各 unit_id 内の skin 配列は `master_galleries.sort_no` (ゲーム内の skin 表示順) で並べる (同値は追加順 = sprite.yaml 順 → フォルダ名順)。
 2. `src/utils/loadSprite.ts` の `loadSprites()` がサーバ側 (getStaticProps) で `sprite.yaml` を読み、各 sprite の skin フォルダ列挙 + `spriteNames.json` の名前・ファイル順を付与して `SpriteInfo[]` を返す。`spriteNames.json` に `files` が存在する skin はその順序を使い、ない場合はファイルシステム列挙順にフォールバック。
    - `getStaticProps` の戻り値は JSON シリアライズされるため、`nameJa`/`nameEn` は値があるときだけスプレッドで付ける (`undefined` 不可)。
 3. ブラウザ側の `SpriteAdd` が `i18n.language` に応じて `nameJa` / `nameEn` を表示。未設定 skin は `t("ui.text.spriteSkin") + paddingZero(...)` で連番フォールバック。

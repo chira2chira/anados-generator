@@ -63,7 +63,8 @@ function buildPatternMap(uCharacterList) {
 }
 
 function buildGalleryMap(master) {
-  // ucharacter_name → { ja, en, unitId, expressionList } のマップ
+  // ucharacter_name → { ja, en, unitId, sortNo, expressionList } のマップ
+  // sortNo は unit_id 内でのゲーム内 skin 表示順。
   const map = new Map();
   const galleries = master?.ret?.master_galleries ?? [];
   for (const g of galleries) {
@@ -74,6 +75,7 @@ function buildGalleryMap(master) {
       en: normalizeTitle(g.title_en),
       zh: normalizeTitle(g.title_tw),
       unitId: g.unit_id,
+      sortNo: g.sort_no,
       expressionList: g.expression_list
         ? g.expression_list.split(" ").filter(Boolean)
         : [],
@@ -179,12 +181,21 @@ function main() {
         images: sortedImages.map(
           (img) => `/static/image/sprite/${sprite.id}/${skinFolder}/${img}`
         ),
+        // 並べ替え用。書き出し前に削除する。
+        sortNo: title.sortNo,
       });
     }
 
     if (Object.keys(skinEntries).length > 0) {
       result[sprite.id] = skinEntries;
     }
+  }
+
+  // manifest の各 unit_id 内の skin をゲーム内の表示順 (master_galleries.sort_no) に並べる。
+  // 同じ sort_no (1 つの CharacterName に複数 skin フォルダが紐づく場合) は追加順を維持する。
+  for (const skins of Object.values(manifest)) {
+    skins.sort((a, b) => a.sortNo - b.sortNo);
+    for (const s of skins) delete s.sortNo;
   }
 
   fs.writeFileSync(OUTPUT, JSON.stringify(result, null, 2) + "\n", "utf-8");

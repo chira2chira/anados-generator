@@ -5884,6 +5884,106 @@
         "fg_dyne011_skin065.webp",
         "fg_dyne005_skin065.webp"
       ]
+    },
+    "skin100": {
+      "ja": "栄光のシャインナイト",
+      "en": "Glorious Shining Knight",
+      "files": [
+        "fg_dyne001_skin100.webp",
+        "fg_dyne002_skin100.webp",
+        "fg_dyne003_skin100.webp",
+        "fg_dyne004_skin100.webp",
+        "fg_dyne005_skin100.webp",
+        "fg_dyne007_skin100.webp",
+        "fg_dyne006_skin100.webp",
+        "fg_dyne009_skin100.webp",
+        "fg_dyne012_skin100.webp",
+        "fg_dyne008_skin100.webp",
+        "fg_dyne011_skin100.webp",
+        "fg_dyne010_skin100.webp",
+        "fg_dyne014_skin100.webp",
+        "fg_dyne018_skin100.webp",
+        "fg_dyne019_skin100.webp",
+        "fg_dyne017_skin100.webp",
+        "fg_dyne013_skin100.webp",
+        "fg_dyne015_skin100.webp",
+        "fg_dyne016_skin100.webp"
+      ]
+    },
+    "skin102": {
+      "ja": "栄光のシャインナイト 汗",
+      "en": "Glorious Shining Knight Sweating",
+      "files": [
+        "fg_dyne001_skin102.webp",
+        "fg_dyne002_skin102.webp",
+        "fg_dyne003_skin102.webp",
+        "fg_dyne004_skin102.webp",
+        "fg_dyne005_skin102.webp",
+        "fg_dyne007_skin102.webp",
+        "fg_dyne006_skin102.webp",
+        "fg_dyne009_skin102.webp",
+        "fg_dyne012_skin102.webp",
+        "fg_dyne008_skin102.webp",
+        "fg_dyne011_skin102.webp",
+        "fg_dyne010_skin102.webp",
+        "fg_dyne014_skin102.webp",
+        "fg_dyne018_skin102.webp",
+        "fg_dyne019_skin102.webp",
+        "fg_dyne017_skin102.webp",
+        "fg_dyne013_skin102.webp",
+        "fg_dyne015_skin102.webp",
+        "fg_dyne016_skin102.webp"
+      ]
+    },
+    "skin104": {
+      "ja": "栄光のシャインナイト 武器なし",
+      "en": "Glorious Shining Knight Unarmed",
+      "files": [
+        "fg_dyne001_skin104.webp",
+        "fg_dyne002_skin104.webp",
+        "fg_dyne003_skin104.webp",
+        "fg_dyne004_skin104.webp",
+        "fg_dyne005_skin104.webp",
+        "fg_dyne007_skin104.webp",
+        "fg_dyne006_skin104.webp",
+        "fg_dyne009_skin104.webp",
+        "fg_dyne012_skin104.webp",
+        "fg_dyne008_skin104.webp",
+        "fg_dyne011_skin104.webp",
+        "fg_dyne010_skin104.webp",
+        "fg_dyne014_skin104.webp",
+        "fg_dyne018_skin104.webp",
+        "fg_dyne019_skin104.webp",
+        "fg_dyne017_skin104.webp",
+        "fg_dyne013_skin104.webp",
+        "fg_dyne015_skin104.webp",
+        "fg_dyne016_skin104.webp"
+      ]
+    },
+    "skin106": {
+      "ja": "栄光のシャインナイト 武器なし汗",
+      "en": "Glorious Shining Knight Unarmed - Sweating",
+      "files": [
+        "fg_dyne001_skin106.webp",
+        "fg_dyne002_skin106.webp",
+        "fg_dyne003_skin106.webp",
+        "fg_dyne004_skin106.webp",
+        "fg_dyne005_skin106.webp",
+        "fg_dyne007_skin106.webp",
+        "fg_dyne006_skin106.webp",
+        "fg_dyne009_skin106.webp",
+        "fg_dyne012_skin106.webp",
+        "fg_dyne008_skin106.webp",
+        "fg_dyne011_skin106.webp",
+        "fg_dyne010_skin106.webp",
+        "fg_dyne014_skin106.webp",
+        "fg_dyne018_skin106.webp",
+        "fg_dyne019_skin106.webp",
+        "fg_dyne017_skin106.webp",
+        "fg_dyne013_skin106.webp",
+        "fg_dyne015_skin106.webp",
+        "fg_dyne016_skin106.webp"
+      ]
     }
   },
   "edgar": {
@@ -14837,6 +14937,62 @@
       ]
     }
   },
+  "orihal": {
+    "skin001": {
+      "ja": "帽子なし",
+      "en": "Hatless",
+      "files": [
+        "fg_orihal001_skin001.webp",
+        "fg_orihal002_skin001.webp",
+        "fg_orihal003_skin001.webp",
+        "fg_orihal004_skin001.webp",
+        "fg_orihal005_skin001.webp",
+        "fg_orihal007_skin001.webp",
+        "fg_orihal006_skin001.webp",
+        "fg_orihal012_skin001.webp",
+        "fg_orihal009_skin001.webp",
+        "fg_orihal008_skin001.webp",
+        "fg_orihal011_skin001.webp",
+        "fg_orihal010_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_orihal001_skin002.webp",
+        "fg_orihal002_skin002.webp",
+        "fg_orihal003_skin002.webp",
+        "fg_orihal004_skin002.webp",
+        "fg_orihal005_skin002.webp",
+        "fg_orihal007_skin002.webp",
+        "fg_orihal006_skin002.webp",
+        "fg_orihal012_skin002.webp",
+        "fg_orihal009_skin002.webp",
+        "fg_orihal008_skin002.webp",
+        "fg_orihal011_skin002.webp",
+        "fg_orihal010_skin002.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_orihal001_skin003.webp",
+        "fg_orihal002_skin003.webp",
+        "fg_orihal003_skin003.webp",
+        "fg_orihal004_skin003.webp",
+        "fg_orihal005_skin003.webp",
+        "fg_orihal007_skin003.webp",
+        "fg_orihal006_skin003.webp",
+        "fg_orihal012_skin003.webp",
+        "fg_orihal009_skin003.webp",
+        "fg_orihal008_skin003.webp",
+        "fg_orihal011_skin003.webp",
+        "fg_orihal010_skin003.webp"
+      ]
+    }
+  },
   "nightmare_caster": {
     "skin001": {
       "ja": "通常",
@@ -17476,6 +17632,24 @@
         "fg_romanes019_skin012.webp",
         "fg_romanes020_skin012.webp",
         "fg_romanes018_skin012.webp"
+      ]
+    },
+    "skin050": {
+      "ja": "躍る魅惑のフルボディ",
+      "en": "Captivating Body Exuding Charm",
+      "files": [
+        "fg_romanes001_skin050.webp",
+        "fg_romanes002_skin050.webp",
+        "fg_romanes003_skin050.webp",
+        "fg_romanes004_skin050.webp",
+        "fg_romanes005_skin050.webp",
+        "fg_romanes007_skin050.webp",
+        "fg_romanes006_skin050.webp",
+        "fg_romanes009_skin050.webp",
+        "fg_romanes012_skin050.webp",
+        "fg_romanes008_skin050.webp",
+        "fg_romanes011_skin050.webp",
+        "fg_romanes010_skin050.webp"
       ]
     }
   },
@@ -21681,6 +21855,68 @@
         "fg_todorf019_skin062.webp",
         "fg_todorf007_skin062.webp",
         "fg_todorf012_skin062.webp"
+      ]
+    }
+  },
+  "toma": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_thoma001_skin001.webp",
+        "fg_thoma002_skin001.webp",
+        "fg_thoma003_skin001.webp",
+        "fg_thoma004_skin001.webp",
+        "fg_thoma005_skin001.webp",
+        "fg_thoma007_skin001.webp",
+        "fg_thoma006_skin001.webp",
+        "fg_thoma009_skin001.webp",
+        "fg_thoma012_skin001.webp",
+        "fg_thoma008_skin001.webp",
+        "fg_thoma011_skin001.webp",
+        "fg_thoma010_skin001.webp",
+        "fg_thoma013_skin001.webp",
+        "fg_thoma014_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_thoma001_skin002.webp",
+        "fg_thoma002_skin002.webp",
+        "fg_thoma003_skin002.webp",
+        "fg_thoma004_skin002.webp",
+        "fg_thoma005_skin002.webp",
+        "fg_thoma007_skin002.webp",
+        "fg_thoma006_skin002.webp",
+        "fg_thoma009_skin002.webp",
+        "fg_thoma012_skin002.webp",
+        "fg_thoma008_skin002.webp",
+        "fg_thoma011_skin002.webp",
+        "fg_thoma010_skin002.webp",
+        "fg_thoma013_skin002.webp",
+        "fg_thoma014_skin002.webp"
+      ]
+    },
+    "skin006": {
+      "ja": "植物なし",
+      "en": "No Plants",
+      "files": [
+        "fg_thoma001_skin006.webp",
+        "fg_thoma002_skin006.webp",
+        "fg_thoma003_skin006.webp",
+        "fg_thoma004_skin006.webp",
+        "fg_thoma005_skin006.webp",
+        "fg_thoma007_skin006.webp",
+        "fg_thoma006_skin006.webp",
+        "fg_thoma009_skin006.webp",
+        "fg_thoma012_skin006.webp",
+        "fg_thoma008_skin006.webp",
+        "fg_thoma011_skin006.webp",
+        "fg_thoma010_skin006.webp",
+        "fg_thoma013_skin006.webp",
+        "fg_thoma014_skin006.webp"
       ]
     }
   },

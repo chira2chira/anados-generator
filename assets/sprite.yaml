@@ -622,6 +622,10 @@
   sortIndex: o
   nameJa: タコ海人
   nameEn: Octopoid Sea Dweller
+- id: orihal
+  sortIndex: o
+  nameJa: オリハル
+  nameEn: Oriharu
 - id: nightmare_caster
   sortIndex: o
   nameJa: オリオン
@@ -882,6 +886,10 @@
   sortIndex: t
   nameJa: トドルフ
   nameEn: Todolf
+- id: toma
+  sortIndex: t
+  nameJa: トーマ
+  nameEn: Thoma
 - id: tsukimaru
   sortIndex: t
   nameJa: ツキマル

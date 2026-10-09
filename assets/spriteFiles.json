@@ -5655,6 +5655,90 @@
         "fg_dyne013_skin065.webp",
         "fg_dyne014_skin065.webp",
         "fg_dyne015_skin065.webp"
+      ],
+      "skin100": [
+        "fg_dyne001_skin100.webp",
+        "fg_dyne002_skin100.webp",
+        "fg_dyne003_skin100.webp",
+        "fg_dyne004_skin100.webp",
+        "fg_dyne005_skin100.webp",
+        "fg_dyne006_skin100.webp",
+        "fg_dyne007_skin100.webp",
+        "fg_dyne008_skin100.webp",
+        "fg_dyne009_skin100.webp",
+        "fg_dyne010_skin100.webp",
+        "fg_dyne011_skin100.webp",
+        "fg_dyne012_skin100.webp",
+        "fg_dyne013_skin100.webp",
+        "fg_dyne014_skin100.webp",
+        "fg_dyne015_skin100.webp",
+        "fg_dyne016_skin100.webp",
+        "fg_dyne017_skin100.webp",
+        "fg_dyne018_skin100.webp",
+        "fg_dyne019_skin100.webp"
+      ],
+      "skin102": [
+        "fg_dyne001_skin102.webp",
+        "fg_dyne002_skin102.webp",
+        "fg_dyne003_skin102.webp",
+        "fg_dyne004_skin102.webp",
+        "fg_dyne005_skin102.webp",
+        "fg_dyne006_skin102.webp",
+        "fg_dyne007_skin102.webp",
+        "fg_dyne008_skin102.webp",
+        "fg_dyne009_skin102.webp",
+        "fg_dyne010_skin102.webp",
+        "fg_dyne011_skin102.webp",
+        "fg_dyne012_skin102.webp",
+        "fg_dyne013_skin102.webp",
+        "fg_dyne014_skin102.webp",
+        "fg_dyne015_skin102.webp",
+        "fg_dyne016_skin102.webp",
+        "fg_dyne017_skin102.webp",
+        "fg_dyne018_skin102.webp",
+        "fg_dyne019_skin102.webp"
+      ],
+      "skin104": [
+        "fg_dyne001_skin104.webp",
+        "fg_dyne002_skin104.webp",
+        "fg_dyne003_skin104.webp",
+        "fg_dyne004_skin104.webp",
+        "fg_dyne005_skin104.webp",
+        "fg_dyne006_skin104.webp",
+        "fg_dyne007_skin104.webp",
+        "fg_dyne008_skin104.webp",
+        "fg_dyne009_skin104.webp",
+        "fg_dyne010_skin104.webp",
+        "fg_dyne011_skin104.webp",
+        "fg_dyne012_skin104.webp",
+        "fg_dyne013_skin104.webp",
+        "fg_dyne014_skin104.webp",
+        "fg_dyne015_skin104.webp",
+        "fg_dyne016_skin104.webp",
+        "fg_dyne017_skin104.webp",
+        "fg_dyne018_skin104.webp",
+        "fg_dyne019_skin104.webp"
+      ],
+      "skin106": [
+        "fg_dyne001_skin106.webp",
+        "fg_dyne002_skin106.webp",
+        "fg_dyne003_skin106.webp",
+        "fg_dyne004_skin106.webp",
+        "fg_dyne005_skin106.webp",
+        "fg_dyne006_skin106.webp",
+        "fg_dyne007_skin106.webp",
+        "fg_dyne008_skin106.webp",
+        "fg_dyne009_skin106.webp",
+        "fg_dyne010_skin106.webp",
+        "fg_dyne011_skin106.webp",
+        "fg_dyne012_skin106.webp",
+        "fg_dyne013_skin106.webp",
+        "fg_dyne014_skin106.webp",
+        "fg_dyne015_skin106.webp",
+        "fg_dyne016_skin106.webp",
+        "fg_dyne017_skin106.webp",
+        "fg_dyne018_skin106.webp",
+        "fg_dyne019_skin106.webp"
       ]
     }
   },
@@ -12968,6 +13052,52 @@
       "fg_orcshooter001_skin001.webp"
     ]
   },
+  "orihal": {
+    "skins": {
+      "skin001": [
+        "fg_orihal001_skin001.webp",
+        "fg_orihal002_skin001.webp",
+        "fg_orihal003_skin001.webp",
+        "fg_orihal004_skin001.webp",
+        "fg_orihal005_skin001.webp",
+        "fg_orihal006_skin001.webp",
+        "fg_orihal007_skin001.webp",
+        "fg_orihal008_skin001.webp",
+        "fg_orihal009_skin001.webp",
+        "fg_orihal010_skin001.webp",
+        "fg_orihal011_skin001.webp",
+        "fg_orihal012_skin001.webp"
+      ],
+      "skin002": [
+        "fg_orihal001_skin002.webp",
+        "fg_orihal002_skin002.webp",
+        "fg_orihal003_skin002.webp",
+        "fg_orihal004_skin002.webp",
+        "fg_orihal005_skin002.webp",
+        "fg_orihal006_skin002.webp",
+        "fg_orihal007_skin002.webp",
+        "fg_orihal008_skin002.webp",
+        "fg_orihal009_skin002.webp",
+        "fg_orihal010_skin002.webp",
+        "fg_orihal011_skin002.webp",
+        "fg_orihal012_skin002.webp"
+      ],
+      "skin003": [
+        "fg_orihal001_skin003.webp",
+        "fg_orihal002_skin003.webp",
+        "fg_orihal003_skin003.webp",
+        "fg_orihal004_skin003.webp",
+        "fg_orihal005_skin003.webp",
+        "fg_orihal006_skin003.webp",
+        "fg_orihal007_skin003.webp",
+        "fg_orihal008_skin003.webp",
+        "fg_orihal009_skin003.webp",
+        "fg_orihal010_skin003.webp",
+        "fg_orihal011_skin003.webp",
+        "fg_orihal012_skin003.webp"
+      ]
+    }
+  },
   "ornis": {
     "skins": {
       "skin001": [
@@ -15006,6 +15136,20 @@
         "fg_romanes020_skin012.webp",
         "fg_romanes021_skin012.webp",
         "fg_romanes022_skin012.webp"
+      ],
+      "skin050": [
+        "fg_romanes001_skin050.webp",
+        "fg_romanes002_skin050.webp",
+        "fg_romanes003_skin050.webp",
+        "fg_romanes004_skin050.webp",
+        "fg_romanes005_skin050.webp",
+        "fg_romanes006_skin050.webp",
+        "fg_romanes007_skin050.webp",
+        "fg_romanes008_skin050.webp",
+        "fg_romanes009_skin050.webp",
+        "fg_romanes010_skin050.webp",
+        "fg_romanes011_skin050.webp",
+        "fg_romanes012_skin050.webp"
       ]
     }
   },
@@ -18575,6 +18719,58 @@
         "fg_todorf023_skin062.webp",
         "fg_todorf024_skin062.webp",
         "fg_todorf025_skin062.webp"
+      ]
+    }
+  },
+  "toma": {
+    "skins": {
+      "skin001": [
+        "fg_thoma001_skin001.webp",
+        "fg_thoma002_skin001.webp",
+        "fg_thoma003_skin001.webp",
+        "fg_thoma004_skin001.webp",
+        "fg_thoma005_skin001.webp",
+        "fg_thoma006_skin001.webp",
+        "fg_thoma007_skin001.webp",
+        "fg_thoma008_skin001.webp",
+        "fg_thoma009_skin001.webp",
+        "fg_thoma010_skin001.webp",
+        "fg_thoma011_skin001.webp",
+        "fg_thoma012_skin001.webp",
+        "fg_thoma013_skin001.webp",
+        "fg_thoma014_skin001.webp"
+      ],
+      "skin002": [
+        "fg_thoma001_skin002.webp",
+        "fg_thoma002_skin002.webp",
+        "fg_thoma003_skin002.webp",
+        "fg_thoma004_skin002.webp",
+        "fg_thoma005_skin002.webp",
+        "fg_thoma006_skin002.webp",
+        "fg_thoma007_skin002.webp",
+        "fg_thoma008_skin002.webp",
+        "fg_thoma009_skin002.webp",
+        "fg_thoma010_skin002.webp",
+        "fg_thoma011_skin002.webp",
+        "fg_thoma012_skin002.webp",
+        "fg_thoma013_skin002.webp",
+        "fg_thoma014_skin002.webp"
+      ],
+      "skin006": [
+        "fg_thoma001_skin006.webp",
+        "fg_thoma002_skin006.webp",
+        "fg_thoma003_skin006.webp",
+        "fg_thoma004_skin006.webp",
+        "fg_thoma005_skin006.webp",
+        "fg_thoma006_skin006.webp",
+        "fg_thoma007_skin006.webp",
+        "fg_thoma008_skin006.webp",
+        "fg_thoma009_skin006.webp",
+        "fg_thoma010_skin006.webp",
+        "fg_thoma011_skin006.webp",
+        "fg_thoma012_skin006.webp",
+        "fg_thoma013_skin006.webp",
+        "fg_thoma014_skin006.webp"
       ]
     }
   },

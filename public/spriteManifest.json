@@ -15404,6 +15404,136 @@
       ]
     }
   ],
+  "5120": [
+    {
+      "id": "skin002",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal001_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal002_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal003_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal004_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal005_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal007_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal006_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal012_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal009_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal008_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal011_skin002.webp",
+        "https://sprites.you-kai.net/orihal/skin002/fg_orihal010_skin002.webp"
+      ]
+    },
+    {
+      "id": "skin001",
+      "nameJa": "帽子なし",
+      "nameEn": "Hatless",
+      "nameZh": "沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal001_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal002_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal003_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal004_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal005_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal007_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal006_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal012_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal009_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal008_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal011_skin001.webp",
+        "https://sprites.you-kai.net/orihal/skin001/fg_orihal010_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin003",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal001_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal002_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal003_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal004_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal005_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal007_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal006_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal012_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal009_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal008_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal011_skin003.webp",
+        "https://sprites.you-kai.net/orihal/skin003/fg_orihal010_skin003.webp"
+      ]
+    }
+  ],
+  "5121": [
+    {
+      "id": "skin001",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma001_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma002_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma003_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma004_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma005_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma007_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma006_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma009_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma012_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma008_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma011_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma010_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma013_skin001.webp",
+        "https://sprites.you-kai.net/toma/skin001/fg_thoma014_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin006",
+      "nameJa": "植物なし",
+      "nameEn": "No Plants",
+      "nameZh": "沒植物",
+      "images": [
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma001_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma002_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma003_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma004_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma005_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma007_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma006_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma009_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma012_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma008_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma011_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma010_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma013_skin006.webp",
+        "https://sprites.you-kai.net/toma/skin006/fg_thoma014_skin006.webp"
+      ]
+    },
+    {
+      "id": "skin002",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma001_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma002_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma003_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma004_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma005_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma007_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma006_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma009_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma012_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma008_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma011_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma010_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma013_skin002.webp",
+        "https://sprites.you-kai.net/toma/skin002/fg_thoma014_skin002.webp"
+      ]
+    }
+  ],
   "6001": [
     {
       "id": "skin001",
@@ -26702,6 +26832,138 @@
         "https://sprites.you-kai.net/fafnir/skin010/fg_fafnir008_skin010.webp",
         "https://sprites.you-kai.net/fafnir/skin010/fg_fafnir011_skin010.webp",
         "https://sprites.you-kai.net/fafnir/skin010/fg_fafnir010_skin010.webp"
+      ]
+    }
+  ],
+  "6141": [
+    {
+      "id": "skin050",
+      "nameJa": "躍る魅惑のフルボディ",
+      "nameEn": "Captivating Body Exuding Charm",
+      "nameZh": "舞動的魅惑豐滿身軀",
+      "images": [
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes001_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes002_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes003_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes004_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes005_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes007_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes006_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes009_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes012_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes008_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes011_skin050.webp",
+        "https://sprites.you-kai.net/romanes/skin050/fg_romanes010_skin050.webp"
+      ]
+    }
+  ],
+  "6142": [
+    {
+      "id": "skin100",
+      "nameJa": "栄光のシャインナイト",
+      "nameEn": "Glorious Shining Knight",
+      "nameZh": "榮耀的光輝騎士",
+      "images": [
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne001_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne002_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne003_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne004_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne005_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne007_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne006_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne009_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne012_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne008_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne011_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne010_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne014_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne018_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne019_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne017_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne013_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne015_skin100.webp",
+        "https://sprites.you-kai.net/dyne/skin100/fg_dyne016_skin100.webp"
+      ]
+    },
+    {
+      "id": "skin102",
+      "nameJa": "栄光のシャインナイト 汗",
+      "nameEn": "Glorious Shining Knight Sweating",
+      "nameZh": "榮耀的光輝騎士 流汗",
+      "images": [
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne001_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne002_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne003_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne004_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne005_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne007_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne006_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne009_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne012_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne008_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne011_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne010_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne014_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne018_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne019_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne017_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne013_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne015_skin102.webp",
+        "https://sprites.you-kai.net/dyne/skin102/fg_dyne016_skin102.webp"
+      ]
+    },
+    {
+      "id": "skin104",
+      "nameJa": "栄光のシャインナイト 武器なし",
+      "nameEn": "Glorious Shining Knight Unarmed",
+      "nameZh": "榮耀的光輝騎士 沒武器",
+      "images": [
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne001_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne002_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne003_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne004_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne005_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne007_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne006_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne009_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne012_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne008_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne011_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne010_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne014_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne018_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne019_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne017_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne013_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne015_skin104.webp",
+        "https://sprites.you-kai.net/dyne/skin104/fg_dyne016_skin104.webp"
+      ]
+    },
+    {
+      "id": "skin106",
+      "nameJa": "栄光のシャインナイト 武器なし汗",
+      "nameEn": "Glorious Shining Knight Unarmed - Sweating",
+      "nameZh": "榮耀的光輝騎士 沒武器流汗",
+      "images": [
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne001_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne002_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne003_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne004_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne005_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne007_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne006_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne009_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne012_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne008_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne011_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne010_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne014_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne018_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne019_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne017_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne013_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne015_skin106.webp",
+        "https://sprites.you-kai.net/dyne/skin106/fg_dyne016_skin106.webp"
       ]
     }
   ],

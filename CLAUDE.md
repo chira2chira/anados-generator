@@ -89,7 +89,10 @@ scripts/
 
 ## 立ち絵画像の配信 (Cloudflare R2)
 
-立ち絵画像 (~2.1GB) を Vercel のデプロイに含めると 1 デプロイで数 GB の Deployment Storage (Plan 上限 10GB) を消費するため、Cloudflare R2 から配信する。
+立ち絵画像 (~2.1GB) を Vercel のデプロイに含めると 1 デプロイごとに約 2GB の Deployment Storage を消費し Plan 上限 (10GB) を超過したため、Cloudflare R2 から配信する。
+
+- Deployment Storage に計上されるのは**ビルド出力 (静的アセット)** のみで、ソースファイルは含まれない (Function バンドルは別枠の Functions Storage)。`.vercelignore` 適用後もデプロイの Source > Source タブには画像が表示されるが、Source > Output から消えていれば問題ない (確認済み)。
+- 計測単位は GB-month (プロジェクトごとの日次最大保存量を請求期間で合算)。古いデプロイを削除しても、その請求期間にすでに積み上がった分は減らない。効果は日次の保存量の推移で確認する。
 
 - バケット `anados-sprites` / カスタムドメイン `https://sprites.you-kai.net`。オブジェクトキーは `public/static/image/sprite/` 以下のパスそのまま (`<spriteId>/<skinFolder>/fg_***.webp`)。
 - 同期: `.github/workflows/sync-r2.yml` が master への push (画像 / spriteFiles.json 変更時) で `aws s3 sync` を実行。手動実行 (workflow_dispatch) も可。GitHub Secrets `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` が必要。アプリ (Vercel) と画像 (R2) の反映には数分の時差がある (許容済み)。

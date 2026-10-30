@@ -262,6 +262,10 @@
   sortIndex: e
   nameJa: ラ・ギアス
   nameEn: El Goliat
+- id: einherjar
+  sortIndex: e
+  nameJa: エインヘリヤル
+  nameEn: Einherjar
 - id: enma
   sortIndex: e
   nameJa: エンマ
@@ -618,6 +622,10 @@
   sortIndex: n
   nameJa: ニトロ
   nameEn: Nitro
+- id: noah
+  sortIndex: n
+  nameJa: ノア
+  nameEn: Noah
 - id: merman_octopus
   sortIndex: o
   nameJa: タコ海人

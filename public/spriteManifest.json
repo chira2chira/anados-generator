@@ -2689,6 +2689,67 @@
       ]
     }
   ],
+  "2030": [
+    {
+      "id": "skin001",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin001/fg_einherjar001_skin001.webp",
+        "https://sprites.you-kai.net/einherjar/skin001/fg_einherjar002_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin005",
+      "nameJa": "マントなし",
+      "nameEn": "No Cloak",
+      "nameZh": "沒披風",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin005/fg_einherjar001_skin005.webp",
+        "https://sprites.you-kai.net/einherjar/skin005/fg_einherjar002_skin005.webp"
+      ]
+    },
+    {
+      "id": "skin003",
+      "nameJa": "鎧なし",
+      "nameEn": "Unarmored",
+      "nameZh": "沒盔甲",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin003/fg_einherjar001_skin003.webp",
+        "https://sprites.you-kai.net/einherjar/skin003/fg_einherjar002_skin003.webp"
+      ]
+    },
+    {
+      "id": "skin007",
+      "nameJa": "マントと鎧なし",
+      "nameEn": "No Cloak - Unarmored",
+      "nameZh": "沒披風與盔甲",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin007/fg_einherjar001_skin007.webp",
+        "https://sprites.you-kai.net/einherjar/skin007/fg_einherjar002_skin007.webp"
+      ]
+    },
+    {
+      "id": "skin015",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin015/fg_einherjar001_skin015.webp",
+        "https://sprites.you-kai.net/einherjar/skin015/fg_einherjar002_skin015.webp"
+      ]
+    },
+    {
+      "id": "skin017",
+      "nameJa": "水着浮き輪なし",
+      "nameEn": "Swimwear - No Lifesaver",
+      "nameZh": "泳裝沒泳圈",
+      "images": [
+        "https://sprites.you-kai.net/einherjar/skin017/fg_einherjar002_skin017.webp"
+      ]
+    }
+  ],
   "3001": [
     {
       "id": "skin001",
@@ -4953,6 +5014,27 @@
         "https://sprites.you-kai.net/brut/skin001/fg_brut011_skin001.webp",
         "https://sprites.you-kai.net/brut/skin001/fg_brut013_skin001.webp",
         "https://sprites.you-kai.net/brut/skin001/fg_brut014_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin002",
+      "nameJa": "上裸",
+      "nameEn": "Topless",
+      "nameZh": "裸上身",
+      "images": [
+        "https://sprites.you-kai.net/brut/skin002/fg_brut002_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut003_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut005_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut006_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut008_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut007_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut012_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut009_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut011_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut013_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut014_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut001_skin002.webp",
+        "https://sprites.you-kai.net/brut/skin002/fg_brut004_skin002.webp"
       ]
     },
     {
@@ -16852,12 +16934,12 @@
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho002_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho003_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho005_skin057.webp",
+        "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho006_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho008_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho012_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho009_skin057.webp",
         "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho014_skin057.webp",
-        "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho015_skin057.webp",
-        "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho006_skin057.webp"
+        "https://sprites.you-kai.net/rasho_oni/skin057/fg_rasho015_skin057.webp"
       ]
     }
   ],
@@ -26964,6 +27046,126 @@
         "https://sprites.you-kai.net/dyne/skin106/fg_dyne013_skin106.webp",
         "https://sprites.you-kai.net/dyne/skin106/fg_dyne015_skin106.webp",
         "https://sprites.you-kai.net/dyne/skin106/fg_dyne016_skin106.webp"
+      ]
+    }
+  ],
+  "6143": [
+    {
+      "id": "skin001",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/noah/skin001/fg_noah001_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah002_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah003_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah004_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah005_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah006_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah011_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah008_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah007_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah010_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah009_skin001.webp",
+        "https://sprites.you-kai.net/noah/skin001/fg_noah012_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin002",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/noah/skin002/fg_noah001_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah002_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah003_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah004_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah005_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah006_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah011_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah008_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah007_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah010_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah009_skin002.webp",
+        "https://sprites.you-kai.net/noah/skin002/fg_noah012_skin002.webp"
+      ]
+    }
+  ],
+  "6144": [
+    {
+      "id": "skin050",
+      "nameJa": "羨望のゴールドプリン",
+      "nameEn": "The Enviable Golden Pudding",
+      "nameZh": "令人稱羨的黃金布丁",
+      "images": [
+        "https://sprites.you-kai.net/jade/skin050/fg_jade005_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade001_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade003_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade004_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade007_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade006_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade008_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade011_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade010_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade009_skin050.webp",
+        "https://sprites.you-kai.net/jade/skin050/fg_jade002_skin050.webp"
+      ]
+    },
+    {
+      "id": "skin051",
+      "nameJa": "羨望のゴールドプリン 飾りなし",
+      "nameEn": "The Enviable Golden Pudding No Accessories",
+      "nameZh": "令人稱羨的黃金布丁 沒裝飾",
+      "images": [
+        "https://sprites.you-kai.net/jade/skin051/fg_jade005_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade001_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade003_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade004_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade007_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade006_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade008_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade011_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade010_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade009_skin051.webp",
+        "https://sprites.you-kai.net/jade/skin051/fg_jade002_skin051.webp"
+      ]
+    },
+    {
+      "id": "skin052",
+      "nameJa": "羨望のゴールドプリン 全裸",
+      "nameEn": "The Enviable Golden Pudding Naked",
+      "nameZh": "令人稱羨的黃金布丁 全裸",
+      "images": [
+        "https://sprites.you-kai.net/jade/skin052/fg_jade005_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade001_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade003_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade004_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade007_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade006_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade008_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade011_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade010_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade009_skin052.webp",
+        "https://sprites.you-kai.net/jade/skin052/fg_jade002_skin052.webp"
+      ]
+    },
+    {
+      "id": "skin053",
+      "nameJa": "羨望のゴールドプリン 全裸飾りなし",
+      "nameEn": "The Enviable Golden Pudding Naked - No Accessories",
+      "nameZh": "令人稱羨的黃金布丁 全裸沒裝飾",
+      "images": [
+        "https://sprites.you-kai.net/jade/skin053/fg_jade005_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade001_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade003_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade004_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade007_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade006_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade008_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade011_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade010_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade009_skin053.webp",
+        "https://sprites.you-kai.net/jade/skin053/fg_jade002_skin053.webp"
       ]
     }
   ],

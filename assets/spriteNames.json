@@ -3559,6 +3559,25 @@
         "fg_brut014_skin001.webp"
       ]
     },
+    "skin002": {
+      "ja": "上裸",
+      "en": "Topless",
+      "files": [
+        "fg_brut002_skin002.webp",
+        "fg_brut003_skin002.webp",
+        "fg_brut005_skin002.webp",
+        "fg_brut006_skin002.webp",
+        "fg_brut008_skin002.webp",
+        "fg_brut007_skin002.webp",
+        "fg_brut012_skin002.webp",
+        "fg_brut009_skin002.webp",
+        "fg_brut011_skin002.webp",
+        "fg_brut013_skin002.webp",
+        "fg_brut014_skin002.webp",
+        "fg_brut001_skin002.webp",
+        "fg_brut004_skin002.webp"
+      ]
+    },
     "skin003": {
       "ja": "水着",
       "en": "Swimwear",
@@ -6281,6 +6300,55 @@
         "fg_laguias008_skin002.webp",
         "fg_laguias011_skin002.webp",
         "fg_laguias010_skin002.webp"
+      ]
+    }
+  },
+  "einherjar": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_einherjar001_skin001.webp",
+        "fg_einherjar002_skin001.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "鎧なし",
+      "en": "Unarmored",
+      "files": [
+        "fg_einherjar001_skin003.webp",
+        "fg_einherjar002_skin003.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "マントなし",
+      "en": "No Cloak",
+      "files": [
+        "fg_einherjar001_skin005.webp",
+        "fg_einherjar002_skin005.webp"
+      ]
+    },
+    "skin007": {
+      "ja": "マントと鎧なし",
+      "en": "No Cloak - Unarmored",
+      "files": [
+        "fg_einherjar001_skin007.webp",
+        "fg_einherjar002_skin007.webp"
+      ]
+    },
+    "skin015": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_einherjar001_skin015.webp",
+        "fg_einherjar002_skin015.webp"
+      ]
+    },
+    "skin017": {
+      "ja": "水着浮き輪なし",
+      "en": "Swimwear - No Lifesaver",
+      "files": [
+        "fg_einherjar002_skin017.webp"
       ]
     }
   },
@@ -12131,6 +12199,74 @@
         "fg_jade013_skin004.webp",
         "fg_jade012_skin004.webp"
       ]
+    },
+    "skin050": {
+      "ja": "羨望のゴールドプリン",
+      "en": "The Enviable Golden Pudding",
+      "files": [
+        "fg_jade005_skin050.webp",
+        "fg_jade001_skin050.webp",
+        "fg_jade003_skin050.webp",
+        "fg_jade004_skin050.webp",
+        "fg_jade007_skin050.webp",
+        "fg_jade006_skin050.webp",
+        "fg_jade008_skin050.webp",
+        "fg_jade011_skin050.webp",
+        "fg_jade010_skin050.webp",
+        "fg_jade009_skin050.webp",
+        "fg_jade002_skin050.webp"
+      ]
+    },
+    "skin051": {
+      "ja": "羨望のゴールドプリン 飾りなし",
+      "en": "The Enviable Golden Pudding No Accessories",
+      "files": [
+        "fg_jade005_skin051.webp",
+        "fg_jade001_skin051.webp",
+        "fg_jade003_skin051.webp",
+        "fg_jade004_skin051.webp",
+        "fg_jade007_skin051.webp",
+        "fg_jade006_skin051.webp",
+        "fg_jade008_skin051.webp",
+        "fg_jade011_skin051.webp",
+        "fg_jade010_skin051.webp",
+        "fg_jade009_skin051.webp",
+        "fg_jade002_skin051.webp"
+      ]
+    },
+    "skin052": {
+      "ja": "羨望のゴールドプリン 全裸",
+      "en": "The Enviable Golden Pudding Naked",
+      "files": [
+        "fg_jade005_skin052.webp",
+        "fg_jade001_skin052.webp",
+        "fg_jade003_skin052.webp",
+        "fg_jade004_skin052.webp",
+        "fg_jade007_skin052.webp",
+        "fg_jade006_skin052.webp",
+        "fg_jade008_skin052.webp",
+        "fg_jade011_skin052.webp",
+        "fg_jade010_skin052.webp",
+        "fg_jade009_skin052.webp",
+        "fg_jade002_skin052.webp"
+      ]
+    },
+    "skin053": {
+      "ja": "羨望のゴールドプリン 全裸飾りなし",
+      "en": "The Enviable Golden Pudding Naked - No Accessories",
+      "files": [
+        "fg_jade005_skin053.webp",
+        "fg_jade001_skin053.webp",
+        "fg_jade003_skin053.webp",
+        "fg_jade004_skin053.webp",
+        "fg_jade007_skin053.webp",
+        "fg_jade006_skin053.webp",
+        "fg_jade008_skin053.webp",
+        "fg_jade011_skin053.webp",
+        "fg_jade010_skin053.webp",
+        "fg_jade009_skin053.webp",
+        "fg_jade002_skin053.webp"
+      ]
     }
   },
   "jalam": {
@@ -14916,6 +15052,44 @@
       ]
     }
   },
+  "noah": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_noah001_skin001.webp",
+        "fg_noah002_skin001.webp",
+        "fg_noah003_skin001.webp",
+        "fg_noah004_skin001.webp",
+        "fg_noah005_skin001.webp",
+        "fg_noah006_skin001.webp",
+        "fg_noah011_skin001.webp",
+        "fg_noah008_skin001.webp",
+        "fg_noah007_skin001.webp",
+        "fg_noah010_skin001.webp",
+        "fg_noah009_skin001.webp",
+        "fg_noah012_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_noah001_skin002.webp",
+        "fg_noah002_skin002.webp",
+        "fg_noah003_skin002.webp",
+        "fg_noah004_skin002.webp",
+        "fg_noah005_skin002.webp",
+        "fg_noah006_skin002.webp",
+        "fg_noah011_skin002.webp",
+        "fg_noah008_skin002.webp",
+        "fg_noah007_skin002.webp",
+        "fg_noah010_skin002.webp",
+        "fg_noah009_skin002.webp",
+        "fg_noah012_skin002.webp"
+      ]
+    }
+  },
   "merman_octopus": {
     "skin001": {
       "ja": "通常",
@@ -16921,12 +17095,12 @@
         "fg_rasho002_skin057.webp",
         "fg_rasho003_skin057.webp",
         "fg_rasho005_skin057.webp",
+        "fg_rasho006_skin057.webp",
         "fg_rasho008_skin057.webp",
         "fg_rasho012_skin057.webp",
         "fg_rasho009_skin057.webp",
         "fg_rasho014_skin057.webp",
-        "fg_rasho015_skin057.webp",
-        "fg_rasho006_skin057.webp"
+        "fg_rasho015_skin057.webp"
       ]
     },
     "skin062": {

@@ -5852,6 +5852,33 @@
       ]
     }
   },
+  "einherjar": {
+    "skins": {
+      "skin001": [
+        "fg_einherjar001_skin001.webp",
+        "fg_einherjar002_skin001.webp"
+      ],
+      "skin003": [
+        "fg_einherjar001_skin003.webp",
+        "fg_einherjar002_skin003.webp"
+      ],
+      "skin005": [
+        "fg_einherjar001_skin005.webp",
+        "fg_einherjar002_skin005.webp"
+      ],
+      "skin007": [
+        "fg_einherjar001_skin007.webp",
+        "fg_einherjar002_skin007.webp"
+      ],
+      "skin015": [
+        "fg_einherjar001_skin015.webp",
+        "fg_einherjar002_skin015.webp"
+      ],
+      "skin017": [
+        "fg_einherjar002_skin017.webp"
+      ]
+    }
+  },
   "elaine": {
     "skins": {
       "skin001": [
@@ -10654,6 +10681,58 @@
         "fg_jade011_skin004.webp",
         "fg_jade012_skin004.webp",
         "fg_jade013_skin004.webp"
+      ],
+      "skin050": [
+        "fg_jade001_skin050.webp",
+        "fg_jade002_skin050.webp",
+        "fg_jade003_skin050.webp",
+        "fg_jade004_skin050.webp",
+        "fg_jade005_skin050.webp",
+        "fg_jade006_skin050.webp",
+        "fg_jade007_skin050.webp",
+        "fg_jade008_skin050.webp",
+        "fg_jade009_skin050.webp",
+        "fg_jade010_skin050.webp",
+        "fg_jade011_skin050.webp"
+      ],
+      "skin051": [
+        "fg_jade001_skin051.webp",
+        "fg_jade002_skin051.webp",
+        "fg_jade003_skin051.webp",
+        "fg_jade004_skin051.webp",
+        "fg_jade005_skin051.webp",
+        "fg_jade006_skin051.webp",
+        "fg_jade007_skin051.webp",
+        "fg_jade008_skin051.webp",
+        "fg_jade009_skin051.webp",
+        "fg_jade010_skin051.webp",
+        "fg_jade011_skin051.webp"
+      ],
+      "skin052": [
+        "fg_jade001_skin052.webp",
+        "fg_jade002_skin052.webp",
+        "fg_jade003_skin052.webp",
+        "fg_jade004_skin052.webp",
+        "fg_jade005_skin052.webp",
+        "fg_jade006_skin052.webp",
+        "fg_jade007_skin052.webp",
+        "fg_jade008_skin052.webp",
+        "fg_jade009_skin052.webp",
+        "fg_jade010_skin052.webp",
+        "fg_jade011_skin052.webp"
+      ],
+      "skin053": [
+        "fg_jade001_skin053.webp",
+        "fg_jade002_skin053.webp",
+        "fg_jade003_skin053.webp",
+        "fg_jade004_skin053.webp",
+        "fg_jade005_skin053.webp",
+        "fg_jade006_skin053.webp",
+        "fg_jade007_skin053.webp",
+        "fg_jade008_skin053.webp",
+        "fg_jade009_skin053.webp",
+        "fg_jade010_skin053.webp",
+        "fg_jade011_skin053.webp"
       ]
     }
   },
@@ -12993,6 +13072,38 @@
         "fg_nitro011_skin006.webp",
         "fg_nitro012_skin006.webp",
         "fg_nitro013_skin006.webp"
+      ]
+    }
+  },
+  "noah": {
+    "skins": {
+      "skin001": [
+        "fg_noah001_skin001.webp",
+        "fg_noah002_skin001.webp",
+        "fg_noah003_skin001.webp",
+        "fg_noah004_skin001.webp",
+        "fg_noah005_skin001.webp",
+        "fg_noah006_skin001.webp",
+        "fg_noah007_skin001.webp",
+        "fg_noah008_skin001.webp",
+        "fg_noah009_skin001.webp",
+        "fg_noah010_skin001.webp",
+        "fg_noah011_skin001.webp",
+        "fg_noah012_skin001.webp"
+      ],
+      "skin002": [
+        "fg_noah001_skin002.webp",
+        "fg_noah002_skin002.webp",
+        "fg_noah003_skin002.webp",
+        "fg_noah004_skin002.webp",
+        "fg_noah005_skin002.webp",
+        "fg_noah006_skin002.webp",
+        "fg_noah007_skin002.webp",
+        "fg_noah008_skin002.webp",
+        "fg_noah009_skin002.webp",
+        "fg_noah010_skin002.webp",
+        "fg_noah011_skin002.webp",
+        "fg_noah012_skin002.webp"
       ]
     }
   },

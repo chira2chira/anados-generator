@@ -76,9 +76,12 @@ scripts/
 ## データフロー (重要)
 
 1. `scripts/buildSpriteNames.js` を `yarn build:sprite-names` で手動実行 → `assets/spriteNames.json` と `public/spriteManifest.json` を生成。
-   - 結合キー: sprite ファイル stem (`fg_<id>_skin***`) ↔ `UAnadosCharacter.SubFileName` の `/` 以降 → `CharacterName` ↔ `master_galleries.ucharacter_name` → `title_jp` / `title_en` / `title_tw` / `unit_id`。
+   - 入力: `assets/data/3001.json` (master_galleries) と `assets/data/000_anados.chapter.json` の `settingList` 内 `Assets/UAnados/AnadosCharacter.xlsx:Character` シート (`rows[].strings` の行列形式。`headerRow` 行目の列名でオブジェクト化して使う)。旧 `UAnadosCharacter.json` は使わない。
+   - 結合キー: sprite ファイル stem (`fg_<id>_skin***`) ↔ Character シートの `SubFileName` の `/` 以降 → `CharacterName` ↔ `master_galleries.ucharacter_name` → `title_jp` / `title_en` / `title_tw` / `unit_id`。
+     - 1 skin フォルダ内に別 CharacterName のファイルが混在しうる (例: einherjar は `fg_einherjar001_*` = `エインヘリヤル` (ギャラリー未登録) / `fg_einherjar002_*` = `エインヘリヤル2`)。そのためフォルダ内全ファイルの CharacterName 候補を集め、master_galleries にある最初のものを採用する。
+     - 同じ stem に `xxxmini` など別 CharacterName の行が並ぶ (候補には残るがギャラリー未登録なので採用されない)。
    - `<br>` タグは空白に正規化。マッチしない skin はログに warn を出し JSON から除外 (= アプリ側で連番フォールバック)。
-   - **表情ソート**: `UAnadosCharacter.Pattern` (各ファイルの表情名) と `master_galleries.expression_list` (スペース区切りの表情順リスト) を組み合わせ、各スキンの画像ファイルをゲーム内と同じ順にソートしてから JSON に書き出す。Pattern が expression_list に存在しない場合はファイル名順で末尾に置く。
+   - **表情ソート**: Character シートの `Pattern` (各ファイルの表情名。解決済み CharacterName の行を優先し、なければ同 stem の最初の行。`mini` 行は Pattern が異なることがあるため) と `master_galleries.expression_list` (スペース区切りの表情順リスト) を組み合わせ、各スキンの画像ファイルをゲーム内と同じ順にソートしてから JSON に書き出す。Pattern が expression_list に存在しない場合はファイル名順で末尾に置く。
    - `spriteNames.json` は `spriteId → { skinFolder → { ja, en, files[] } }` 構造。`files` はソート済みファイル名リスト。
    - `public/spriteManifest.json` は `unit_id → [{ id, nameJa, nameEn, nameZh, images[] }]` 構造。`images` も expression_list 順でソート済みで、`.env.production` の `NEXT_PUBLIC_SPRITE_BASE_URL` を前置した R2 の絶対 URL (`@next/env` の `loadEnvConfig` で読む)。**unit_id は skin 単位で紐付く**ため、1 sprite フォルダ内の skin が複数 unit_id に分かれたり、1 unit_id が複数 sprite フォルダにまたがる (多対多)。同一 unit_id 内で skin フォルダ名が衝突する場合は 2 件目以降の id に `_<spriteId>` を付与して一意化する (warn 出力)。各 unit_id 内の skin 配列は `master_galleries.sort_no` (ゲーム内の skin 表示順) で並べる (同値は追加順 = sprite.yaml 順 → フォルダ名順)。
 2. `src/utils/loadSprite.ts` の `loadSprites()` がサーバ側 (getStaticProps) で `sprite.yaml` を読み、`spriteFiles.json` (画像ディレクトリの一覧) から skin / ファイルを取り出し、`spriteNames.json` の名前・ファイル順を付与して `SpriteInfo[]` を返す。`spriteNames.json` に `files` が存在する skin はその順序を使い、ない場合は `spriteFiles.json` の並び (ファイル名順) にフォールバック。

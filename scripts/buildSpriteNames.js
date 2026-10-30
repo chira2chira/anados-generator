@@ -1,4 +1,4 @@
-// sprite.yaml / 3001.json / UAnadosCharacter.json から
+// sprite.yaml / 3001.json / 000_anados.chapter.json (AnadosCharacter.xlsx:Character) から
 // 各 sprite の skin 表示名を抽出し assets/spriteNames.json を生成する。
 // 巨大マスター (合計 22MB+) をアプリ実行時にロードせずに済ませるための事前生成スクリプト。
 
@@ -9,7 +9,9 @@ const yaml = require("js-yaml");
 const ROOT = process.cwd();
 const SPRITE_YAML = path.join(ROOT, "assets/sprite.yaml");
 const MASTER_JSON = path.join(ROOT, "assets/data/3001.json");
-const UCHARACTER_JSON = path.join(ROOT, "assets/data/UAnadosCharacter.json");
+const CHAPTER_JSON = path.join(ROOT, "assets/data/000_anados.chapter.json");
+// 000_anados.chapter.json の settingList のうちキャラクター定義シート
+const CHARACTER_SHEET = "Assets/UAnados/AnadosCharacter.xlsx:Character";
 const SPRITE_DIR = path.join(ROOT, "public/static/image/sprite");
 const OUTPUT = path.join(ROOT, "assets/spriteNames.json");
 // manifest は外部 (you-kai.net 等) が直接 fetch する静的ファイルとして配信するため
@@ -24,6 +26,31 @@ const SPRITE_BASE_URL = process.env.NEXT_PUBLIC_SPRITE_BASE_URL;
 
 function loadJson(file) {
   return JSON.parse(fs.readFileSync(file, "utf-8"));
+}
+
+function loadCharacterList(chapter) {
+  // settingList のシートは rows[].strings の行列形式 (headerRow 行目が列名) のため、
+  // 列名をキーにしたオブジェクト配列に変換する。
+  const sheet = (chapter.settingList ?? []).find(
+    (s) => s.name === CHARACTER_SHEET
+  );
+  if (!sheet) {
+    throw new Error(`settingList に ${CHARACTER_SHEET} が見つからない`);
+  }
+  const headerRow = sheet.headerRow ?? 0;
+  const header = sheet.rows.find((r) => r.rowIndex === headerRow)?.strings;
+  if (!header) {
+    throw new Error(`${CHARACTER_SHEET} のヘッダー行が見つからない`);
+  }
+  return sheet.rows
+    .filter((r) => r.rowIndex > headerRow && !r.isEmpty && !r.isCommentOut)
+    .map((r) => {
+      const entry = {};
+      header.forEach((key, i) => {
+        if (key) entry[key] = r.strings[i];
+      });
+      return entry;
+    });
 }
 
 function normalizeTitle(s) {
@@ -56,16 +83,22 @@ function buildSubFileNameMap(uCharacterList) {
 
 function buildPatternMap(uCharacterList) {
   // stem (ファイル名の拡張子なし) → Pattern (表情名) のマップ。
-  // 表情ソートに使う。同一 stem が複数エントリにある場合は先勝ち。
-  const map = new Map();
+  // 表情ソートに使う。同一 stem が別 CharacterName (例: "テオドール" と "テオドールmini")
+  // で異なる Pattern を持つことがあるため、CharacterName ごとに保持し、解決済みの
+  // CharacterName で引く。該当しない場合は stem 単位の先勝ちにフォールバックする。
+  const byName = new Map();
+  const byStem = new Map();
   for (const entry of uCharacterList) {
     const sub = entry.SubFileName;
     if (!sub || !entry.Pattern) continue;
     const stem = sub.includes("/") ? sub.split("/").pop() : sub;
-    if (!stem || map.has(stem)) continue;
-    map.set(stem, entry.Pattern);
+    if (!stem) continue;
+    const key = `${entry.CharacterName}\t${stem}`;
+    if (!byName.has(key)) byName.set(key, entry.Pattern);
+    if (!byStem.has(stem)) byStem.set(stem, entry.Pattern);
   }
-  return map;
+  return (characterName, stem) =>
+    byName.get(`${characterName}\t${stem}`) ?? byStem.get(stem);
 }
 
 function buildGalleryMap(master) {
@@ -97,11 +130,11 @@ function main() {
     );
   }
   const sprites = yaml.load(fs.readFileSync(SPRITE_YAML, "utf-8"));
-  const uCharacterList = loadJson(UCHARACTER_JSON);
+  const uCharacterList = loadCharacterList(loadJson(CHAPTER_JSON));
   const master = loadJson(MASTER_JSON);
 
   const subFileMap = buildSubFileNameMap(uCharacterList);
-  const patternMap = buildPatternMap(uCharacterList);
+  const getPattern = buildPatternMap(uCharacterList);
   const galleryMap = buildGalleryMap(master);
 
   const result = {};
@@ -132,12 +165,20 @@ function main() {
       if (!fs.statSync(skinPath).isDirectory()) continue;
       const images = fs.readdirSync(skinPath);
       if (images.length === 0) continue;
-      // 同フォルダ内のファイルは全て同じキャラクター (同一 CharacterName) のため
-      // 1 件で CharacterName を解決し、各ファイルの Pattern で expression_list 順にソートする。
-      const stem = path.parse(images[0]).name;
-      const candidates = subFileMap.get(stem);
-      if (!candidates || candidates.length === 0) {
-        unmatched.push(`${sprite.id}/${skinFolder} (stem=${stem})`);
+      // 同フォルダ内に別 CharacterName のファイルが混在することがある (例: einherjar は
+      // fg_einherjar001_* が "エインヘリヤル" (ギャラリー未登録)、fg_einherjar002_* が
+      // "エインヘリヤル2")。そのため全ファイルの CharacterName 候補をファイル名順に集め、
+      // 後段でギャラリーに登録されている最初のものを採用する。
+      const candidates = [];
+      for (const img of [...images].sort()) {
+        for (const name of subFileMap.get(path.parse(img).name) ?? []) {
+          if (!candidates.includes(name)) candidates.push(name);
+        }
+      }
+      if (candidates.length === 0) {
+        unmatched.push(
+          `${sprite.id}/${skinFolder} (stem=${path.parse(images[0]).name})`
+        );
         continue;
       }
       // CharacterName 候補のうち master_galleries に登録されている最初のものを採用
@@ -162,8 +203,8 @@ function main() {
       // Pattern が expression_list にない場合はファイル名順で末尾に置く。
       const expressionList = title.expressionList ?? [];
       const sortedImages = [...images].sort((a, b) => {
-        const aPattern = patternMap.get(path.parse(a).name) ?? "";
-        const bPattern = patternMap.get(path.parse(b).name) ?? "";
+        const aPattern = getPattern(resolved, path.parse(a).name) ?? "";
+        const bPattern = getPattern(resolved, path.parse(b).name) ?? "";
         const aIdx = expressionList.indexOf(aPattern);
         const bIdx = expressionList.indexOf(bPattern);
         const aOrder = aIdx === -1 ? Infinity : aIdx;

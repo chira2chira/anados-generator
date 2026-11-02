@@ -2391,6 +2391,15 @@
         "https://sprites.you-kai.net/sepia_engineer/skin003/fg_sepia_engineer011_skin003.webp",
         "https://sprites.you-kai.net/sepia_engineer/skin003/fg_sepia_engineer010_skin003.webp"
       ]
+    },
+    {
+      "id": "skin051",
+      "nameJa": "タキシードゴーレム",
+      "nameEn": "Tuxedo Golem",
+      "nameZh": "燕尾服哥雷姆",
+      "images": [
+        "https://sprites.you-kai.net/sepia_engineer/skin051/fg_sepia_engineer001_skin051.webp"
+      ]
     }
   ],
   "2025": [
@@ -4417,22 +4426,174 @@
   ],
   "4010": [
     {
+      "id": "skin002_煙草オン",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart004_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart001_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart002_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart003_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart005_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart006_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart008_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart007_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart012_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart009_skin002.webp",
+        "https://sprites.you-kai.net/leonhart/skin002_煙草オン/fg_leonhart013_skin002.webp"
+      ]
+    },
+    {
+      "id": "skin001",
+      "nameJa": "煙草なし",
+      "nameEn": "No Cigar",
+      "nameZh": "沒菸",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart004_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart001_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart002_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart003_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart005_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart006_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart008_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart007_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart012_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart009_skin001.webp",
+        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart013_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin010_シャツ煙草オン",
+      "nameJa": "シャツ",
+      "nameEn": "Shirt",
+      "nameZh": "襯衫",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart004_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart001_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart002_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart003_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart005_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart006_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart008_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart007_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart012_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart009_skin010.webp",
+        "https://sprites.you-kai.net/leonhart/skin010_シャツ煙草オン/fg_leonhart013_skin010.webp"
+      ]
+    },
+    {
+      "id": "skin009_シャツ",
+      "nameJa": "シャツ煙草なし",
+      "nameEn": "Shirt - No Cigar",
+      "nameZh": "襯衫沒菸",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart004_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart001_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart002_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart003_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart005_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart006_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart008_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart007_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart012_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart009_skin009.webp",
+        "https://sprites.you-kai.net/leonhart/skin009_シャツ/fg_leonhart013_skin009.webp"
+      ]
+    },
+    {
+      "id": "skin004_上裸煙草オン",
+      "nameJa": "上裸",
+      "nameEn": "Topless",
+      "nameZh": "裸上身",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart004_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart001_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart002_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart003_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart005_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart006_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart008_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart007_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart012_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart009_skin004.webp",
+        "https://sprites.you-kai.net/leonhart/skin004_上裸煙草オン/fg_leonhart013_skin004.webp"
+      ]
+    },
+    {
+      "id": "skin003_上裸",
+      "nameJa": "上裸煙草なし",
+      "nameEn": "Topless - No Cigar",
+      "nameZh": "裸上身沒菸",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart004_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart001_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart002_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart003_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart005_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart006_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart008_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart007_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart012_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart009_skin003.webp",
+        "https://sprites.you-kai.net/leonhart/skin003_上裸/fg_leonhart013_skin003.webp"
+      ]
+    },
+    {
+      "id": "skin012_水着煙草オン",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart004_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart001_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart002_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart003_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart005_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart006_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart008_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart007_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart012_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart009_skin012.webp",
+        "https://sprites.you-kai.net/leonhart/skin012_水着煙草オン/fg_leonhart013_skin012.webp"
+      ]
+    },
+    {
+      "id": "skin011_水着",
+      "nameJa": "水着煙草なし",
+      "nameEn": "Swimwear - No Cigar",
+      "nameZh": "泳裝沒菸",
+      "images": [
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart004_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart001_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart002_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart003_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart005_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart006_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart008_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart007_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart012_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart009_skin011.webp",
+        "https://sprites.you-kai.net/leonhart/skin011_水着/fg_leonhart013_skin011.webp"
+      ]
+    },
+    {
       "id": "skin003",
       "nameJa": "ノーマル",
       "nameEn": "Normal",
       "nameZh": "一般",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n001_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n002_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n003_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n004_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n007_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n005_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n008_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n006_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n010_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n009_skin003.webp",
-        "https://sprites.you-kai.net/leonhart/skin003/fg_leonhart_n011_skin003.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n001_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n002_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n003_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n004_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n007_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n005_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n008_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n006_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n010_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n009_skin003.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin003/fg_leonhart_n011_skin003.webp"
       ]
     },
     {
@@ -4441,36 +4602,36 @@
       "nameEn": "Unarmed",
       "nameZh": "沒武器",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n001_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n002_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n003_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n004_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n007_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n005_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n008_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n006_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n010_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n009_skin004.webp",
-        "https://sprites.you-kai.net/leonhart/skin004/fg_leonhart_n011_skin004.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n001_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n002_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n003_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n004_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n007_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n005_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n008_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n006_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n010_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n009_skin004.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin004/fg_leonhart_n011_skin004.webp"
       ]
     },
     {
-      "id": "skin001",
+      "id": "skin001_leonhart_n",
       "nameJa": "黒服",
       "nameEn": "Black Coat",
       "nameZh": "黑衣服",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n001_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n002_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n003_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n004_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n007_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n005_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n008_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n006_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n010_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n009_skin001.webp",
-        "https://sprites.you-kai.net/leonhart/skin001/fg_leonhart_n011_skin001.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n001_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n002_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n003_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n004_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n007_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n005_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n008_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n006_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n010_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n009_skin001.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin001/fg_leonhart_n011_skin001.webp"
       ]
     },
     {
@@ -4479,17 +4640,17 @@
       "nameEn": "Black Coat - Unarmed",
       "nameZh": "黑衣服沒武器",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n001_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n002_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n003_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n004_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n007_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n005_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n008_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n006_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n010_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n009_skin002.webp",
-        "https://sprites.you-kai.net/leonhart/skin002/fg_leonhart_n011_skin002.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n001_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n002_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n003_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n004_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n007_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n005_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n008_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n006_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n010_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n009_skin002.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin002/fg_leonhart_n011_skin002.webp"
       ]
     },
     {
@@ -4498,17 +4659,17 @@
       "nameEn": "Swimwear 2",
       "nameZh": "泳裝２",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n001_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n002_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n003_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n004_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n007_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n005_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n008_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n006_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n010_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n009_skin007.webp",
-        "https://sprites.you-kai.net/leonhart/skin007/fg_leonhart_n011_skin007.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n001_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n002_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n003_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n004_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n007_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n005_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n008_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n006_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n010_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n009_skin007.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin007/fg_leonhart_n011_skin007.webp"
       ]
     }
   ],
@@ -6406,6 +6567,27 @@
         "https://sprites.you-kai.net/rothhart/skin004/fg_rothhart004_skin004.webp",
         "https://sprites.you-kai.net/rothhart/skin004/fg_rothhart012_skin004.webp"
       ]
+    },
+    {
+      "id": "skin008",
+      "nameJa": "パジャマナイト",
+      "nameEn": "Pajama Night",
+      "nameZh": "睡衣之夜",
+      "images": [
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart013_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart012_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart011_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart010_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart009_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart008_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart007_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart006_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart005_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart004_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart003_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart002_skin008.webp",
+        "https://sprites.you-kai.net/rothhart/skin008/fg_rothhart001_skin008.webp"
+      ]
     }
   ],
   "5017": [
@@ -7760,17 +7942,17 @@
       "nameEn": "Topdomian Pirate Captain",
       "nameZh": "純１船長",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n001_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n002_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n003_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n004_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n007_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n005_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n008_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n006_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n010_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n009_skin010.webp",
-        "https://sprites.you-kai.net/leonhart/skin010/fg_leonhart_n011_skin010.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n001_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n002_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n003_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n004_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n007_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n005_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n008_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n006_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n010_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n009_skin010.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin010/fg_leonhart_n011_skin010.webp"
       ]
     }
   ],
@@ -7818,6 +8000,90 @@
       ]
     },
     {
+      "id": "skin015",
+      "nameJa": "私服",
+      "nameEn": "Casual Outfit",
+      "nameZh": "便服",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin015/fg_harold001_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold002_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold003_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold004_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold005_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold007_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold006_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold010_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold013_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold008_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold012_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold011_skin015.webp",
+        "https://sprites.you-kai.net/harold/skin015/fg_harold009_skin015.webp"
+      ]
+    },
+    {
+      "id": "skin017",
+      "nameJa": "私服包帯なし",
+      "nameEn": "Casual Outfit - No Bandages",
+      "nameZh": "便服沒繃帶",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin017/fg_harold001_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold002_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold003_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold004_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold005_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold007_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold006_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold010_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold013_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold008_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold012_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold011_skin017.webp",
+        "https://sprites.you-kai.net/harold/skin017/fg_harold009_skin017.webp"
+      ]
+    },
+    {
+      "id": "skin019",
+      "nameJa": "私服上裸",
+      "nameEn": "Casual Outfit - Topless",
+      "nameZh": "便服裸上身",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin019/fg_harold001_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold002_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold003_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold004_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold005_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold007_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold006_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold010_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold013_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold008_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold012_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold011_skin019.webp",
+        "https://sprites.you-kai.net/harold/skin019/fg_harold009_skin019.webp"
+      ]
+    },
+    {
+      "id": "skin021",
+      "nameJa": "私服上裸包帯なし",
+      "nameEn": "Casual Outfit - Topless & No Bandages",
+      "nameZh": "便服裸上身沒繃帶",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin021/fg_harold001_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold002_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold003_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold004_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold005_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold007_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold006_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold010_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold013_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold008_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold012_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold011_skin021.webp",
+        "https://sprites.you-kai.net/harold/skin021/fg_harold009_skin021.webp"
+      ]
+    },
+    {
       "id": "skin007",
       "nameJa": "水着",
       "nameEn": "Swimwear",
@@ -7836,6 +8102,90 @@
         "https://sprites.you-kai.net/harold/skin007/fg_harold012_skin007.webp",
         "https://sprites.you-kai.net/harold/skin007/fg_harold011_skin007.webp",
         "https://sprites.you-kai.net/harold/skin007/fg_harold009_skin007.webp"
+      ]
+    },
+    {
+      "id": "skin009",
+      "nameJa": "軍服",
+      "nameEn": "Uniform",
+      "nameZh": "軍服",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin009/fg_harold001_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold002_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold003_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold004_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold005_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold007_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold006_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold010_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold013_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold008_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold012_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold011_skin009.webp",
+        "https://sprites.you-kai.net/harold/skin009/fg_harold009_skin009.webp"
+      ]
+    },
+    {
+      "id": "skin011",
+      "nameJa": "軍服シャツなし",
+      "nameEn": "Uniform - No Shirt",
+      "nameZh": "軍服沒襯衫",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin011/fg_harold001_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold002_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold003_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold004_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold005_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold007_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold006_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold010_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold013_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold008_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold012_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold011_skin011.webp",
+        "https://sprites.you-kai.net/harold/skin011/fg_harold009_skin011.webp"
+      ]
+    },
+    {
+      "id": "skin010",
+      "nameJa": "軍服コートなし",
+      "nameEn": "Uniform - No Coat",
+      "nameZh": "軍服沒外套",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin010/fg_harold001_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold002_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold003_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold004_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold005_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold007_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold006_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold010_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold013_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold008_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold012_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold011_skin010.webp",
+        "https://sprites.you-kai.net/harold/skin010/fg_harold009_skin010.webp"
+      ]
+    },
+    {
+      "id": "skin013",
+      "nameJa": "軍服上裸",
+      "nameEn": "Uniform - Topless",
+      "nameZh": "軍服裸上身",
+      "images": [
+        "https://sprites.you-kai.net/harold/skin013/fg_harold001_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold002_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold003_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold004_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold005_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold007_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold006_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold010_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold013_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold008_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold012_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold011_skin013.webp",
+        "https://sprites.you-kai.net/harold/skin013/fg_harold009_skin013.webp"
       ]
     }
   ],
@@ -11344,6 +11694,26 @@
         "https://sprites.you-kai.net/eval/skin003/fg_eval003_skin003.webp",
         "https://sprites.you-kai.net/eval/skin003/fg_eval011_skin003.webp",
         "https://sprites.you-kai.net/eval/skin003/fg_eval010_skin003.webp"
+      ]
+    },
+    {
+      "id": "skin009",
+      "nameJa": "下着",
+      "nameEn": "Underwear",
+      "nameZh": "內褲",
+      "images": [
+        "https://sprites.you-kai.net/eval/skin009/fg_eval001_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval002_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval004_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval005_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval006_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval008_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval007_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval012_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval009_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval003_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval011_skin009.webp",
+        "https://sprites.you-kai.net/eval/skin009/fg_eval010_skin009.webp"
       ]
     },
     {
@@ -17957,17 +18327,17 @@
       "nameEn": "Beach Hunter",
       "nameZh": "海灘獵人",
       "images": [
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n001_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n002_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n003_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n004_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n007_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n005_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n008_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n006_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n010_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n009_skin006.webp",
-        "https://sprites.you-kai.net/leonhart/skin006/fg_leonhart_n011_skin006.webp"
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n001_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n002_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n003_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n004_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n007_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n005_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n008_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n006_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n010_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n009_skin006.webp",
+        "https://sprites.you-kai.net/leonhart_n/skin006/fg_leonhart_n011_skin006.webp"
       ]
     }
   ],
@@ -18614,6 +18984,26 @@
         "https://sprites.you-kai.net/baron/skin007/fg_baron002_skin007.webp",
         "https://sprites.you-kai.net/baron/skin007/fg_baron003_skin007.webp",
         "https://sprites.you-kai.net/baron/skin007/fg_baron001_skin007.webp"
+      ]
+    },
+    {
+      "id": "skin004",
+      "nameJa": "バロン マスク透視",
+      "nameEn": "Baron Transparent Mask",
+      "nameZh": "巴隆 面具透視",
+      "images": [
+        "https://sprites.you-kai.net/baron/skin004/fg_baron012_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron011_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron010_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron007_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron008_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron004_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron006_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron005_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron009_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron002_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron003_skin004.webp",
+        "https://sprites.you-kai.net/baron/skin004/fg_baron001_skin004.webp"
       ]
     }
   ],
@@ -19494,6 +19884,26 @@
         "https://sprites.you-kai.net/stalon/skin013/fg_stalon012_skin013.webp",
         "https://sprites.you-kai.net/stalon/skin013/fg_stalon008_skin013.webp",
         "https://sprites.you-kai.net/stalon/skin013/fg_stalon014_skin013.webp"
+      ]
+    },
+    {
+      "id": "skin017",
+      "nameJa": "道拓くアークデーモン 水着",
+      "nameEn": "Trailblazing Archdemon Swimwear",
+      "nameZh": "開道的大惡魔 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon004_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon001_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon002_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon003_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon006_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon005_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon007_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon009_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon015_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon012_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon008_skin017.webp",
+        "https://sprites.you-kai.net/stalon/skin017/fg_stalon014_skin017.webp"
       ]
     }
   ],
@@ -20912,6 +21322,28 @@
         "https://sprites.you-kai.net/yuno/skin023/fg_yuno011_skin023.webp",
         "https://sprites.you-kai.net/yuno/skin023/fg_yuno010_skin023.webp",
         "https://sprites.you-kai.net/yuno/skin023/fg_yuno013_skin023.webp"
+      ]
+    },
+    {
+      "id": "skin027",
+      "nameJa": "レンタル彼氏 水着",
+      "nameEn": "Rental Partner Swimwear",
+      "nameZh": "出租夥伴 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno001_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno002_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno003_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno004_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno005_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno007_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno006_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno009_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno012_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno008_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno014_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno011_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno010_skin027.webp",
+        "https://sprites.you-kai.net/yuno/skin027/fg_yuno013_skin027.webp"
       ]
     }
   ],

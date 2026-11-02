@@ -542,6 +542,10 @@
   sortIndex: l
   nameJa: レオンハート
   nameEn: Leonhart
+- id: leonhart_n
+  sortIndex: l
+  nameJa: レオンハート（新）
+  nameEn: Leonhart (New)
 - id: lisa
   sortIndex: l
   nameJa: リーサ

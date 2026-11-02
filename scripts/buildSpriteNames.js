@@ -17,6 +17,8 @@ const OUTPUT = path.join(ROOT, "assets/spriteNames.json");
 // manifest は外部 (you-kai.net 等) が直接 fetch する静的ファイルとして配信するため
 // public/ 直下に置く。API ルートも同じファイルを静的 import して参照する。
 const MANIFEST_OUTPUT = path.join(ROOT, "public/spriteManifest.json");
+// 立ち絵なし skin の報告から除外するアダルト系 skin のキーワード (ucharacter_name / title_jp に対して判定)
+const ADULT_SKIN_PATTERN = /全裸|勃起|萎え|露出|スリット/;
 
 // manifest は外部から直接参照されるため、画像パスは配信元 (Cloudflare R2) の絶対 URL で書き出す。
 // 配信元はアプリ本体と共通の .env.production の NEXT_PUBLIC_SPRITE_BASE_URL から読む。
@@ -260,6 +262,47 @@ function main() {
   if (unmatched.length > 0) {
     console.warn(`未マッチ skin: ${unmatched.length} 件`);
     for (const u of unmatched) console.warn(`  - ${u}`);
+  }
+  // master_galleries にあるが立ち絵画像が 1 枚も存在しない skin (= 画像の追加漏れ)。
+  // Character シートの SubFileName が指すファイルの有無で判定する。skin フォルダを持たない
+  // sprite (直下に画像が並ぶもの) も対象にするため、sprite.yaml ではなく画像ディレクトリ全体を見る。
+  // SubFileName に `_skinNNN` を含まないもの (fg_xxx_promotion 等) は立ち絵ではなく
+  // イラストなので対象外。アダルト系 (ADULT_SKIN_PATTERN にマッチするもの) は
+  // アプリに収録しない方針のため対象外。
+  const existingStems = new Set();
+  for (const spriteId of fs.readdirSync(SPRITE_DIR)) {
+    const spritePath = path.join(SPRITE_DIR, spriteId);
+    if (!fs.statSync(spritePath).isDirectory()) continue;
+    for (const child of fs.readdirSync(spritePath)) {
+      const childPath = path.join(spritePath, child);
+      const files = fs.statSync(childPath).isDirectory()
+        ? fs.readdirSync(childPath)
+        : [child];
+      for (const f of files) existingStems.add(path.parse(f).name);
+    }
+  }
+  const subFilesByName = new Map();
+  for (const entry of uCharacterList) {
+    if (!entry.CharacterName || !entry.SubFileName) continue;
+    const arr = subFilesByName.get(entry.CharacterName) ?? [];
+    if (!arr.includes(entry.SubFileName)) arr.push(entry.SubFileName);
+    subFilesByName.set(entry.CharacterName, arr);
+  }
+  const missingSprites = [...galleryMap]
+    .filter(([name, t]) => !ADULT_SKIN_PATTERN.test(`${name} ${t.ja ?? ""}`))
+    .map(([name, t]) => ({ name, t, subFiles: subFilesByName.get(name) ?? [] }))
+    .filter(({ subFiles }) => subFiles.some((s) => /_skin\d+/.test(s)))
+    .filter(
+      ({ subFiles }) => !subFiles.some((s) => existingStems.has(s.split("/").pop()))
+    )
+    .sort((a, b) => a.t.unitId - b.t.unitId || a.t.sortNo - b.t.sortNo)
+    .map(
+      ({ name, t, subFiles }) =>
+        `unit ${t.unitId} / ${name} (${t.ja}) SubFileName=${subFiles[0]}`
+    );
+  if (missingSprites.length > 0) {
+    console.warn(`立ち絵なし skin (master_galleries にあるが sprite 未配置): ${missingSprites.length} 件`);
+    for (const m of missingSprites) console.warn(`  - ${m}`);
   }
   if (skinIdCollisions.length > 0) {
     console.warn(`skin id 衝突: ${skinIdCollisions.length} 件 (sprite 名付与で一意化)`);

@@ -2795,6 +2795,24 @@
         "fg_baron001_skin001.webp"
       ]
     },
+    "skin004": {
+      "ja": "バロン マスク透視",
+      "en": "Baron Transparent Mask",
+      "files": [
+        "fg_baron012_skin004.webp",
+        "fg_baron011_skin004.webp",
+        "fg_baron010_skin004.webp",
+        "fg_baron007_skin004.webp",
+        "fg_baron008_skin004.webp",
+        "fg_baron004_skin004.webp",
+        "fg_baron006_skin004.webp",
+        "fg_baron005_skin004.webp",
+        "fg_baron009_skin004.webp",
+        "fg_baron002_skin004.webp",
+        "fg_baron003_skin004.webp",
+        "fg_baron001_skin004.webp"
+      ]
+    },
     "skin007": {
       "ja": "バロン マスク溶ける",
       "en": "Baron Mask Melting",
@@ -9550,6 +9568,13 @@
         "fg_sepia_engineer011_skin003.webp",
         "fg_sepia_engineer010_skin003.webp"
       ]
+    },
+    "skin051": {
+      "ja": "タキシードゴーレム",
+      "en": "Tuxedo Golem",
+      "files": [
+        "fg_sepia_engineer001_skin051.webp"
+      ]
     }
   },
   "gordov": {
@@ -10553,6 +10578,158 @@
         "fg_harold012_skin007.webp",
         "fg_harold011_skin007.webp",
         "fg_harold009_skin007.webp"
+      ]
+    },
+    "skin009": {
+      "ja": "軍服",
+      "en": "Uniform",
+      "files": [
+        "fg_harold001_skin009.webp",
+        "fg_harold002_skin009.webp",
+        "fg_harold003_skin009.webp",
+        "fg_harold004_skin009.webp",
+        "fg_harold005_skin009.webp",
+        "fg_harold007_skin009.webp",
+        "fg_harold006_skin009.webp",
+        "fg_harold010_skin009.webp",
+        "fg_harold013_skin009.webp",
+        "fg_harold008_skin009.webp",
+        "fg_harold012_skin009.webp",
+        "fg_harold011_skin009.webp",
+        "fg_harold009_skin009.webp"
+      ]
+    },
+    "skin010": {
+      "ja": "軍服コートなし",
+      "en": "Uniform - No Coat",
+      "files": [
+        "fg_harold001_skin010.webp",
+        "fg_harold002_skin010.webp",
+        "fg_harold003_skin010.webp",
+        "fg_harold004_skin010.webp",
+        "fg_harold005_skin010.webp",
+        "fg_harold007_skin010.webp",
+        "fg_harold006_skin010.webp",
+        "fg_harold010_skin010.webp",
+        "fg_harold013_skin010.webp",
+        "fg_harold008_skin010.webp",
+        "fg_harold012_skin010.webp",
+        "fg_harold011_skin010.webp",
+        "fg_harold009_skin010.webp"
+      ]
+    },
+    "skin011": {
+      "ja": "軍服シャツなし",
+      "en": "Uniform - No Shirt",
+      "files": [
+        "fg_harold001_skin011.webp",
+        "fg_harold002_skin011.webp",
+        "fg_harold003_skin011.webp",
+        "fg_harold004_skin011.webp",
+        "fg_harold005_skin011.webp",
+        "fg_harold007_skin011.webp",
+        "fg_harold006_skin011.webp",
+        "fg_harold010_skin011.webp",
+        "fg_harold013_skin011.webp",
+        "fg_harold008_skin011.webp",
+        "fg_harold012_skin011.webp",
+        "fg_harold011_skin011.webp",
+        "fg_harold009_skin011.webp"
+      ]
+    },
+    "skin013": {
+      "ja": "軍服上裸",
+      "en": "Uniform - Topless",
+      "files": [
+        "fg_harold001_skin013.webp",
+        "fg_harold002_skin013.webp",
+        "fg_harold003_skin013.webp",
+        "fg_harold004_skin013.webp",
+        "fg_harold005_skin013.webp",
+        "fg_harold007_skin013.webp",
+        "fg_harold006_skin013.webp",
+        "fg_harold010_skin013.webp",
+        "fg_harold013_skin013.webp",
+        "fg_harold008_skin013.webp",
+        "fg_harold012_skin013.webp",
+        "fg_harold011_skin013.webp",
+        "fg_harold009_skin013.webp"
+      ]
+    },
+    "skin015": {
+      "ja": "私服",
+      "en": "Casual Outfit",
+      "files": [
+        "fg_harold001_skin015.webp",
+        "fg_harold002_skin015.webp",
+        "fg_harold003_skin015.webp",
+        "fg_harold004_skin015.webp",
+        "fg_harold005_skin015.webp",
+        "fg_harold007_skin015.webp",
+        "fg_harold006_skin015.webp",
+        "fg_harold010_skin015.webp",
+        "fg_harold013_skin015.webp",
+        "fg_harold008_skin015.webp",
+        "fg_harold012_skin015.webp",
+        "fg_harold011_skin015.webp",
+        "fg_harold009_skin015.webp"
+      ]
+    },
+    "skin017": {
+      "ja": "私服包帯なし",
+      "en": "Casual Outfit - No Bandages",
+      "files": [
+        "fg_harold001_skin017.webp",
+        "fg_harold002_skin017.webp",
+        "fg_harold003_skin017.webp",
+        "fg_harold004_skin017.webp",
+        "fg_harold005_skin017.webp",
+        "fg_harold007_skin017.webp",
+        "fg_harold006_skin017.webp",
+        "fg_harold010_skin017.webp",
+        "fg_harold013_skin017.webp",
+        "fg_harold008_skin017.webp",
+        "fg_harold012_skin017.webp",
+        "fg_harold011_skin017.webp",
+        "fg_harold009_skin017.webp"
+      ]
+    },
+    "skin019": {
+      "ja": "私服上裸",
+      "en": "Casual Outfit - Topless",
+      "files": [
+        "fg_harold001_skin019.webp",
+        "fg_harold002_skin019.webp",
+        "fg_harold003_skin019.webp",
+        "fg_harold004_skin019.webp",
+        "fg_harold005_skin019.webp",
+        "fg_harold007_skin019.webp",
+        "fg_harold006_skin019.webp",
+        "fg_harold010_skin019.webp",
+        "fg_harold013_skin019.webp",
+        "fg_harold008_skin019.webp",
+        "fg_harold012_skin019.webp",
+        "fg_harold011_skin019.webp",
+        "fg_harold009_skin019.webp"
+      ]
+    },
+    "skin021": {
+      "ja": "私服上裸包帯なし",
+      "en": "Casual Outfit - Topless & No Bandages",
+      "files": [
+        "fg_harold001_skin021.webp",
+        "fg_harold002_skin021.webp",
+        "fg_harold003_skin021.webp",
+        "fg_harold004_skin021.webp",
+        "fg_harold005_skin021.webp",
+        "fg_harold007_skin021.webp",
+        "fg_harold006_skin021.webp",
+        "fg_harold010_skin021.webp",
+        "fg_harold013_skin021.webp",
+        "fg_harold008_skin021.webp",
+        "fg_harold012_skin021.webp",
+        "fg_harold011_skin021.webp",
+        "fg_harold009_skin021.webp"
       ]
     },
     "skin050": {
@@ -12158,6 +12335,24 @@
         "fg_eval003_skin005.webp",
         "fg_eval011_skin005.webp",
         "fg_eval010_skin005.webp"
+      ]
+    },
+    "skin009": {
+      "ja": "下着",
+      "en": "Underwear",
+      "files": [
+        "fg_eval001_skin009.webp",
+        "fg_eval002_skin009.webp",
+        "fg_eval004_skin009.webp",
+        "fg_eval005_skin009.webp",
+        "fg_eval006_skin009.webp",
+        "fg_eval008_skin009.webp",
+        "fg_eval007_skin009.webp",
+        "fg_eval012_skin009.webp",
+        "fg_eval009_skin009.webp",
+        "fg_eval003_skin009.webp",
+        "fg_eval011_skin009.webp",
+        "fg_eval010_skin009.webp"
       ]
     }
   },
@@ -13806,6 +14001,144 @@
     }
   },
   "leonhart": {
+    "skin001": {
+      "ja": "煙草なし",
+      "en": "No Cigar",
+      "files": [
+        "fg_leonhart004_skin001.webp",
+        "fg_leonhart001_skin001.webp",
+        "fg_leonhart002_skin001.webp",
+        "fg_leonhart003_skin001.webp",
+        "fg_leonhart005_skin001.webp",
+        "fg_leonhart006_skin001.webp",
+        "fg_leonhart008_skin001.webp",
+        "fg_leonhart007_skin001.webp",
+        "fg_leonhart012_skin001.webp",
+        "fg_leonhart009_skin001.webp",
+        "fg_leonhart013_skin001.webp"
+      ]
+    },
+    "skin002_煙草オン": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_leonhart004_skin002.webp",
+        "fg_leonhart001_skin002.webp",
+        "fg_leonhart002_skin002.webp",
+        "fg_leonhart003_skin002.webp",
+        "fg_leonhart005_skin002.webp",
+        "fg_leonhart006_skin002.webp",
+        "fg_leonhart008_skin002.webp",
+        "fg_leonhart007_skin002.webp",
+        "fg_leonhart012_skin002.webp",
+        "fg_leonhart009_skin002.webp",
+        "fg_leonhart013_skin002.webp"
+      ]
+    },
+    "skin003_上裸": {
+      "ja": "上裸煙草なし",
+      "en": "Topless - No Cigar",
+      "files": [
+        "fg_leonhart004_skin003.webp",
+        "fg_leonhart001_skin003.webp",
+        "fg_leonhart002_skin003.webp",
+        "fg_leonhart003_skin003.webp",
+        "fg_leonhart005_skin003.webp",
+        "fg_leonhart006_skin003.webp",
+        "fg_leonhart008_skin003.webp",
+        "fg_leonhart007_skin003.webp",
+        "fg_leonhart012_skin003.webp",
+        "fg_leonhart009_skin003.webp",
+        "fg_leonhart013_skin003.webp"
+      ]
+    },
+    "skin004_上裸煙草オン": {
+      "ja": "上裸",
+      "en": "Topless",
+      "files": [
+        "fg_leonhart004_skin004.webp",
+        "fg_leonhart001_skin004.webp",
+        "fg_leonhart002_skin004.webp",
+        "fg_leonhart003_skin004.webp",
+        "fg_leonhart005_skin004.webp",
+        "fg_leonhart006_skin004.webp",
+        "fg_leonhart008_skin004.webp",
+        "fg_leonhart007_skin004.webp",
+        "fg_leonhart012_skin004.webp",
+        "fg_leonhart009_skin004.webp",
+        "fg_leonhart013_skin004.webp"
+      ]
+    },
+    "skin009_シャツ": {
+      "ja": "シャツ煙草なし",
+      "en": "Shirt - No Cigar",
+      "files": [
+        "fg_leonhart004_skin009.webp",
+        "fg_leonhart001_skin009.webp",
+        "fg_leonhart002_skin009.webp",
+        "fg_leonhart003_skin009.webp",
+        "fg_leonhart005_skin009.webp",
+        "fg_leonhart006_skin009.webp",
+        "fg_leonhart008_skin009.webp",
+        "fg_leonhart007_skin009.webp",
+        "fg_leonhart012_skin009.webp",
+        "fg_leonhart009_skin009.webp",
+        "fg_leonhart013_skin009.webp"
+      ]
+    },
+    "skin010_シャツ煙草オン": {
+      "ja": "シャツ",
+      "en": "Shirt",
+      "files": [
+        "fg_leonhart004_skin010.webp",
+        "fg_leonhart001_skin010.webp",
+        "fg_leonhart002_skin010.webp",
+        "fg_leonhart003_skin010.webp",
+        "fg_leonhart005_skin010.webp",
+        "fg_leonhart006_skin010.webp",
+        "fg_leonhart008_skin010.webp",
+        "fg_leonhart007_skin010.webp",
+        "fg_leonhart012_skin010.webp",
+        "fg_leonhart009_skin010.webp",
+        "fg_leonhart013_skin010.webp"
+      ]
+    },
+    "skin011_水着": {
+      "ja": "水着煙草なし",
+      "en": "Swimwear - No Cigar",
+      "files": [
+        "fg_leonhart004_skin011.webp",
+        "fg_leonhart001_skin011.webp",
+        "fg_leonhart002_skin011.webp",
+        "fg_leonhart003_skin011.webp",
+        "fg_leonhart005_skin011.webp",
+        "fg_leonhart006_skin011.webp",
+        "fg_leonhart008_skin011.webp",
+        "fg_leonhart007_skin011.webp",
+        "fg_leonhart012_skin011.webp",
+        "fg_leonhart009_skin011.webp",
+        "fg_leonhart013_skin011.webp"
+      ]
+    },
+    "skin012_水着煙草オン": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_leonhart004_skin012.webp",
+        "fg_leonhart001_skin012.webp",
+        "fg_leonhart002_skin012.webp",
+        "fg_leonhart003_skin012.webp",
+        "fg_leonhart005_skin012.webp",
+        "fg_leonhart006_skin012.webp",
+        "fg_leonhart008_skin012.webp",
+        "fg_leonhart007_skin012.webp",
+        "fg_leonhart012_skin012.webp",
+        "fg_leonhart009_skin012.webp",
+        "fg_leonhart013_skin012.webp"
+      ]
+    }
+  },
+  "leonhart_n": {
     "skin001": {
       "ja": "黒服",
       "en": "Black Coat",
@@ -18262,6 +18595,25 @@
         "fg_rothhart004_skin004.webp",
         "fg_rothhart012_skin004.webp"
       ]
+    },
+    "skin008": {
+      "ja": "パジャマナイト",
+      "en": "Pajama Night",
+      "files": [
+        "fg_rothhart013_skin008.webp",
+        "fg_rothhart012_skin008.webp",
+        "fg_rothhart011_skin008.webp",
+        "fg_rothhart010_skin008.webp",
+        "fg_rothhart009_skin008.webp",
+        "fg_rothhart008_skin008.webp",
+        "fg_rothhart007_skin008.webp",
+        "fg_rothhart006_skin008.webp",
+        "fg_rothhart005_skin008.webp",
+        "fg_rothhart004_skin008.webp",
+        "fg_rothhart003_skin008.webp",
+        "fg_rothhart002_skin008.webp",
+        "fg_rothhart001_skin008.webp"
+      ]
     }
   },
   "rougarou": {
@@ -20835,6 +21187,24 @@
         "fg_stalon012_skin013.webp",
         "fg_stalon008_skin013.webp",
         "fg_stalon014_skin013.webp"
+      ]
+    },
+    "skin017": {
+      "ja": "道拓くアークデーモン 水着",
+      "en": "Trailblazing Archdemon Swimwear",
+      "files": [
+        "fg_stalon004_skin017.webp",
+        "fg_stalon001_skin017.webp",
+        "fg_stalon002_skin017.webp",
+        "fg_stalon003_skin017.webp",
+        "fg_stalon006_skin017.webp",
+        "fg_stalon005_skin017.webp",
+        "fg_stalon007_skin017.webp",
+        "fg_stalon009_skin017.webp",
+        "fg_stalon015_skin017.webp",
+        "fg_stalon012_skin017.webp",
+        "fg_stalon008_skin017.webp",
+        "fg_stalon014_skin017.webp"
       ]
     }
   },
@@ -24215,6 +24585,26 @@
         "fg_yuno011_skin023.webp",
         "fg_yuno010_skin023.webp",
         "fg_yuno013_skin023.webp"
+      ]
+    },
+    "skin027": {
+      "ja": "レンタル彼氏 水着",
+      "en": "Rental Partner Swimwear",
+      "files": [
+        "fg_yuno001_skin027.webp",
+        "fg_yuno002_skin027.webp",
+        "fg_yuno003_skin027.webp",
+        "fg_yuno004_skin027.webp",
+        "fg_yuno005_skin027.webp",
+        "fg_yuno007_skin027.webp",
+        "fg_yuno006_skin027.webp",
+        "fg_yuno009_skin027.webp",
+        "fg_yuno012_skin027.webp",
+        "fg_yuno008_skin027.webp",
+        "fg_yuno014_skin027.webp",
+        "fg_yuno011_skin027.webp",
+        "fg_yuno010_skin027.webp",
+        "fg_yuno013_skin027.webp"
       ]
     }
   },

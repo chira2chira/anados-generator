@@ -78,7 +78,8 @@ scripts/
 1. `scripts/buildSpriteNames.js` を `yarn build:sprite-names` で手動実行 → `assets/spriteNames.json` と `public/spriteManifest.json` を生成。
    - 入力: `assets/data/3001.json` (master_galleries) と `assets/data/000_anados.chapter.json` の `settingList` 内 `Assets/UAnados/AnadosCharacter.xlsx:Character` シート (`rows[].strings` の行列形式。`headerRow` 行目の列名でオブジェクト化して使う)。旧 `UAnadosCharacter.json` は使わない。
    - 結合キー: sprite ファイル stem (`fg_<id>_skin***`) ↔ Character シートの `SubFileName` の `/` 以降 → `CharacterName` ↔ `master_galleries.ucharacter_name` → `title_jp` / `title_en` / `title_tw` / `unit_id`。
-     - 1 skin フォルダ内に別 CharacterName のファイルが混在しうる (例: einherjar は `fg_einherjar001_*` = `エインヘリヤル` (ギャラリー未登録) / `fg_einherjar002_*` = `エインヘリヤル2`)。そのためフォルダ内全ファイルの CharacterName 候補を集め、master_galleries にある最初のものを採用する。
+     - 1 skin フォルダ内に別 CharacterName のファイルが混在しうる (例: einherjar は `fg_einherjar001_*` = `エインヘリヤル` (ギャラリー未登録) / `fg_einherjar002_*` = `エインヘリヤル2`)。そのため先にファイルごとの持ち主 (master_galleries に登録された CharacterName) を決め、ファイル名順で最初に見つかった持ち主を skin の持ち主とし、持ち主が一致しないファイルは別キャラ扱いとして skin から除外する (einherjar の `fg_einherjar001_*` はゲーム内ギャラリーに出ないため除外。warn 出力)。Character シートに行がない stem は判定できないので残す。
+       - 持ち主は CharacterName そのままの一致を優先し、なければ末尾 `mini` を外して引く (`mini` 行にしか定義がない表情があるため。例: `fg_rasho006_skin057`)。`mini` 外しを常に行うと、`fg_rai012_skin012` (`ライ覚醒楽器持ち` の表情だが誤って `ライ覚醒mini` にも登録されている) が別 skin の `ライ覚醒` に化けて除外される。
      - 同じ stem に `xxxmini` など別 CharacterName の行が並ぶ (候補には残るがギャラリー未登録なので採用されない)。
    - `<br>` タグは空白に正規化。マッチしない skin はログに warn を出し JSON から除外 (= アプリ側で連番フォールバック)。
    - **表情ソート**: Character シートの `Pattern` (各ファイルの表情名。解決済み CharacterName の行を優先し、なければ同 stem の最初の行。`mini` 行は Pattern が異なることがあるため) と `master_galleries.expression_list` (スペース区切りの表情順リスト) を組み合わせ、各スキンの画像ファイルをゲーム内と同じ順にソートしてから JSON に書き出す。Pattern が expression_list に存在しない場合はファイル名順で末尾に置く。

@@ -146,6 +146,7 @@ function main() {
   const manifest = {};
   const unmatched = [];
   const skinIdCollisions = [];
+  const excludedFiles = [];
 
   for (const sprite of sprites) {
     const spritePath = path.join(SPRITE_DIR, sprite.id);
@@ -167,44 +168,61 @@ function main() {
       if (!fs.statSync(skinPath).isDirectory()) continue;
       const images = fs.readdirSync(skinPath);
       if (images.length === 0) continue;
-      // 同フォルダ内に別 CharacterName のファイルが混在することがある (例: einherjar は
-      // fg_einherjar001_* が "エインヘリヤル" (ギャラリー未登録)、fg_einherjar002_* が
-      // "エインヘリヤル2")。そのため全ファイルの CharacterName 候補をファイル名順に集め、
-      // 後段でギャラリーに登録されている最初のものを採用する。
-      const candidates = [];
-      for (const img of [...images].sort()) {
-        for (const name of subFileMap.get(path.parse(img).name) ?? []) {
-          if (!candidates.includes(name)) candidates.push(name);
-        }
-      }
-      if (candidates.length === 0) {
+      // 各ファイルの持ち主 (master_galleries に登録された CharacterName) を先に決め、
+      // そこから skin の持ち主と載せるファイルを決める。同フォルダ内に別 CharacterName の
+      // ファイルが混在することがあるため (例: einherjar は fg_einherjar001_* が
+      // "エインヘリヤル" (ギャラリー未登録 = ゲーム内ギャラリーに出ない)、fg_einherjar002_* が
+      // "エインヘリヤル2")。
+      // 持ち主は 1 ファイルに複数ありうるため (例: バカラ skin050) 優先順付きの配列で持つ。
+      // CharacterName そのままの一致を優先し、なければ末尾 "mini" を外して引く
+      // (mini 行にしか定義がない表情があるため。例: fg_rasho006_skin057)。そのままの一致を
+      // 優先するのは、fg_rai012_skin012 のように "ライ覚醒楽器持ち" の表情が誤って
+      // "ライ覚醒mini" にも登録されており、mini を外すと別 skin の "ライ覚醒" に一致するため。
+      //   undefined = Character シートに行がない (判定不能なので残す)
+      //   []        = 行はあるがギャラリー未登録 (別キャラ扱いで除外)
+      const ownersOf = (img) => {
+        const names = subFileMap.get(path.parse(img).name);
+        if (!names) return undefined;
+        const exact = names.filter((n) => galleryMap.has(n));
+        if (exact.length > 0) return exact;
+        return [...new Set(names.map((n) => n.replace(/mini$/, "")))].filter((n) =>
+          galleryMap.has(n)
+        );
+      };
+      const owners = new Map([...images].sort().map((img) => [img, ownersOf(img)]));
+      // skin の持ち主 = ファイル名順で最初に見つかった登録名
+      const resolved = [...owners.values()].find((o) => o?.length > 0)?.[0];
+      if (!resolved) {
+        const names = [
+          ...new Set(images.flatMap((img) => subFileMap.get(path.parse(img).name) ?? [])),
+        ];
         unmatched.push(
-          `${sprite.id}/${skinFolder} (stem=${path.parse(images[0]).name})`
+          names.length === 0
+            ? `${sprite.id}/${skinFolder} (stem=${path.parse(images[0]).name})`
+            : `${sprite.id}/${skinFolder} (CharacterName=${names.join(" | ")})`
         );
         continue;
       }
-      // CharacterName 候補のうち master_galleries に登録されている最初のものを採用
-      let title;
-      let resolved;
-      for (const name of candidates) {
-        const t = galleryMap.get(name);
-        if (t) {
-          title = t;
-          resolved = name;
-          break;
-        }
-      }
-      if (!title) {
-        unmatched.push(
-          `${sprite.id}/${skinFolder} (CharacterName=${candidates.join(" | ")})`
+      const title = galleryMap.get(resolved);
+      const isOwn = (img) => {
+        const o = owners.get(img);
+        return o === undefined || o.includes(resolved);
+      };
+      const ownImages = images.filter(isOwn);
+      for (const img of images) {
+        if (isOwn(img)) continue;
+        const o = owners.get(img);
+        excludedFiles.push(
+          o.length === 0
+            ? `${sprite.id}/${skinFolder}/${img} (ギャラリー未登録 / resolved=${resolved})`
+            : `${sprite.id}/${skinFolder}/${img} (別のギャラリー登録名 ${o.join(" | ")} / resolved=${resolved})`
         );
-        continue;
       }
 
       // expression_list の順にファイルをソートする。
       // Pattern が expression_list にない場合はファイル名順で末尾に置く。
       const expressionList = title.expressionList ?? [];
-      const sortedImages = [...images].sort((a, b) => {
+      const sortedImages = [...ownImages].sort((a, b) => {
         const aPattern = getPattern(resolved, path.parse(a).name) ?? "";
         const bPattern = getPattern(resolved, path.parse(b).name) ?? "";
         const aIdx = expressionList.indexOf(aPattern);
@@ -303,6 +321,10 @@ function main() {
   if (missingSprites.length > 0) {
     console.warn(`立ち絵なし skin (master_galleries にあるが sprite 未配置): ${missingSprites.length} 件`);
     for (const m of missingSprites) console.warn(`  - ${m}`);
+  }
+  if (excludedFiles.length > 0) {
+    console.warn(`別 CharacterName のため除外したファイル: ${excludedFiles.length} 件`);
+    for (const e of excludedFiles) console.warn(`  - ${e}`);
   }
   if (skinIdCollisions.length > 0) {
     console.warn(`skin id 衝突: ${skinIdCollisions.length} 件 (sprite 名付与で一意化)`);

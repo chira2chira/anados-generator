@@ -6326,7 +6326,6 @@
       "ja": "通常",
       "en": "Standard",
       "files": [
-        "fg_einherjar001_skin001.webp",
         "fg_einherjar002_skin001.webp"
       ]
     },
@@ -6334,7 +6333,6 @@
       "ja": "鎧なし",
       "en": "Unarmored",
       "files": [
-        "fg_einherjar001_skin003.webp",
         "fg_einherjar002_skin003.webp"
       ]
     },
@@ -6342,7 +6340,6 @@
       "ja": "マントなし",
       "en": "No Cloak",
       "files": [
-        "fg_einherjar001_skin005.webp",
         "fg_einherjar002_skin005.webp"
       ]
     },
@@ -6350,7 +6347,6 @@
       "ja": "マントと鎧なし",
       "en": "No Cloak - Unarmored",
       "files": [
-        "fg_einherjar001_skin007.webp",
         "fg_einherjar002_skin007.webp"
       ]
     },
@@ -6358,7 +6354,6 @@
       "ja": "水着",
       "en": "Swimwear",
       "files": [
-        "fg_einherjar001_skin015.webp",
         "fg_einherjar002_skin015.webp"
       ]
     },

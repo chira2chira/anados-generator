@@ -2705,7 +2705,6 @@
       "nameEn": "Standard",
       "nameZh": "平時",
       "images": [
-        "https://sprites.you-kai.net/einherjar/skin001/fg_einherjar001_skin001.webp",
         "https://sprites.you-kai.net/einherjar/skin001/fg_einherjar002_skin001.webp"
       ]
     },
@@ -2715,7 +2714,6 @@
       "nameEn": "No Cloak",
       "nameZh": "沒披風",
       "images": [
-        "https://sprites.you-kai.net/einherjar/skin005/fg_einherjar001_skin005.webp",
         "https://sprites.you-kai.net/einherjar/skin005/fg_einherjar002_skin005.webp"
       ]
     },
@@ -2725,7 +2723,6 @@
       "nameEn": "Unarmored",
       "nameZh": "沒盔甲",
       "images": [
-        "https://sprites.you-kai.net/einherjar/skin003/fg_einherjar001_skin003.webp",
         "https://sprites.you-kai.net/einherjar/skin003/fg_einherjar002_skin003.webp"
       ]
     },
@@ -2735,7 +2732,6 @@
       "nameEn": "No Cloak - Unarmored",
       "nameZh": "沒披風與盔甲",
       "images": [
-        "https://sprites.you-kai.net/einherjar/skin007/fg_einherjar001_skin007.webp",
         "https://sprites.you-kai.net/einherjar/skin007/fg_einherjar002_skin007.webp"
       ]
     },
@@ -2745,7 +2741,6 @@
       "nameEn": "Swimwear",
       "nameZh": "泳裝",
       "images": [
-        "https://sprites.you-kai.net/einherjar/skin015/fg_einherjar001_skin015.webp",
         "https://sprites.you-kai.net/einherjar/skin015/fg_einherjar002_skin015.webp"
       ]
     },

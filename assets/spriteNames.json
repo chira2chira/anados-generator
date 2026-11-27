@@ -4433,103 +4433,6 @@
       ]
     }
   },
-  "salaryman": {
-    "skin001": {
-      "ja": "通常",
-      "en": "Standard",
-      "files": [
-        "fg_salaryman003_skin001.webp",
-        "fg_salaryman004_skin001.webp",
-        "fg_salaryman005_skin001.webp",
-        "fg_salaryman006_skin001.webp",
-        "fg_salaryman008_skin001.webp",
-        "fg_salaryman007_skin001.webp",
-        "fg_salaryman010_skin001.webp",
-        "fg_salaryman013_skin001.webp",
-        "fg_salaryman009_skin001.webp",
-        "fg_salaryman011_skin001.webp",
-        "fg_salaryman012_skin001.webp",
-        "fg_salaryman002_skin001.webp",
-        "fg_salaryman001_skin001.webp"
-      ]
-    },
-    "skin002": {
-      "ja": "鞄なし",
-      "en": "No Bag",
-      "files": [
-        "fg_salaryman003_skin002.webp",
-        "fg_salaryman004_skin002.webp",
-        "fg_salaryman005_skin002.webp",
-        "fg_salaryman006_skin002.webp",
-        "fg_salaryman008_skin002.webp",
-        "fg_salaryman007_skin002.webp",
-        "fg_salaryman010_skin002.webp",
-        "fg_salaryman013_skin002.webp",
-        "fg_salaryman009_skin002.webp",
-        "fg_salaryman011_skin002.webp",
-        "fg_salaryman012_skin002.webp",
-        "fg_salaryman002_skin002.webp",
-        "fg_salaryman001_skin002.webp"
-      ]
-    },
-    "skin003": {
-      "ja": "ハンカチなし",
-      "en": "No Handkerchief",
-      "files": [
-        "fg_salaryman003_skin003.webp",
-        "fg_salaryman004_skin003.webp",
-        "fg_salaryman005_skin003.webp",
-        "fg_salaryman006_skin003.webp",
-        "fg_salaryman008_skin003.webp",
-        "fg_salaryman007_skin003.webp",
-        "fg_salaryman010_skin003.webp",
-        "fg_salaryman013_skin003.webp",
-        "fg_salaryman009_skin003.webp",
-        "fg_salaryman011_skin003.webp",
-        "fg_salaryman012_skin003.webp",
-        "fg_salaryman002_skin003.webp",
-        "fg_salaryman001_skin003.webp"
-      ]
-    },
-    "skin004": {
-      "ja": "手ぶら",
-      "en": "Empty-Handed",
-      "files": [
-        "fg_salaryman003_skin004.webp",
-        "fg_salaryman004_skin004.webp",
-        "fg_salaryman005_skin004.webp",
-        "fg_salaryman006_skin004.webp",
-        "fg_salaryman008_skin004.webp",
-        "fg_salaryman007_skin004.webp",
-        "fg_salaryman010_skin004.webp",
-        "fg_salaryman013_skin004.webp",
-        "fg_salaryman009_skin004.webp",
-        "fg_salaryman011_skin004.webp",
-        "fg_salaryman012_skin004.webp",
-        "fg_salaryman002_skin004.webp",
-        "fg_salaryman001_skin004.webp"
-      ]
-    },
-    "skin005": {
-      "ja": "水着",
-      "en": "Swimwear",
-      "files": [
-        "fg_salaryman003_skin005.webp",
-        "fg_salaryman004_skin005.webp",
-        "fg_salaryman005_skin005.webp",
-        "fg_salaryman006_skin005.webp",
-        "fg_salaryman008_skin005.webp",
-        "fg_salaryman007_skin005.webp",
-        "fg_salaryman010_skin005.webp",
-        "fg_salaryman013_skin005.webp",
-        "fg_salaryman009_skin005.webp",
-        "fg_salaryman011_skin005.webp",
-        "fg_salaryman012_skin005.webp",
-        "fg_salaryman002_skin005.webp",
-        "fg_salaryman001_skin005.webp"
-      ]
-    }
-  },
   "corca": {
     "skin001": {
       "ja": "通常",
@@ -5186,6 +5089,24 @@
         "fg_dion008_skin011.webp",
         "fg_dion009_skin011.webp",
         "fg_dion010_skin011.webp"
+      ]
+    },
+    "skin050": {
+      "ja": "トレトレ倉庫のガバガバセキュリティ",
+      "en": "Toretore Warehouse Lax Security Man",
+      "files": [
+        "fg_dion001_skin050.webp",
+        "fg_dion002_skin050.webp",
+        "fg_dion003_skin050.webp",
+        "fg_dion004_skin050.webp",
+        "fg_dion005_skin050.webp",
+        "fg_dion007_skin050.webp",
+        "fg_dion006_skin050.webp",
+        "fg_dion012_skin050.webp",
+        "fg_dion011_skin050.webp",
+        "fg_dion008_skin050.webp",
+        "fg_dion009_skin050.webp",
+        "fg_dion010_skin050.webp"
       ]
     }
   },
@@ -6893,6 +6814,163 @@
         "fg_falk010_skin002.webp",
         "fg_falk009_skin002.webp",
         "fg_falk012_skin002.webp"
+      ]
+    }
+  },
+  "salaryman": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_salaryman003_skin001.webp",
+        "fg_salaryman004_skin001.webp",
+        "fg_salaryman005_skin001.webp",
+        "fg_salaryman006_skin001.webp",
+        "fg_salaryman008_skin001.webp",
+        "fg_salaryman007_skin001.webp",
+        "fg_salaryman010_skin001.webp",
+        "fg_salaryman013_skin001.webp",
+        "fg_salaryman009_skin001.webp",
+        "fg_salaryman011_skin001.webp",
+        "fg_salaryman012_skin001.webp",
+        "fg_salaryman002_skin001.webp",
+        "fg_salaryman001_skin001.webp"
+      ]
+    },
+    "skin002": {
+      "ja": "鞄なし",
+      "en": "No Bag",
+      "files": [
+        "fg_salaryman003_skin002.webp",
+        "fg_salaryman004_skin002.webp",
+        "fg_salaryman005_skin002.webp",
+        "fg_salaryman006_skin002.webp",
+        "fg_salaryman008_skin002.webp",
+        "fg_salaryman007_skin002.webp",
+        "fg_salaryman010_skin002.webp",
+        "fg_salaryman013_skin002.webp",
+        "fg_salaryman009_skin002.webp",
+        "fg_salaryman011_skin002.webp",
+        "fg_salaryman012_skin002.webp",
+        "fg_salaryman002_skin002.webp",
+        "fg_salaryman001_skin002.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "ハンカチなし",
+      "en": "No Handkerchief",
+      "files": [
+        "fg_salaryman003_skin003.webp",
+        "fg_salaryman004_skin003.webp",
+        "fg_salaryman005_skin003.webp",
+        "fg_salaryman006_skin003.webp",
+        "fg_salaryman008_skin003.webp",
+        "fg_salaryman007_skin003.webp",
+        "fg_salaryman010_skin003.webp",
+        "fg_salaryman013_skin003.webp",
+        "fg_salaryman009_skin003.webp",
+        "fg_salaryman011_skin003.webp",
+        "fg_salaryman012_skin003.webp",
+        "fg_salaryman002_skin003.webp",
+        "fg_salaryman001_skin003.webp"
+      ]
+    },
+    "skin004": {
+      "ja": "手ぶら",
+      "en": "Empty-Handed",
+      "files": [
+        "fg_salaryman003_skin004.webp",
+        "fg_salaryman004_skin004.webp",
+        "fg_salaryman005_skin004.webp",
+        "fg_salaryman006_skin004.webp",
+        "fg_salaryman008_skin004.webp",
+        "fg_salaryman007_skin004.webp",
+        "fg_salaryman010_skin004.webp",
+        "fg_salaryman013_skin004.webp",
+        "fg_salaryman009_skin004.webp",
+        "fg_salaryman011_skin004.webp",
+        "fg_salaryman012_skin004.webp",
+        "fg_salaryman002_skin004.webp",
+        "fg_salaryman001_skin004.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_salaryman003_skin005.webp",
+        "fg_salaryman004_skin005.webp",
+        "fg_salaryman005_skin005.webp",
+        "fg_salaryman006_skin005.webp",
+        "fg_salaryman008_skin005.webp",
+        "fg_salaryman007_skin005.webp",
+        "fg_salaryman010_skin005.webp",
+        "fg_salaryman013_skin005.webp",
+        "fg_salaryman009_skin005.webp",
+        "fg_salaryman011_skin005.webp",
+        "fg_salaryman012_skin005.webp",
+        "fg_salaryman002_skin005.webp",
+        "fg_salaryman001_skin005.webp"
+      ]
+    },
+    "skin050": {
+      "ja": "サンタ・ロジの新米物流部長",
+      "en": "Santa's Logistics Rookie Manager",
+      "files": [
+        "fg_salaryman001_skin050.webp",
+        "fg_salaryman005_skin050.webp",
+        "fg_salaryman009_skin050.webp",
+        "fg_salaryman012_skin050.webp",
+        "fg_salaryman013_skin050.webp",
+        "fg_salaryman015_skin050.webp",
+        "fg_salaryman014_skin050.webp",
+        "fg_salaryman020_skin050.webp",
+        "fg_salaryman023_skin050.webp",
+        "fg_salaryman016_skin050.webp",
+        "fg_salaryman006_skin050.webp",
+        "fg_salaryman021_skin050.webp",
+        "fg_salaryman022_skin050.webp",
+        "fg_salaryman024_skin050.webp",
+        "fg_salaryman010_skin050.webp",
+        "fg_salaryman002_skin050.webp",
+        "fg_salaryman017_skin050.webp",
+        "fg_salaryman011_skin050.webp",
+        "fg_salaryman018_skin050.webp",
+        "fg_salaryman003_skin050.webp",
+        "fg_salaryman019_skin050.webp",
+        "fg_salaryman004_skin050.webp",
+        "fg_salaryman007_skin050.webp",
+        "fg_salaryman008_skin050.webp"
+      ]
+    },
+    "skin051": {
+      "ja": "サンタ・ロジの新米物流部長 水着",
+      "en": "Santa's Logistics Rookie Manager Swimwear",
+      "files": [
+        "fg_salaryman001_skin051.webp",
+        "fg_salaryman005_skin051.webp",
+        "fg_salaryman009_skin051.webp",
+        "fg_salaryman012_skin051.webp",
+        "fg_salaryman013_skin051.webp",
+        "fg_salaryman015_skin051.webp",
+        "fg_salaryman014_skin051.webp",
+        "fg_salaryman020_skin051.webp",
+        "fg_salaryman023_skin051.webp",
+        "fg_salaryman016_skin051.webp",
+        "fg_salaryman006_skin051.webp",
+        "fg_salaryman021_skin051.webp",
+        "fg_salaryman022_skin051.webp",
+        "fg_salaryman024_skin051.webp",
+        "fg_salaryman010_skin051.webp",
+        "fg_salaryman002_skin051.webp",
+        "fg_salaryman017_skin051.webp",
+        "fg_salaryman011_skin051.webp",
+        "fg_salaryman018_skin051.webp",
+        "fg_salaryman003_skin051.webp",
+        "fg_salaryman019_skin051.webp",
+        "fg_salaryman004_skin051.webp",
+        "fg_salaryman007_skin051.webp",
+        "fg_salaryman008_skin051.webp"
       ]
     }
   },
@@ -16659,6 +16737,24 @@
         "fg_pollon_orta008_skin057.webp",
         "fg_pollon_orta011_skin057.webp",
         "fg_pollon_orta010_skin057.webp"
+      ]
+    },
+    "skin101": {
+      "ja": "ポロンとオルタ",
+      "en": "Pollon & Orta",
+      "files": [
+        "fg_pollon_orta001_skin101.webp",
+        "fg_pollon_orta002_skin101.webp",
+        "fg_pollon_orta003_skin101.webp",
+        "fg_pollon_orta004_skin101.webp",
+        "fg_pollon_orta007_skin101.webp",
+        "fg_pollon_orta005_skin101.webp",
+        "fg_pollon_orta008_skin101.webp",
+        "fg_pollon_orta006_skin101.webp",
+        "fg_pollon_orta012_skin101.webp",
+        "fg_pollon_orta009_skin101.webp",
+        "fg_pollon_orta011_skin101.webp",
+        "fg_pollon_orta010_skin101.webp"
       ]
     }
   },

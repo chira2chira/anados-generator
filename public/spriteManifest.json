@@ -7556,6 +7556,26 @@
   ],
   "5037": [
     {
+      "id": "skin101",
+      "nameJa": "ポロンとオルタ",
+      "nameEn": "Pollon & Orta",
+      "nameZh": "波隆與歐爾塔",
+      "images": [
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta001_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta002_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta003_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta004_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta007_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta005_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta008_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta006_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta012_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta009_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta011_skin101.webp",
+        "https://sprites.you-kai.net/pollon_orta/skin101/fg_pollon_orta010_skin101.webp"
+      ]
+    },
+    {
       "id": "skin001",
       "nameJa": "ポロン",
       "nameEn": "Pollon",
@@ -27593,6 +27613,94 @@
         "https://sprites.you-kai.net/jade/skin053/fg_jade010_skin053.webp",
         "https://sprites.you-kai.net/jade/skin053/fg_jade009_skin053.webp",
         "https://sprites.you-kai.net/jade/skin053/fg_jade002_skin053.webp"
+      ]
+    }
+  ],
+  "6145": [
+    {
+      "id": "skin050",
+      "nameJa": "サンタ・ロジの新米物流部長",
+      "nameEn": "Santa's Logistics Rookie Manager",
+      "nameZh": "聖誕物流的菜鳥物流部長",
+      "images": [
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman001_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman005_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman009_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman012_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman013_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman015_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman014_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman020_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman023_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman016_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman006_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman021_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman022_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman024_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman010_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman002_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman017_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman011_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman018_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman003_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman019_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman004_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman007_skin050.webp",
+        "https://sprites.you-kai.net/salaryman/skin050/fg_salaryman008_skin050.webp"
+      ]
+    },
+    {
+      "id": "skin051",
+      "nameJa": "サンタ・ロジの新米物流部長 水着",
+      "nameEn": "Santa's Logistics Rookie Manager Swimwear",
+      "nameZh": "聖誕物流的菜鳥物流部長 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman001_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman005_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman009_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman012_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman013_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman015_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman014_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman020_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman023_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman016_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman006_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman021_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman022_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman024_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman010_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman002_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman017_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman011_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman018_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman003_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman019_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman004_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman007_skin051.webp",
+        "https://sprites.you-kai.net/salaryman/skin051/fg_salaryman008_skin051.webp"
+      ]
+    }
+  ],
+  "6146": [
+    {
+      "id": "skin050",
+      "nameJa": "トレトレ倉庫のガバガバセキュリティ",
+      "nameEn": "Toretore Warehouse Lax Security Man",
+      "nameZh": "特雷特雷倉庫的鬆鬆保全",
+      "images": [
+        "https://sprites.you-kai.net/dion/skin050/fg_dion001_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion002_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion003_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion004_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion005_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion007_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion006_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion012_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion011_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion008_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion009_skin050.webp",
+        "https://sprites.you-kai.net/dion/skin050/fg_dion010_skin050.webp"
       ]
     }
   ],

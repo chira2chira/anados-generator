@@ -186,10 +186,6 @@
   sortIndex: c
   nameJa: クラブ
   nameEn: Clubs
-- id: salaryman
-  sortIndex: c
-  nameJa: サラリーマン
-  nameEn: Company Employee
 - id: corca
   sortIndex: c
   nameJa: コルカ
@@ -294,6 +290,10 @@
   sortIndex: f
   nameJa: ファルク
   nameEn: Farouk
+- id: salaryman
+  sortIndex: f
+  nameJa: フェデリクス
+  nameEn: Federicus
 - id: fin
   sortIndex: f
   nameJa: フィン

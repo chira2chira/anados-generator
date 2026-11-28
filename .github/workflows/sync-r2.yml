@@ -1,6 +1,6 @@
-# 立ち絵画像 (public/static/image/sprite) を Cloudflare R2 に同期する。
-# 画像は Vercel のデプロイに含めず R2 (カスタムドメイン sprites.you-kai.net) から配信するため、
-# master への push をトリガに差分をアップロードする。アプリ (Vercel) との反映の時差は許容。
+# 立ち絵画像 (public/static/image/sprite) と立ち絵 manifest (public/spriteManifest.json) を
+# Cloudflare R2 に同期する。どちらも R2 (カスタムドメイン sprites.you-kai.net) から配信するため、
+# master への push をトリガにアップロードする。アプリ (Vercel) との反映の時差は許容。
 name: Sync sprite images to R2
 
 on:
@@ -9,6 +9,7 @@ on:
     paths:
       - "public/static/image/sprite/**"
       - "assets/spriteFiles.json"
+      - "public/spriteManifest.json"
       - "scripts/buildSpriteFiles.js"
       - ".github/workflows/sync-r2.yml"
   workflow_dispatch:
@@ -49,6 +50,18 @@ jobs:
             --size-only \
             --cache-control "public, max-age=31536000, immutable" \
             --content-type image/webp \
+            --no-progress
+      # manifest は画像の絶対 URL を含むため、画像の同期 (上のステップ) が終わってから上げる
+      # (先に上げると未アップロードの画像を指す期間ができる)。
+      # 同名で内容が変わるファイルなので sync (--size-only) ではなく毎回 cp で上書きする。
+      # Cache-Control は短め (15 分)。R2 配信なので Vercel の Edge Requests 制限を気にする必要がなく、
+      # sprite 追加を外部 (you-kai.net 等) に早く反映させることを優先する。
+      - name: Upload sprite manifest to R2
+        run: |
+          aws s3 cp public/spriteManifest.json "s3://${R2_BUCKET}/_meta/spriteManifest.json" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --cache-control "public, max-age=900" \
+            --content-type "application/json; charset=utf-8" \
             --no-progress
 
   # assets/spriteFiles.json は画像ディレクトリの一覧をコミットしたもの (Vercel ビルドは画像を

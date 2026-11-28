@@ -19,8 +19,10 @@ import { NextResponse } from "next/server";
 // リクエスト自体が飛ばないので middleware invocation も発生しない。
 export function middleware() {
   const res = NextResponse.next();
-  // 外部 (you-kai.net 等) が直接 fetch する立ち絵 manifest。
-  // sprite 追加時に内容が変わるため immutable にはせず 8 時間で再取得させる。
+  // 外部 (you-kai.net 等) が直接 fetch する立ち絵 manifest (旧配信元)。
+  // 正規の配信元は R2 (https://sprites.you-kai.net/_meta/spriteManifest.json, max-age=900)。
+  // こちらは移行完了までの互換用なので、Vercel の Edge Requests 節約のため 8 時間のまま。
+  // 利用者が R2 に移行したら public/ からの配信ごと (この middleware も) 削除してよい。
   res.headers.set("Cache-Control", "public, max-age=28800");
   // Vercel は静的ファイルに ACAO: * を付けるが、その挙動に依存せず明示する。
   res.headers.set("Access-Control-Allow-Origin", "*");

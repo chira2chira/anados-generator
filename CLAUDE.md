@@ -26,7 +26,8 @@ assets/
 
 public/
   spriteManifest.json     # buildSpriteNames.js で生成する unit_id ベースの立ち絵 manifest
-                          # (リポ管理 / 外部から直接 fetch される静的配信ファイル)
+                          # (リポ管理 / GitHub Actions で R2 にアップロードし外部配信。
+                          #  Vercel からの配信は移行完了までの互換用)
   static/image/sprite/<spriteId>/<skinFolder>/fg_***.webp
                           # 立ち絵画像 (リポにコミット / ~2.1GB)。GitHub Actions で
                           # Cloudflare R2 に同期し、本番は R2 から配信する
@@ -67,7 +68,7 @@ scripts/
   buildSpriteFiles.js     # 画像ディレクトリ → spriteFiles.json 生成 (sprite 追加時に必ず実行)
 
 .github/workflows/
-  sync-r2.yml             # master push で立ち絵画像を R2 に同期 + spriteFiles.json の更新漏れチェック
+  sync-r2.yml             # master push で立ち絵画像 + spriteManifest.json を R2 に同期 + spriteFiles.json の更新漏れチェック
 
 .env.production           # NEXT_PUBLIC_SPRITE_BASE_URL (本番の立ち絵配信元 = R2) (リポ管理)
 .vercelignore             # public/static/image/sprite を Vercel のデプロイから除外 (R2 配信のため)
@@ -99,9 +100,11 @@ scripts/
 - 計測単位は GB-month (プロジェクトごとの日次最大保存量を請求期間で合算)。古いデプロイを削除しても、その請求期間にすでに積み上がった分は減らない。効果は日次の保存量の推移で確認する。
 
 - バケット `anados-sprites` / カスタムドメイン `https://sprites.you-kai.net`。オブジェクトキーは `public/static/image/sprite/` 以下のパスそのまま (`<spriteId>/<skinFolder>/fg_***.webp`)。
-- 同期: `.github/workflows/sync-r2.yml` が master への push (画像 / spriteFiles.json 変更時) で `aws s3 sync` を実行。手動実行 (workflow_dispatch) も可。GitHub Secrets `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` が必要。アプリ (Vercel) と画像 (R2) の反映には数分の時差がある (許容済み)。
+  - 画像以外 (manifest 等のメタデータ) は `_meta/` 配下に置く。spriteId (英小文字 + 数字) と衝突しない名前にするため `_` 始まり (`.` 始まりは WAF 等で隠しファイル扱いされうるので避けた)。将来画像の sync に `--delete` を付ける場合は `--exclude "_meta/*"` が必須。
+- 同期: `.github/workflows/sync-r2.yml` が master への push (画像 / spriteFiles.json / spriteManifest.json 変更時) で `aws s3 sync` を実行。手動実行 (workflow_dispatch) も可。GitHub Secrets `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` が必要。アプリ (Vercel) と画像 (R2) の反映には数分の時差がある (許容済み)。
   - `--size-only` 必須。checkout でファイルの mtime が更新されるため、デフォルト判定だと毎回全件再アップロードになる。
   - `--delete` なし。既存ファイルは上書きせず追加のみの運用 (sync 時にオブジェクトへ Cache-Control `max-age=31536000, immutable` を付与しているため)。
+  - 画像の同期後に `public/spriteManifest.json` を `s3://anados-sprites/_meta/spriteManifest.json` へ `aws s3 cp` で毎回上書きアップロードする (同名で内容が変わるため sync / `--size-only` は使わない。Cache-Control `public, max-age=900`)。manifest は画像の絶対 URL を含むので、未アップロードの画像を指さないよう必ず画像同期の後に上げる。
   - 同 workflow の `check-sprite-files` ジョブが `spriteFiles.json` の更新漏れを検出して失敗する。
 - 配信元は `NEXT_PUBLIC_SPRITE_BASE_URL` (`.env.production`) で切り替え。未設定の `yarn dev` では `/static/image/sprite` (public/) から配信されるので、push 前に新規 sprite をローカル確認できる。`yarn build` / `yarn start` は R2 を参照する。
 - **CORS 必須**: 立ち絵は `stage.toDataURL()` で合成画像にするため、`addAdditionalImage` (`talkCanvasUtil.ts`) で `crossOrigin = "anonymous"` を付けて読み込む。レスポンスに `Access-Control-Allow-Origin` がないと画像の読み込み自体が失敗する。
@@ -114,15 +117,19 @@ scripts/
 
 ## 立ち絵データの外部公開
 
-`https://you-kai.net/` 等の外部オリジンから `unit_id` 指定で立ち絵を取得するための口。**静的 JSON 配信 (推奨) と API ルート (旧方式) の 2 系統がある**。
+`https://you-kai.net/` 等の外部オリジンから `unit_id` 指定で立ち絵を取得するための口。**R2 の静的 JSON 配信 (推奨) / Vercel の静的 JSON 配信 (互換) / API ルート (旧方式) の 3 系統がある**。
 
-### 静的 JSON 配信 (推奨)
+### 静的 JSON 配信 (R2 / 推奨)
 
-`GET https://anados-generator.vercel.app/spriteManifest.json` で manifest 全体 (`unit_id → skin[]`、R2 の画像絶対 URL 込み) をそのまま取得する。you-kai.net 側は相対パス / 絶対 URL のどちらでも表示できるよう対応済み。`src/middleware.ts` で `Cache-Control: public, max-age=28800` (8 時間) と CORS 全許可を付与済み。
+`GET https://sprites.you-kai.net/_meta/spriteManifest.json` で manifest 全体 (`unit_id → skin[]`、R2 の画像絶対 URL 込み) をそのまま取得する。you-kai.net 側は相対パス / 絶対 URL のどちらでも表示できるよう対応済み。
 
-- 全部入りで生 1.3MB だが gzip 92KB / brotli 46KB。ブラウザキャッシュが効くので実質 8 時間に 1 リクエスト。
+- `sync-r2.yml` がアップロード時に `Cache-Control: public, max-age=900` (15 分) を付与。Vercel の Edge Requests を消費しないので短くしてある。CORS は R2 バケットの CORS ポリシー (`*` 許可) で付く。
+- 全部入りで生 1.3MB だが gzip 92KB / brotli 46KB (Cloudflare が配信時に圧縮)。
 - API 版の 2 エンドポイント (skin 一覧 → 画像一覧) を 1 リクエストに畳める。
-- serverless 関数を経由しないため Function Invocations も消費しない。
+
+### 静的 JSON 配信 (Vercel / 互換用)
+
+`GET https://anados-generator.vercel.app/spriteManifest.json`。R2 移行前の配信元。`src/middleware.ts` で `Cache-Control: public, max-age=28800` (8 時間、Edge Requests 節約のため据え置き) と CORS 全許可を付与。**利用者 (you-kai.net) が R2 の URL に移行したら middleware ごと削除してよい** (`public/spriteManifest.json` は API ルートが静的 import しているので、API ルート削除まではファイル自体は残す)。
 
 ### API ルート (旧方式 / 移行後は削除予定)
 
@@ -153,7 +160,7 @@ yarn build:sprite-files   # public/static/image/sprite の一覧から assets/sp
 3. `yarn build:sprite-files` を実行して `assets/spriteFiles.json` を更新 (**必須**。忘れるとアプリに新 sprite が出ない。GitHub Actions の `check-sprite-files` ジョブが失敗して気付ける)。
 4. (skin 名をマスターから反映 / 外部配信に反映したい場合) `assets/data/` を最新化し、`yarn build:sprite-names` を実行して `assets/spriteNames.json` と `public/spriteManifest.json` を更新。
 5. `yarn dev` で動作確認 (ローカルは public/ から配信)。
-6. master に push → Vercel がアプリを、GitHub Actions が画像を R2 に反映する。
+6. master に push → Vercel がアプリを、GitHub Actions が画像と `spriteManifest.json` を R2 に反映する。
 
 ## 注意点
 
@@ -165,5 +172,5 @@ yarn build:sprite-files   # public/static/image/sprite の一覧から assets/sp
   - middleware はレスポンス生成後にヘッダーを差し替えられるため唯一効く経路。`matcher` で `/spriteManifest.json` に限定しており、ページ (i18n locale prefix 付き) や `/_next/static` には影響しない。
   - middleware は `next start` でローカル検証できる (`curl -I http://localhost:3000/spriteManifest.json`)。
   - 立ち絵画像は R2 配信のため middleware の対象外。Cache-Control (`max-age=31536000, immutable`) は sync 時に R2 のオブジェクトへ付与している。**既存ファイルを上書きせず追加のみ**という運用が前提。同名ファイルを差し替える場合は、この設定の見直しに加え、sync が `--size-only` なのでサイズが同じだと上書きされない点と、Cloudflare のキャッシュ削除が必要な点に注意。
-  - `/spriteManifest.json` は sprite 追加で内容が変わるため `max-age=28800` (8 時間)。
+  - Vercel の `/spriteManifest.json` は sprite 追加で内容が変わるため `max-age=28800` (8 時間)。R2 側は `max-age=900`。
 - Konva 描画は `TalkGenerator` で Stage を 1 つ作り、`bgLayer` (背景) / 任意の追加 Layer (Image/Sprite) / `uiLayer` (会話ウィンドウ) の順で重ねる。レイヤー順は `SpriteAdd` の上下ボタンで `moveUp` / `moveDown` する。

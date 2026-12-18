@@ -10107,7 +10107,7 @@
     {
       "id": "skin001",
       "nameJa": "やられ上等エロレスヒール",
-      "nameEn": "Naughty Butt-Kicked",
+      "nameEn": "Butt-Kicked Heel",
       "nameZh": "喜被幹的色情摔角反派",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin001/fg_roguebashkar001_skin001.webp",
@@ -10139,7 +10139,7 @@
     {
       "id": "skin002",
       "nameJa": "やられ上等エロレスヒール コートなし",
-      "nameEn": "Naughty Butt-Kicked No Coat",
+      "nameEn": "Butt-Kicked Heel No Coat",
       "nameZh": "喜被幹的色情摔角反派 沒大衣",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin002/fg_roguebashkar001_skin002.webp",
@@ -10171,7 +10171,7 @@
     {
       "id": "skin003",
       "nameJa": "やられ上等エロレスヒール コートなしグローブなし",
-      "nameEn": "Naughty Butt-Kicked No Coat & No Gloves",
+      "nameEn": "Butt-Kicked Heel No Coat & No Gloves",
       "nameZh": "喜被幹的色情摔角反派 沒大衣沒手套",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin003/fg_roguebashkar001_skin003.webp",
@@ -10203,7 +10203,7 @@
     {
       "id": "skin004",
       "nameJa": "やられ上等エロレスヒール 上裸",
-      "nameEn": "Naughty Butt-Kicked Topless",
+      "nameEn": "Butt-Kicked Heel Topless",
       "nameZh": "喜被幹的色情摔角反派 裸上身",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin004/fg_roguebashkar001_skin004.webp",
@@ -10235,7 +10235,7 @@
     {
       "id": "skin005",
       "nameJa": "やられ上等エロレスヒール 水着",
-      "nameEn": "Naughty Butt-Kicked Swimwear",
+      "nameEn": "Butt-Kicked Heel Swimwear",
       "nameZh": "喜被幹的色情摔角反派 泳裝",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin005/fg_roguebashkar001_skin005.webp",
@@ -10267,7 +10267,7 @@
     {
       "id": "skin009",
       "nameJa": "やられ上等エロレスヒール 水着海水パンツなし",
-      "nameEn": "Naughty Butt-Kicked Swimwear - No Swim Trunks",
+      "nameEn": "Butt-Kicked Heel Swimwear - No Swim Trunks",
       "nameZh": "喜被幹的色情摔角反派 泳裝沒海灘褲",
       "images": [
         "https://sprites.you-kai.net/bashkar_2/skin009/fg_roguebashkar001_skin009.webp",
@@ -16001,6 +16001,330 @@
       ]
     }
   ],
+  "5122": [
+    {
+      "id": "skin051",
+      "nameJa": "スマイルデリバリー",
+      "nameEn": "All Smiles Deliverer",
+      "nameZh": "微笑宅配",
+      "images": [
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker001_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker002_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker003_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker004_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker005_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker007_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker006_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker009_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker012_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker008_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker011_skin051.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin051/fg_sepia_worker010_skin051.webp"
+      ]
+    },
+    {
+      "id": "skin050",
+      "nameJa": "スマイルデリバリー 帽子なし",
+      "nameEn": "All Smiles Deliverer Hatless",
+      "nameZh": "微笑宅配 沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker001_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker002_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker003_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker004_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker005_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker007_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker006_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker009_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker012_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker008_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker011_skin050.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin050/fg_sepia_worker010_skin050.webp"
+      ]
+    },
+    {
+      "id": "skin054",
+      "nameJa": "スマイルデリバリー 水着",
+      "nameEn": "All Smiles Deliverer Swimwear",
+      "nameZh": "微笑宅配 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker001_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker002_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker003_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker004_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker005_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker007_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker006_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker009_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker012_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker008_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker011_skin054.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin054/fg_sepia_worker010_skin054.webp"
+      ]
+    },
+    {
+      "id": "skin052",
+      "nameJa": "スマイルデリバリー 水着帽子なし",
+      "nameEn": "All Smiles Deliverer Swimwear - Hatless",
+      "nameZh": "微笑宅配 泳裝沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker001_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker002_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker003_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker004_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker005_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker007_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker006_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker009_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker012_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker008_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker011_skin052.webp",
+        "https://sprites.you-kai.net/sepia_worker/skin052/fg_sepia_worker010_skin052.webp"
+      ]
+    }
+  ],
+  "5123": [
+    {
+      "id": "skin003",
+      "nameJa": "通常",
+      "nameEn": "Standard",
+      "nameZh": "平時",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk001_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk002_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk003_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk004_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk005_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk007_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk006_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk009_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk012_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk008_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk010_skin003.webp",
+        "https://sprites.you-kai.net/krakatuk/skin003/fg_krakatuk011_skin003.webp"
+      ]
+    },
+    {
+      "id": "skin001",
+      "nameJa": "プレゼントなし",
+      "nameEn": "No Gift",
+      "nameZh": "沒禮物",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk001_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk002_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk003_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk004_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk005_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk007_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk006_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk009_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk012_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk008_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk010_skin001.webp",
+        "https://sprites.you-kai.net/krakatuk/skin001/fg_krakatuk011_skin001.webp"
+      ]
+    },
+    {
+      "id": "skin007",
+      "nameJa": "マントなし",
+      "nameEn": "No Cloak",
+      "nameZh": "沒披風",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk001_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk002_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk003_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk004_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk005_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk007_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk006_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk009_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk012_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk008_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk010_skin007.webp",
+        "https://sprites.you-kai.net/krakatuk/skin007/fg_krakatuk011_skin007.webp"
+      ]
+    },
+    {
+      "id": "skin005",
+      "nameJa": "マントとプレゼントなし",
+      "nameEn": "No Cloak or Gift",
+      "nameZh": "沒披風與禮物",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk001_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk002_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk003_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk004_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk005_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk007_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk006_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk009_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk012_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk008_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk010_skin005.webp",
+        "https://sprites.you-kai.net/krakatuk/skin005/fg_krakatuk011_skin005.webp"
+      ]
+    },
+    {
+      "id": "skin011",
+      "nameJa": "帽子なし",
+      "nameEn": "Hatless",
+      "nameZh": "沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk001_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk002_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk003_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk004_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk005_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk007_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk006_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk009_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk012_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk008_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk010_skin011.webp",
+        "https://sprites.you-kai.net/krakatuk/skin011/fg_krakatuk011_skin011.webp"
+      ]
+    },
+    {
+      "id": "skin009",
+      "nameJa": "帽子とプレゼントなし",
+      "nameEn": "Hatless - No Gift",
+      "nameZh": "沒帽子與禮物",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk001_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk002_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk003_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk004_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk005_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk007_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk006_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk009_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk012_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk008_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk010_skin009.webp",
+        "https://sprites.you-kai.net/krakatuk/skin009/fg_krakatuk011_skin009.webp"
+      ]
+    },
+    {
+      "id": "skin015",
+      "nameJa": "帽子とマントなし",
+      "nameEn": "Hatless - No Cloak",
+      "nameZh": "沒帽子與披風",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk001_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk002_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk003_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk004_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk005_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk007_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk006_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk009_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk012_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk008_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk010_skin015.webp",
+        "https://sprites.you-kai.net/krakatuk/skin015/fg_krakatuk011_skin015.webp"
+      ]
+    },
+    {
+      "id": "skin013",
+      "nameJa": "帽子・マント・プレゼントなし",
+      "nameEn": "Hatless - No Cloak or Gift",
+      "nameZh": "沒帽子、披風與禮物",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk001_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk002_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk003_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk004_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk005_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk007_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk006_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk009_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk012_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk008_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk010_skin013.webp",
+        "https://sprites.you-kai.net/krakatuk/skin013/fg_krakatuk011_skin013.webp"
+      ]
+    },
+    {
+      "id": "skin029",
+      "nameJa": "水着",
+      "nameEn": "Swimwear",
+      "nameZh": "泳裝",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk001_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk002_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk003_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk004_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk005_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk007_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk006_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk009_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk012_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk008_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk010_skin029.webp",
+        "https://sprites.you-kai.net/krakatuk/skin029/fg_krakatuk011_skin029.webp"
+      ]
+    },
+    {
+      "id": "skin027",
+      "nameJa": "水着シャツあり",
+      "nameEn": "Swimwear - With Shirt",
+      "nameZh": "泳裝有襯衫",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk001_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk002_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk003_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk004_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk005_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk007_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk006_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk009_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk012_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk008_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk010_skin027.webp",
+        "https://sprites.you-kai.net/krakatuk/skin027/fg_krakatuk011_skin027.webp"
+      ]
+    },
+    {
+      "id": "skin033",
+      "nameJa": "水着帽子なし",
+      "nameEn": "Swimwear - Hatless",
+      "nameZh": "泳裝沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk001_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk002_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk003_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk004_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk005_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk007_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk006_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk009_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk012_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk008_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk010_skin033.webp",
+        "https://sprites.you-kai.net/krakatuk/skin033/fg_krakatuk011_skin033.webp"
+      ]
+    },
+    {
+      "id": "skin031",
+      "nameJa": "水着シャツあり帽子なし",
+      "nameEn": "Swimwear - With Shirt - Hatless",
+      "nameZh": "泳裝有襯衫沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk001_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk002_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk003_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk004_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk005_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk007_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk006_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk009_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk012_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk008_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk010_skin031.webp",
+        "https://sprites.you-kai.net/krakatuk/skin031/fg_krakatuk011_skin031.webp"
+      ]
+    }
+  ],
   "6001": [
     {
       "id": "skin001",
@@ -17817,7 +18141,7 @@
     {
       "id": "skin050",
       "nameJa": "ハーフアニバーサリー",
-      "nameEn": "Half Anniversary",
+      "nameEn": "Half-Year Anniversary",
       "nameZh": "半周年紀念日",
       "images": [
         "https://sprites.you-kai.net/amorey/skin050/fg_amorey001_skin050.webp",
@@ -17840,7 +18164,7 @@
     {
       "id": "skin051",
       "nameJa": "ハーフアニバーサリー シャツなし",
-      "nameEn": "Half Anniversary No Shirt",
+      "nameEn": "Half-Year Anniversary No Shirt",
       "nameZh": "半周年紀念日 沒襯衫",
       "images": [
         "https://sprites.you-kai.net/amorey/skin051/fg_amorey001_skin051.webp",
@@ -17863,7 +18187,7 @@
     {
       "id": "skin052",
       "nameJa": "ハーフアニバーサリー 上裸",
-      "nameEn": "Half Anniversary Topless",
+      "nameEn": "Half-Year Anniversary Topless",
       "nameZh": "半周年紀念日 裸上身",
       "images": [
         "https://sprites.you-kai.net/amorey/skin052/fg_amorey001_skin052.webp",
@@ -17886,7 +18210,7 @@
     {
       "id": "skin053",
       "nameJa": "ハーフアニバーサリー 水着",
-      "nameEn": "Half Anniversary Swimwear",
+      "nameEn": "Half-Year Anniversary Swimwear",
       "nameZh": "半周年紀念日 泳裝",
       "images": [
         "https://sprites.you-kai.net/amorey/skin053/fg_amorey001_skin053.webp",
@@ -17909,7 +18233,7 @@
     {
       "id": "skin054",
       "nameJa": "ハーフアニバーサリー 水着浮き輪なし",
-      "nameEn": "Half Anniversary Swimwear - No Lifesaver",
+      "nameEn": "Half-Year Anniversary Swimwear - No Lifesaver",
       "nameZh": "半周年紀念日 泳裝沒泳圈",
       "images": [
         "https://sprites.you-kai.net/amorey/skin054/fg_amorey001_skin054.webp",
@@ -18708,10 +19032,10 @@
         "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos005_skin050.webp",
         "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos007_skin050.webp",
         "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos012_skin050.webp",
-        "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos009_skin050.webp",
         "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos008_skin050.webp",
         "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos010_skin050.webp",
-        "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos011_skin050.webp"
+        "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos011_skin050.webp",
+        "https://sprites.you-kai.net/gymnos/skin050/fg_gymnos009_skin050.webp"
       ]
     },
     {
@@ -18728,10 +19052,10 @@
         "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos005_skin051.webp",
         "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos007_skin051.webp",
         "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos012_skin051.webp",
-        "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos009_skin051.webp",
         "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos008_skin051.webp",
         "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos010_skin051.webp",
-        "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos011_skin051.webp"
+        "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos011_skin051.webp",
+        "https://sprites.you-kai.net/gymnos/skin051/fg_gymnos009_skin051.webp"
       ]
     }
   ],
@@ -20362,8 +20686,8 @@
     {
       "id": "skin014",
       "nameJa": "闇夜を駆けるはぐれ刑事",
-      "nameEn": "Lone Detective",
-      "nameZh": "刑警",
+      "nameEn": "Lone Detective Dashing Through the Dark",
+      "nameZh": "穿梭於黑夜的無賴刑警",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin014/fg_barlitz004_skin014.webp",
         "https://sprites.you-kai.net/barlitz/skin014/fg_barlitz001_skin014.webp",
@@ -20384,7 +20708,7 @@
     {
       "id": "skin013",
       "nameJa": "闇夜を駆けるはぐれ刑事 銃なし",
-      "nameEn": "Lone Detective No Pistol",
+      "nameEn": "Lone Detective Dashing Through the Dark No Pistol",
       "nameZh": "穿梭於黑夜的無賴刑警 沒槍",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin013/fg_barlitz004_skin013.webp",
@@ -20406,7 +20730,7 @@
     {
       "id": "skin016",
       "nameJa": "闇夜を駆けるはぐれ刑事 コートなし",
-      "nameEn": "Lone Detective No Coat",
+      "nameEn": "Lone Detective Dashing Through the Dark No Coat",
       "nameZh": "穿梭於黑夜的無賴刑警 沒外套",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin016/fg_barlitz004_skin016.webp",
@@ -20428,7 +20752,7 @@
     {
       "id": "skin015",
       "nameJa": "闇夜を駆けるはぐれ刑事 コートなし銃なし",
-      "nameEn": "Lone Detective No Coat & No Pistol",
+      "nameEn": "Lone Detective Dashing Through the Dark No Coat & No Pistol",
       "nameZh": "穿梭於黑夜的無賴刑警 沒外套與槍",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin015/fg_barlitz004_skin015.webp",
@@ -20450,7 +20774,7 @@
     {
       "id": "skin017",
       "nameJa": "闇夜を駆けるはぐれ刑事 上裸",
-      "nameEn": "Lone Detective Topless",
+      "nameEn": "Lone Detective Dashing Through the Dark Topless",
       "nameZh": "穿梭於黑夜的無賴刑警 上裸",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin017/fg_barlitz004_skin017.webp",
@@ -20472,7 +20796,7 @@
     {
       "id": "skin019",
       "nameJa": "闇夜を駆けるはぐれ刑事 上裸銃なし",
-      "nameEn": "Lone Detective Topless & No Pistol",
+      "nameEn": "Lone Detective Dashing Through the Dark Topless & No Pistol",
       "nameZh": "穿梭於黑夜的無賴刑警 上裸沒槍",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin019/fg_barlitz004_skin019.webp",
@@ -20494,7 +20818,7 @@
     {
       "id": "skin021",
       "nameJa": "闇夜を駆けるはぐれ刑事 下着",
-      "nameEn": "Lone Detective Underwear",
+      "nameEn": "Lone Detective Dashing Through the Dark Underwear",
       "nameZh": "穿梭於黑夜的無賴刑警 內褲",
       "images": [
         "https://sprites.you-kai.net/barlitz/skin021/fg_barlitz004_skin021.webp",
@@ -21367,7 +21691,7 @@
       "id": "skin008",
       "nameJa": "ネコミミサキュバス",
       "nameEn": "Cat-Eared Succubus",
-      "nameZh": "貓耳媚魔",
+      "nameZh": "貓耳魅魔",
       "images": [
         "https://sprites.you-kai.net/charlotte/skin008/fg_charlotte001_skin008.webp",
         "https://sprites.you-kai.net/charlotte/skin008/fg_charlotte002_skin008.webp",
@@ -24051,7 +24375,7 @@
     {
       "id": "skin055",
       "nameJa": "オーロラの聖獣",
-      "nameEn": "Auroran Sacred Beast",
+      "nameEn": "Aurorean Sacred Beast",
       "nameZh": "極光聖獸",
       "images": [
         "https://sprites.you-kai.net/patty/skin055/fg_patty001_skin055.webp",
@@ -24075,7 +24399,7 @@
     {
       "id": "skin050",
       "nameJa": "オーロラの聖獣 オーラなし",
-      "nameEn": "Auroran Sacred Beast No Aura",
+      "nameEn": "Aurorean Sacred Beast No Aura",
       "nameZh": "極光聖獸 沒氣場",
       "images": [
         "https://sprites.you-kai.net/patty/skin050/fg_patty001_skin050.webp",
@@ -24099,7 +24423,7 @@
     {
       "id": "skin051",
       "nameJa": "オーロラの聖獣 軍服",
-      "nameEn": "Auroran Sacred Beast Uniform",
+      "nameEn": "Aurorean Sacred Beast Uniform",
       "nameZh": "極光聖獸 軍服",
       "images": [
         "https://sprites.you-kai.net/patty/skin051/fg_patty001_skin051.webp",
@@ -24123,7 +24447,7 @@
     {
       "id": "skin052",
       "nameJa": "オーロラの聖獣 水着",
-      "nameEn": "Auroran Sacred Beast Swimwear",
+      "nameEn": "Aurorean Sacred Beast Swimwear",
       "nameZh": "極光聖獸 泳裝",
       "images": [
         "https://sprites.you-kai.net/patty/skin052/fg_patty001_skin052.webp",
@@ -27701,6 +28025,272 @@
         "https://sprites.you-kai.net/dion/skin050/fg_dion008_skin050.webp",
         "https://sprites.you-kai.net/dion/skin050/fg_dion009_skin050.webp",
         "https://sprites.you-kai.net/dion/skin050/fg_dion010_skin050.webp"
+      ]
+    },
+    {
+      "id": "skin054",
+      "nameJa": "トレトレ倉庫のガバガバセキュリティ 水着",
+      "nameEn": "Toretore Warehouse Lax Security Man Swimwear",
+      "nameZh": "特雷特雷倉庫的鬆鬆保全 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/dion/skin054/fg_dion001_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion002_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion003_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion004_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion005_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion007_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion006_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion012_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion011_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion008_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion009_skin054.webp",
+        "https://sprites.you-kai.net/dion/skin054/fg_dion010_skin054.webp"
+      ]
+    }
+  ],
+  "6147": [
+    {
+      "id": "skin028",
+      "nameJa": "Woof！雪に向かって突撃！",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof!",
+      "nameZh": "汪！朝雪地衝鋒！",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert001_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert002_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert003_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert004_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert005_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert007_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert006_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert009_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert012_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert008_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert011_skin028.webp",
+        "https://sprites.you-kai.net/deckert/skin028/fg_deckert010_skin028.webp"
+      ]
+    },
+    {
+      "id": "skin027",
+      "nameJa": "Woof！雪に向かって突撃！ 荷物なし",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! No Sack",
+      "nameZh": "汪！朝雪地衝鋒！ 無行李",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert001_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert002_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert003_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert004_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert005_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert007_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert006_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert009_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert012_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert008_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert011_skin027.webp",
+        "https://sprites.you-kai.net/deckert/skin027/fg_deckert010_skin027.webp"
+      ]
+    },
+    {
+      "id": "skin029",
+      "nameJa": "Woof！雪に向かって突撃！ マフラーなし",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! No Scarf",
+      "nameZh": "汪！朝雪地衝鋒！ 無圍巾",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert001_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert002_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert003_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert004_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert005_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert007_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert006_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert009_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert012_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert008_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert011_skin029.webp",
+        "https://sprites.you-kai.net/deckert/skin029/fg_deckert010_skin029.webp"
+      ]
+    },
+    {
+      "id": "skin032",
+      "nameJa": "Woof！雪に向かって突撃！ 水着",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! Swimwear",
+      "nameZh": "汪！朝雪地衝鋒！ 泳裝",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert001_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert002_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert003_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert004_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert005_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert007_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert006_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert009_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert012_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert008_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert011_skin032.webp",
+        "https://sprites.you-kai.net/deckert/skin032/fg_deckert010_skin032.webp"
+      ]
+    },
+    {
+      "id": "skin030",
+      "nameJa": "Woof！雪に向かって突撃！ 水着荷物なし",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! Swimwear - No Sack",
+      "nameZh": "汪！朝雪地衝鋒！ 泳裝無行李",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert001_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert002_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert003_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert004_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert005_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert007_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert006_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert009_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert012_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert008_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert011_skin030.webp",
+        "https://sprites.you-kai.net/deckert/skin030/fg_deckert010_skin030.webp"
+      ]
+    },
+    {
+      "id": "skin034",
+      "nameJa": "Woof！雪に向かって突撃！ 水着マフラーなし",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! Swimwear - No Scarf",
+      "nameZh": "汪！朝雪地衝鋒！ 泳裝無圍巾",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert001_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert002_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert003_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert004_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert005_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert007_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert006_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert009_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert012_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert008_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert011_skin034.webp",
+        "https://sprites.you-kai.net/deckert/skin034/fg_deckert010_skin034.webp"
+      ]
+    },
+    {
+      "id": "skin036",
+      "nameJa": "Woof！雪に向かって突撃！ 水着ビキニのみ",
+      "nameEn": "Dashin' Through the Snow, Woof, Woof! Swimwear - Bikini Only",
+      "nameZh": "汪！朝雪地衝鋒！ 泳裝僅比基尼",
+      "images": [
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert001_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert002_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert003_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert004_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert005_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert007_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert006_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert009_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert012_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert008_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert011_skin036.webp",
+        "https://sprites.you-kai.net/deckert/skin036/fg_deckert010_skin036.webp"
+      ]
+    }
+  ],
+  "6148": [
+    {
+      "id": "skin023",
+      "nameJa": "ザ・ナッツクラッカー",
+      "nameEn": "The Nutcracker",
+      "nameZh": "胡桃鉗",
+      "images": [
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun001_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun002_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun003_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun004_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun005_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun007_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun006_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun009_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun012_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun008_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun010_skin023.webp",
+        "https://sprites.you-kai.net/calhoun/skin023/fg_calhoun011_skin023.webp"
+      ]
+    },
+    {
+      "id": "skin025",
+      "nameJa": "ザ・ナッツクラッカー 帽子なし",
+      "nameEn": "The Nutcracker Hatless",
+      "nameZh": "胡桃鉗 沒帽子",
+      "images": [
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun001_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun002_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun003_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun004_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun005_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun007_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun006_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun009_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun012_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun008_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun010_skin025.webp",
+        "https://sprites.you-kai.net/calhoun/skin025/fg_calhoun011_skin025.webp"
+      ]
+    },
+    {
+      "id": "skin027",
+      "nameJa": "ザ・ナッツクラッカー 楽器なし",
+      "nameEn": "The Nutcracker No Instrument",
+      "nameZh": "胡桃鉗 沒樂器",
+      "images": [
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun001_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun002_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun003_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun004_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun005_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun007_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun006_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun009_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun012_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun008_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun010_skin027.webp",
+        "https://sprites.you-kai.net/calhoun/skin027/fg_calhoun011_skin027.webp"
+      ]
+    },
+    {
+      "id": "skin029",
+      "nameJa": "ザ・ナッツクラッカー 帽子と楽器なし",
+      "nameEn": "The Nutcracker No Hat or Instrument",
+      "nameZh": "胡桃鉗 沒帽子與樂器",
+      "images": [
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun001_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun002_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun003_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun004_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun005_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun007_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun006_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun009_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun012_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun008_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun010_skin029.webp",
+        "https://sprites.you-kai.net/calhoun/skin029/fg_calhoun011_skin029.webp"
+      ]
+    }
+  ],
+  "6149": [
+    {
+      "id": "skin019",
+      "nameJa": "ドロボウ！？サンタクロース",
+      "nameEn": "A Thieving Santa Claus?!",
+      "nameZh": "小偷！？聖誕老人",
+      "images": [
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura001_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura002_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura003_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura004_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura005_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura007_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura006_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura009_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura012_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura008_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura011_skin019.webp",
+        "https://sprites.you-kai.net/anagura/skin019/fg_anagura010_skin019.webp"
       ]
     }
   ],

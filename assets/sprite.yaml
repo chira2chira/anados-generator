@@ -194,6 +194,14 @@
   sortIndex: c
   nameJa: コージー
   nameEn: Cozey
+- id: krakatuk
+  sortIndex: c
+  nameJa: クラッカトック
+  nameEn: Crackatuc
+- id: sepia_worker
+  sortIndex: c
+  nameJa: クレート
+  nameEn: Crate
 - id: cardgang_diamond
   sortIndex: d
   nameJa: ダイヤ
@@ -930,10 +938,6 @@
   sortIndex: w
   nameJa: ワイルダー
   nameEn: Wilder
-- id: sepia_worker
-  sortIndex: w
-  nameJa: ワーカー
-  nameEn: Worker
 - id: wrecker
   sortIndex: w
   nameJa: レッカー

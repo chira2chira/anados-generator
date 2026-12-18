@@ -368,7 +368,7 @@
     },
     "skin050": {
       "ja": "ハーフアニバーサリー",
-      "en": "Half Anniversary",
+      "en": "Half-Year Anniversary",
       "files": [
         "fg_amorey001_skin050.webp",
         "fg_amorey002_skin050.webp",
@@ -389,7 +389,7 @@
     },
     "skin051": {
       "ja": "ハーフアニバーサリー シャツなし",
-      "en": "Half Anniversary No Shirt",
+      "en": "Half-Year Anniversary No Shirt",
       "files": [
         "fg_amorey001_skin051.webp",
         "fg_amorey002_skin051.webp",
@@ -410,7 +410,7 @@
     },
     "skin052": {
       "ja": "ハーフアニバーサリー 上裸",
-      "en": "Half Anniversary Topless",
+      "en": "Half-Year Anniversary Topless",
       "files": [
         "fg_amorey001_skin052.webp",
         "fg_amorey002_skin052.webp",
@@ -431,7 +431,7 @@
     },
     "skin053": {
       "ja": "ハーフアニバーサリー 水着",
-      "en": "Half Anniversary Swimwear",
+      "en": "Half-Year Anniversary Swimwear",
       "files": [
         "fg_amorey001_skin053.webp",
         "fg_amorey002_skin053.webp",
@@ -452,7 +452,7 @@
     },
     "skin054": {
       "ja": "ハーフアニバーサリー 水着浮き輪なし",
-      "en": "Half Anniversary Swimwear - No Lifesaver",
+      "en": "Half-Year Anniversary Swimwear - No Lifesaver",
       "files": [
         "fg_amorey001_skin054.webp",
         "fg_amorey002_skin054.webp",
@@ -615,6 +615,24 @@
         "fg_anagura008_skin015.webp",
         "fg_anagura011_skin015.webp",
         "fg_anagura010_skin015.webp"
+      ]
+    },
+    "skin019": {
+      "ja": "ドロボウ！？サンタクロース",
+      "en": "A Thieving Santa Claus?!",
+      "files": [
+        "fg_anagura001_skin019.webp",
+        "fg_anagura002_skin019.webp",
+        "fg_anagura003_skin019.webp",
+        "fg_anagura004_skin019.webp",
+        "fg_anagura005_skin019.webp",
+        "fg_anagura007_skin019.webp",
+        "fg_anagura006_skin019.webp",
+        "fg_anagura009_skin019.webp",
+        "fg_anagura012_skin019.webp",
+        "fg_anagura008_skin019.webp",
+        "fg_anagura011_skin019.webp",
+        "fg_anagura010_skin019.webp"
       ]
     }
   },
@@ -2637,7 +2655,7 @@
     },
     "skin013": {
       "ja": "闇夜を駆けるはぐれ刑事 銃なし",
-      "en": "Lone Detective No Pistol",
+      "en": "Lone Detective Dashing Through the Dark No Pistol",
       "files": [
         "fg_barlitz004_skin013.webp",
         "fg_barlitz001_skin013.webp",
@@ -2657,7 +2675,7 @@
     },
     "skin014": {
       "ja": "闇夜を駆けるはぐれ刑事",
-      "en": "Lone Detective",
+      "en": "Lone Detective Dashing Through the Dark",
       "files": [
         "fg_barlitz004_skin014.webp",
         "fg_barlitz001_skin014.webp",
@@ -2677,7 +2695,7 @@
     },
     "skin015": {
       "ja": "闇夜を駆けるはぐれ刑事 コートなし銃なし",
-      "en": "Lone Detective No Coat & No Pistol",
+      "en": "Lone Detective Dashing Through the Dark No Coat & No Pistol",
       "files": [
         "fg_barlitz004_skin015.webp",
         "fg_barlitz001_skin015.webp",
@@ -2697,7 +2715,7 @@
     },
     "skin016": {
       "ja": "闇夜を駆けるはぐれ刑事 コートなし",
-      "en": "Lone Detective No Coat",
+      "en": "Lone Detective Dashing Through the Dark No Coat",
       "files": [
         "fg_barlitz004_skin016.webp",
         "fg_barlitz001_skin016.webp",
@@ -2717,7 +2735,7 @@
     },
     "skin017": {
       "ja": "闇夜を駆けるはぐれ刑事 上裸",
-      "en": "Lone Detective Topless",
+      "en": "Lone Detective Dashing Through the Dark Topless",
       "files": [
         "fg_barlitz004_skin017.webp",
         "fg_barlitz001_skin017.webp",
@@ -2737,7 +2755,7 @@
     },
     "skin019": {
       "ja": "闇夜を駆けるはぐれ刑事 上裸銃なし",
-      "en": "Lone Detective Topless & No Pistol",
+      "en": "Lone Detective Dashing Through the Dark Topless & No Pistol",
       "files": [
         "fg_barlitz004_skin019.webp",
         "fg_barlitz001_skin019.webp",
@@ -2757,7 +2775,7 @@
     },
     "skin021": {
       "ja": "闇夜を駆けるはぐれ刑事 下着",
-      "en": "Lone Detective Underwear",
+      "en": "Lone Detective Dashing Through the Dark Underwear",
       "files": [
         "fg_barlitz004_skin021.webp",
         "fg_barlitz001_skin021.webp",
@@ -2948,7 +2966,7 @@
   "bashkar_2": {
     "skin001": {
       "ja": "やられ上等エロレスヒール",
-      "en": "Naughty Butt-Kicked",
+      "en": "Butt-Kicked Heel",
       "files": [
         "fg_roguebashkar001_skin001.webp",
         "fg_roguebashkar002_skin001.webp",
@@ -2978,7 +2996,7 @@
     },
     "skin002": {
       "ja": "やられ上等エロレスヒール コートなし",
-      "en": "Naughty Butt-Kicked No Coat",
+      "en": "Butt-Kicked Heel No Coat",
       "files": [
         "fg_roguebashkar001_skin002.webp",
         "fg_roguebashkar002_skin002.webp",
@@ -3008,7 +3026,7 @@
     },
     "skin003": {
       "ja": "やられ上等エロレスヒール コートなしグローブなし",
-      "en": "Naughty Butt-Kicked No Coat & No Gloves",
+      "en": "Butt-Kicked Heel No Coat & No Gloves",
       "files": [
         "fg_roguebashkar001_skin003.webp",
         "fg_roguebashkar002_skin003.webp",
@@ -3038,7 +3056,7 @@
     },
     "skin004": {
       "ja": "やられ上等エロレスヒール 上裸",
-      "en": "Naughty Butt-Kicked Topless",
+      "en": "Butt-Kicked Heel Topless",
       "files": [
         "fg_roguebashkar001_skin004.webp",
         "fg_roguebashkar002_skin004.webp",
@@ -3068,7 +3086,7 @@
     },
     "skin005": {
       "ja": "やられ上等エロレスヒール 水着",
-      "en": "Naughty Butt-Kicked Swimwear",
+      "en": "Butt-Kicked Heel Swimwear",
       "files": [
         "fg_roguebashkar001_skin005.webp",
         "fg_roguebashkar002_skin005.webp",
@@ -3098,7 +3116,7 @@
     },
     "skin009": {
       "ja": "やられ上等エロレスヒール 水着海水パンツなし",
-      "en": "Naughty Butt-Kicked Swimwear - No Swim Trunks",
+      "en": "Butt-Kicked Heel Swimwear - No Swim Trunks",
       "files": [
         "fg_roguebashkar001_skin009.webp",
         "fg_roguebashkar002_skin009.webp",
@@ -3989,6 +4007,78 @@
         "fg_calhoun010_skin011.webp",
         "fg_calhoun011_skin011.webp"
       ]
+    },
+    "skin023": {
+      "ja": "ザ・ナッツクラッカー",
+      "en": "The Nutcracker",
+      "files": [
+        "fg_calhoun001_skin023.webp",
+        "fg_calhoun002_skin023.webp",
+        "fg_calhoun003_skin023.webp",
+        "fg_calhoun004_skin023.webp",
+        "fg_calhoun005_skin023.webp",
+        "fg_calhoun007_skin023.webp",
+        "fg_calhoun006_skin023.webp",
+        "fg_calhoun009_skin023.webp",
+        "fg_calhoun012_skin023.webp",
+        "fg_calhoun008_skin023.webp",
+        "fg_calhoun010_skin023.webp",
+        "fg_calhoun011_skin023.webp"
+      ]
+    },
+    "skin025": {
+      "ja": "ザ・ナッツクラッカー 帽子なし",
+      "en": "The Nutcracker Hatless",
+      "files": [
+        "fg_calhoun001_skin025.webp",
+        "fg_calhoun002_skin025.webp",
+        "fg_calhoun003_skin025.webp",
+        "fg_calhoun004_skin025.webp",
+        "fg_calhoun005_skin025.webp",
+        "fg_calhoun007_skin025.webp",
+        "fg_calhoun006_skin025.webp",
+        "fg_calhoun009_skin025.webp",
+        "fg_calhoun012_skin025.webp",
+        "fg_calhoun008_skin025.webp",
+        "fg_calhoun010_skin025.webp",
+        "fg_calhoun011_skin025.webp"
+      ]
+    },
+    "skin027": {
+      "ja": "ザ・ナッツクラッカー 楽器なし",
+      "en": "The Nutcracker No Instrument",
+      "files": [
+        "fg_calhoun001_skin027.webp",
+        "fg_calhoun002_skin027.webp",
+        "fg_calhoun003_skin027.webp",
+        "fg_calhoun004_skin027.webp",
+        "fg_calhoun005_skin027.webp",
+        "fg_calhoun007_skin027.webp",
+        "fg_calhoun006_skin027.webp",
+        "fg_calhoun009_skin027.webp",
+        "fg_calhoun012_skin027.webp",
+        "fg_calhoun008_skin027.webp",
+        "fg_calhoun010_skin027.webp",
+        "fg_calhoun011_skin027.webp"
+      ]
+    },
+    "skin029": {
+      "ja": "ザ・ナッツクラッカー 帽子と楽器なし",
+      "en": "The Nutcracker No Hat or Instrument",
+      "files": [
+        "fg_calhoun001_skin029.webp",
+        "fg_calhoun002_skin029.webp",
+        "fg_calhoun003_skin029.webp",
+        "fg_calhoun004_skin029.webp",
+        "fg_calhoun005_skin029.webp",
+        "fg_calhoun007_skin029.webp",
+        "fg_calhoun006_skin029.webp",
+        "fg_calhoun009_skin029.webp",
+        "fg_calhoun012_skin029.webp",
+        "fg_calhoun008_skin029.webp",
+        "fg_calhoun010_skin029.webp",
+        "fg_calhoun011_skin029.webp"
+      ]
     }
   },
   "chabo": {
@@ -4617,6 +4707,334 @@
       ]
     }
   },
+  "krakatuk": {
+    "skin001": {
+      "ja": "プレゼントなし",
+      "en": "No Gift",
+      "files": [
+        "fg_krakatuk001_skin001.webp",
+        "fg_krakatuk002_skin001.webp",
+        "fg_krakatuk003_skin001.webp",
+        "fg_krakatuk004_skin001.webp",
+        "fg_krakatuk005_skin001.webp",
+        "fg_krakatuk007_skin001.webp",
+        "fg_krakatuk006_skin001.webp",
+        "fg_krakatuk009_skin001.webp",
+        "fg_krakatuk012_skin001.webp",
+        "fg_krakatuk008_skin001.webp",
+        "fg_krakatuk010_skin001.webp",
+        "fg_krakatuk011_skin001.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_krakatuk001_skin003.webp",
+        "fg_krakatuk002_skin003.webp",
+        "fg_krakatuk003_skin003.webp",
+        "fg_krakatuk004_skin003.webp",
+        "fg_krakatuk005_skin003.webp",
+        "fg_krakatuk007_skin003.webp",
+        "fg_krakatuk006_skin003.webp",
+        "fg_krakatuk009_skin003.webp",
+        "fg_krakatuk012_skin003.webp",
+        "fg_krakatuk008_skin003.webp",
+        "fg_krakatuk010_skin003.webp",
+        "fg_krakatuk011_skin003.webp"
+      ]
+    },
+    "skin005": {
+      "ja": "マントとプレゼントなし",
+      "en": "No Cloak or Gift",
+      "files": [
+        "fg_krakatuk001_skin005.webp",
+        "fg_krakatuk002_skin005.webp",
+        "fg_krakatuk003_skin005.webp",
+        "fg_krakatuk004_skin005.webp",
+        "fg_krakatuk005_skin005.webp",
+        "fg_krakatuk007_skin005.webp",
+        "fg_krakatuk006_skin005.webp",
+        "fg_krakatuk009_skin005.webp",
+        "fg_krakatuk012_skin005.webp",
+        "fg_krakatuk008_skin005.webp",
+        "fg_krakatuk010_skin005.webp",
+        "fg_krakatuk011_skin005.webp"
+      ]
+    },
+    "skin007": {
+      "ja": "マントなし",
+      "en": "No Cloak",
+      "files": [
+        "fg_krakatuk001_skin007.webp",
+        "fg_krakatuk002_skin007.webp",
+        "fg_krakatuk003_skin007.webp",
+        "fg_krakatuk004_skin007.webp",
+        "fg_krakatuk005_skin007.webp",
+        "fg_krakatuk007_skin007.webp",
+        "fg_krakatuk006_skin007.webp",
+        "fg_krakatuk009_skin007.webp",
+        "fg_krakatuk012_skin007.webp",
+        "fg_krakatuk008_skin007.webp",
+        "fg_krakatuk010_skin007.webp",
+        "fg_krakatuk011_skin007.webp"
+      ]
+    },
+    "skin009": {
+      "ja": "帽子とプレゼントなし",
+      "en": "Hatless - No Gift",
+      "files": [
+        "fg_krakatuk001_skin009.webp",
+        "fg_krakatuk002_skin009.webp",
+        "fg_krakatuk003_skin009.webp",
+        "fg_krakatuk004_skin009.webp",
+        "fg_krakatuk005_skin009.webp",
+        "fg_krakatuk007_skin009.webp",
+        "fg_krakatuk006_skin009.webp",
+        "fg_krakatuk009_skin009.webp",
+        "fg_krakatuk012_skin009.webp",
+        "fg_krakatuk008_skin009.webp",
+        "fg_krakatuk010_skin009.webp",
+        "fg_krakatuk011_skin009.webp"
+      ]
+    },
+    "skin011": {
+      "ja": "帽子なし",
+      "en": "Hatless",
+      "files": [
+        "fg_krakatuk001_skin011.webp",
+        "fg_krakatuk002_skin011.webp",
+        "fg_krakatuk003_skin011.webp",
+        "fg_krakatuk004_skin011.webp",
+        "fg_krakatuk005_skin011.webp",
+        "fg_krakatuk007_skin011.webp",
+        "fg_krakatuk006_skin011.webp",
+        "fg_krakatuk009_skin011.webp",
+        "fg_krakatuk012_skin011.webp",
+        "fg_krakatuk008_skin011.webp",
+        "fg_krakatuk010_skin011.webp",
+        "fg_krakatuk011_skin011.webp"
+      ]
+    },
+    "skin013": {
+      "ja": "帽子・マント・プレゼントなし",
+      "en": "Hatless - No Cloak or Gift",
+      "files": [
+        "fg_krakatuk001_skin013.webp",
+        "fg_krakatuk002_skin013.webp",
+        "fg_krakatuk003_skin013.webp",
+        "fg_krakatuk004_skin013.webp",
+        "fg_krakatuk005_skin013.webp",
+        "fg_krakatuk007_skin013.webp",
+        "fg_krakatuk006_skin013.webp",
+        "fg_krakatuk009_skin013.webp",
+        "fg_krakatuk012_skin013.webp",
+        "fg_krakatuk008_skin013.webp",
+        "fg_krakatuk010_skin013.webp",
+        "fg_krakatuk011_skin013.webp"
+      ]
+    },
+    "skin015": {
+      "ja": "帽子とマントなし",
+      "en": "Hatless - No Cloak",
+      "files": [
+        "fg_krakatuk001_skin015.webp",
+        "fg_krakatuk002_skin015.webp",
+        "fg_krakatuk003_skin015.webp",
+        "fg_krakatuk004_skin015.webp",
+        "fg_krakatuk005_skin015.webp",
+        "fg_krakatuk007_skin015.webp",
+        "fg_krakatuk006_skin015.webp",
+        "fg_krakatuk009_skin015.webp",
+        "fg_krakatuk012_skin015.webp",
+        "fg_krakatuk008_skin015.webp",
+        "fg_krakatuk010_skin015.webp",
+        "fg_krakatuk011_skin015.webp"
+      ]
+    },
+    "skin027": {
+      "ja": "水着シャツあり",
+      "en": "Swimwear - With Shirt",
+      "files": [
+        "fg_krakatuk001_skin027.webp",
+        "fg_krakatuk002_skin027.webp",
+        "fg_krakatuk003_skin027.webp",
+        "fg_krakatuk004_skin027.webp",
+        "fg_krakatuk005_skin027.webp",
+        "fg_krakatuk007_skin027.webp",
+        "fg_krakatuk006_skin027.webp",
+        "fg_krakatuk009_skin027.webp",
+        "fg_krakatuk012_skin027.webp",
+        "fg_krakatuk008_skin027.webp",
+        "fg_krakatuk010_skin027.webp",
+        "fg_krakatuk011_skin027.webp"
+      ]
+    },
+    "skin029": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_krakatuk001_skin029.webp",
+        "fg_krakatuk002_skin029.webp",
+        "fg_krakatuk003_skin029.webp",
+        "fg_krakatuk004_skin029.webp",
+        "fg_krakatuk005_skin029.webp",
+        "fg_krakatuk007_skin029.webp",
+        "fg_krakatuk006_skin029.webp",
+        "fg_krakatuk009_skin029.webp",
+        "fg_krakatuk012_skin029.webp",
+        "fg_krakatuk008_skin029.webp",
+        "fg_krakatuk010_skin029.webp",
+        "fg_krakatuk011_skin029.webp"
+      ]
+    },
+    "skin031": {
+      "ja": "水着シャツあり帽子なし",
+      "en": "Swimwear - With Shirt - Hatless",
+      "files": [
+        "fg_krakatuk001_skin031.webp",
+        "fg_krakatuk002_skin031.webp",
+        "fg_krakatuk003_skin031.webp",
+        "fg_krakatuk004_skin031.webp",
+        "fg_krakatuk005_skin031.webp",
+        "fg_krakatuk007_skin031.webp",
+        "fg_krakatuk006_skin031.webp",
+        "fg_krakatuk009_skin031.webp",
+        "fg_krakatuk012_skin031.webp",
+        "fg_krakatuk008_skin031.webp",
+        "fg_krakatuk010_skin031.webp",
+        "fg_krakatuk011_skin031.webp"
+      ]
+    },
+    "skin033": {
+      "ja": "水着帽子なし",
+      "en": "Swimwear - Hatless",
+      "files": [
+        "fg_krakatuk001_skin033.webp",
+        "fg_krakatuk002_skin033.webp",
+        "fg_krakatuk003_skin033.webp",
+        "fg_krakatuk004_skin033.webp",
+        "fg_krakatuk005_skin033.webp",
+        "fg_krakatuk007_skin033.webp",
+        "fg_krakatuk006_skin033.webp",
+        "fg_krakatuk009_skin033.webp",
+        "fg_krakatuk012_skin033.webp",
+        "fg_krakatuk008_skin033.webp",
+        "fg_krakatuk010_skin033.webp",
+        "fg_krakatuk011_skin033.webp"
+      ]
+    }
+  },
+  "sepia_worker": {
+    "skin001": {
+      "ja": "通常",
+      "en": "Standard",
+      "files": [
+        "fg_sepia_worker001_skin001.webp",
+        "fg_sepia_worker002_skin001.webp",
+        "fg_sepia_worker003_skin001.webp",
+        "fg_sepia_worker004_skin001.webp",
+        "fg_sepia_worker005_skin001.webp",
+        "fg_sepia_worker007_skin001.webp",
+        "fg_sepia_worker006_skin001.webp",
+        "fg_sepia_worker009_skin001.webp",
+        "fg_sepia_worker012_skin001.webp",
+        "fg_sepia_worker008_skin001.webp",
+        "fg_sepia_worker011_skin001.webp",
+        "fg_sepia_worker010_skin001.webp"
+      ]
+    },
+    "skin003": {
+      "ja": "水着",
+      "en": "Swimwear",
+      "files": [
+        "fg_sepia_worker001_skin003.webp",
+        "fg_sepia_worker002_skin003.webp",
+        "fg_sepia_worker003_skin003.webp",
+        "fg_sepia_worker004_skin003.webp",
+        "fg_sepia_worker005_skin003.webp",
+        "fg_sepia_worker007_skin003.webp",
+        "fg_sepia_worker006_skin003.webp",
+        "fg_sepia_worker009_skin003.webp",
+        "fg_sepia_worker012_skin003.webp",
+        "fg_sepia_worker008_skin003.webp",
+        "fg_sepia_worker011_skin003.webp",
+        "fg_sepia_worker010_skin003.webp"
+      ]
+    },
+    "skin050": {
+      "ja": "スマイルデリバリー 帽子なし",
+      "en": "All Smiles Deliverer Hatless",
+      "files": [
+        "fg_sepia_worker001_skin050.webp",
+        "fg_sepia_worker002_skin050.webp",
+        "fg_sepia_worker003_skin050.webp",
+        "fg_sepia_worker004_skin050.webp",
+        "fg_sepia_worker005_skin050.webp",
+        "fg_sepia_worker007_skin050.webp",
+        "fg_sepia_worker006_skin050.webp",
+        "fg_sepia_worker009_skin050.webp",
+        "fg_sepia_worker012_skin050.webp",
+        "fg_sepia_worker008_skin050.webp",
+        "fg_sepia_worker011_skin050.webp",
+        "fg_sepia_worker010_skin050.webp"
+      ]
+    },
+    "skin051": {
+      "ja": "スマイルデリバリー",
+      "en": "All Smiles Deliverer",
+      "files": [
+        "fg_sepia_worker001_skin051.webp",
+        "fg_sepia_worker002_skin051.webp",
+        "fg_sepia_worker003_skin051.webp",
+        "fg_sepia_worker004_skin051.webp",
+        "fg_sepia_worker005_skin051.webp",
+        "fg_sepia_worker007_skin051.webp",
+        "fg_sepia_worker006_skin051.webp",
+        "fg_sepia_worker009_skin051.webp",
+        "fg_sepia_worker012_skin051.webp",
+        "fg_sepia_worker008_skin051.webp",
+        "fg_sepia_worker011_skin051.webp",
+        "fg_sepia_worker010_skin051.webp"
+      ]
+    },
+    "skin052": {
+      "ja": "スマイルデリバリー 水着帽子なし",
+      "en": "All Smiles Deliverer Swimwear - Hatless",
+      "files": [
+        "fg_sepia_worker001_skin052.webp",
+        "fg_sepia_worker002_skin052.webp",
+        "fg_sepia_worker003_skin052.webp",
+        "fg_sepia_worker004_skin052.webp",
+        "fg_sepia_worker005_skin052.webp",
+        "fg_sepia_worker007_skin052.webp",
+        "fg_sepia_worker006_skin052.webp",
+        "fg_sepia_worker009_skin052.webp",
+        "fg_sepia_worker012_skin052.webp",
+        "fg_sepia_worker008_skin052.webp",
+        "fg_sepia_worker011_skin052.webp",
+        "fg_sepia_worker010_skin052.webp"
+      ]
+    },
+    "skin054": {
+      "ja": "スマイルデリバリー 水着",
+      "en": "All Smiles Deliverer Swimwear",
+      "files": [
+        "fg_sepia_worker001_skin054.webp",
+        "fg_sepia_worker002_skin054.webp",
+        "fg_sepia_worker003_skin054.webp",
+        "fg_sepia_worker004_skin054.webp",
+        "fg_sepia_worker005_skin054.webp",
+        "fg_sepia_worker007_skin054.webp",
+        "fg_sepia_worker006_skin054.webp",
+        "fg_sepia_worker009_skin054.webp",
+        "fg_sepia_worker012_skin054.webp",
+        "fg_sepia_worker008_skin054.webp",
+        "fg_sepia_worker011_skin054.webp",
+        "fg_sepia_worker010_skin054.webp"
+      ]
+    }
+  },
   "cardgang_diamond": {
     "skin001": {
       "ja": "通常",
@@ -4903,6 +5321,132 @@
         "fg_deckert011_skin019.webp",
         "fg_deckert002_skin019.webp"
       ]
+    },
+    "skin027": {
+      "ja": "Woof！雪に向かって突撃！ 荷物なし",
+      "en": "Dashin' Through the Snow, Woof, Woof! No Sack",
+      "files": [
+        "fg_deckert001_skin027.webp",
+        "fg_deckert002_skin027.webp",
+        "fg_deckert003_skin027.webp",
+        "fg_deckert004_skin027.webp",
+        "fg_deckert005_skin027.webp",
+        "fg_deckert007_skin027.webp",
+        "fg_deckert006_skin027.webp",
+        "fg_deckert009_skin027.webp",
+        "fg_deckert012_skin027.webp",
+        "fg_deckert008_skin027.webp",
+        "fg_deckert011_skin027.webp",
+        "fg_deckert010_skin027.webp"
+      ]
+    },
+    "skin028": {
+      "ja": "Woof！雪に向かって突撃！",
+      "en": "Dashin' Through the Snow, Woof, Woof!",
+      "files": [
+        "fg_deckert001_skin028.webp",
+        "fg_deckert002_skin028.webp",
+        "fg_deckert003_skin028.webp",
+        "fg_deckert004_skin028.webp",
+        "fg_deckert005_skin028.webp",
+        "fg_deckert007_skin028.webp",
+        "fg_deckert006_skin028.webp",
+        "fg_deckert009_skin028.webp",
+        "fg_deckert012_skin028.webp",
+        "fg_deckert008_skin028.webp",
+        "fg_deckert011_skin028.webp",
+        "fg_deckert010_skin028.webp"
+      ]
+    },
+    "skin029": {
+      "ja": "Woof！雪に向かって突撃！ マフラーなし",
+      "en": "Dashin' Through the Snow, Woof, Woof! No Scarf",
+      "files": [
+        "fg_deckert001_skin029.webp",
+        "fg_deckert002_skin029.webp",
+        "fg_deckert003_skin029.webp",
+        "fg_deckert004_skin029.webp",
+        "fg_deckert005_skin029.webp",
+        "fg_deckert007_skin029.webp",
+        "fg_deckert006_skin029.webp",
+        "fg_deckert009_skin029.webp",
+        "fg_deckert012_skin029.webp",
+        "fg_deckert008_skin029.webp",
+        "fg_deckert011_skin029.webp",
+        "fg_deckert010_skin029.webp"
+      ]
+    },
+    "skin030": {
+      "ja": "Woof！雪に向かって突撃！ 水着荷物なし",
+      "en": "Dashin' Through the Snow, Woof, Woof! Swimwear - No Sack",
+      "files": [
+        "fg_deckert001_skin030.webp",
+        "fg_deckert002_skin030.webp",
+        "fg_deckert003_skin030.webp",
+        "fg_deckert004_skin030.webp",
+        "fg_deckert005_skin030.webp",
+        "fg_deckert007_skin030.webp",
+        "fg_deckert006_skin030.webp",
+        "fg_deckert009_skin030.webp",
+        "fg_deckert012_skin030.webp",
+        "fg_deckert008_skin030.webp",
+        "fg_deckert011_skin030.webp",
+        "fg_deckert010_skin030.webp"
+      ]
+    },
+    "skin032": {
+      "ja": "Woof！雪に向かって突撃！ 水着",
+      "en": "Dashin' Through the Snow, Woof, Woof! Swimwear",
+      "files": [
+        "fg_deckert001_skin032.webp",
+        "fg_deckert002_skin032.webp",
+        "fg_deckert003_skin032.webp",
+        "fg_deckert004_skin032.webp",
+        "fg_deckert005_skin032.webp",
+        "fg_deckert007_skin032.webp",
+        "fg_deckert006_skin032.webp",
+        "fg_deckert009_skin032.webp",
+        "fg_deckert012_skin032.webp",
+        "fg_deckert008_skin032.webp",
+        "fg_deckert011_skin032.webp",
+        "fg_deckert010_skin032.webp"
+      ]
+    },
+    "skin034": {
+      "ja": "Woof！雪に向かって突撃！ 水着マフラーなし",
+      "en": "Dashin' Through the Snow, Woof, Woof! Swimwear - No Scarf",
+      "files": [
+        "fg_deckert001_skin034.webp",
+        "fg_deckert002_skin034.webp",
+        "fg_deckert003_skin034.webp",
+        "fg_deckert004_skin034.webp",
+        "fg_deckert005_skin034.webp",
+        "fg_deckert007_skin034.webp",
+        "fg_deckert006_skin034.webp",
+        "fg_deckert009_skin034.webp",
+        "fg_deckert012_skin034.webp",
+        "fg_deckert008_skin034.webp",
+        "fg_deckert011_skin034.webp",
+        "fg_deckert010_skin034.webp"
+      ]
+    },
+    "skin036": {
+      "ja": "Woof！雪に向かって突撃！ 水着ビキニのみ",
+      "en": "Dashin' Through the Snow, Woof, Woof! Swimwear - Bikini Only",
+      "files": [
+        "fg_deckert001_skin036.webp",
+        "fg_deckert002_skin036.webp",
+        "fg_deckert003_skin036.webp",
+        "fg_deckert004_skin036.webp",
+        "fg_deckert005_skin036.webp",
+        "fg_deckert007_skin036.webp",
+        "fg_deckert006_skin036.webp",
+        "fg_deckert009_skin036.webp",
+        "fg_deckert012_skin036.webp",
+        "fg_deckert008_skin036.webp",
+        "fg_deckert011_skin036.webp",
+        "fg_deckert010_skin036.webp"
+      ]
     }
   },
   "diesel": {
@@ -5107,6 +5651,24 @@
         "fg_dion008_skin050.webp",
         "fg_dion009_skin050.webp",
         "fg_dion010_skin050.webp"
+      ]
+    },
+    "skin054": {
+      "ja": "トレトレ倉庫のガバガバセキュリティ 水着",
+      "en": "Toretore Warehouse Lax Security Man Swimwear",
+      "files": [
+        "fg_dion001_skin054.webp",
+        "fg_dion002_skin054.webp",
+        "fg_dion003_skin054.webp",
+        "fg_dion004_skin054.webp",
+        "fg_dion005_skin054.webp",
+        "fg_dion007_skin054.webp",
+        "fg_dion006_skin054.webp",
+        "fg_dion012_skin054.webp",
+        "fg_dion011_skin054.webp",
+        "fg_dion008_skin054.webp",
+        "fg_dion009_skin054.webp",
+        "fg_dion010_skin054.webp"
       ]
     }
   },
@@ -9948,10 +10510,10 @@
         "fg_gymnos005_skin050.webp",
         "fg_gymnos007_skin050.webp",
         "fg_gymnos012_skin050.webp",
-        "fg_gymnos009_skin050.webp",
         "fg_gymnos008_skin050.webp",
         "fg_gymnos010_skin050.webp",
-        "fg_gymnos011_skin050.webp"
+        "fg_gymnos011_skin050.webp",
+        "fg_gymnos009_skin050.webp"
       ]
     },
     "skin051": {
@@ -9966,10 +10528,10 @@
         "fg_gymnos005_skin051.webp",
         "fg_gymnos007_skin051.webp",
         "fg_gymnos012_skin051.webp",
-        "fg_gymnos009_skin051.webp",
         "fg_gymnos008_skin051.webp",
         "fg_gymnos010_skin051.webp",
-        "fg_gymnos011_skin051.webp"
+        "fg_gymnos011_skin051.webp",
+        "fg_gymnos009_skin051.webp"
       ]
     }
   },
@@ -15898,7 +16460,7 @@
     },
     "skin050": {
       "ja": "オーロラの聖獣 オーラなし",
-      "en": "Auroran Sacred Beast No Aura",
+      "en": "Aurorean Sacred Beast No Aura",
       "files": [
         "fg_patty001_skin050.webp",
         "fg_patty002_skin050.webp",
@@ -15920,7 +16482,7 @@
     },
     "skin051": {
       "ja": "オーロラの聖獣 軍服",
-      "en": "Auroran Sacred Beast Uniform",
+      "en": "Aurorean Sacred Beast Uniform",
       "files": [
         "fg_patty001_skin051.webp",
         "fg_patty002_skin051.webp",
@@ -15942,7 +16504,7 @@
     },
     "skin052": {
       "ja": "オーロラの聖獣 水着",
-      "en": "Auroran Sacred Beast Swimwear",
+      "en": "Aurorean Sacred Beast Swimwear",
       "files": [
         "fg_patty001_skin052.webp",
         "fg_patty002_skin052.webp",
@@ -15964,7 +16526,7 @@
     },
     "skin055": {
       "ja": "オーロラの聖獣",
-      "en": "Auroran Sacred Beast",
+      "en": "Aurorean Sacred Beast",
       "files": [
         "fg_patty001_skin055.webp",
         "fg_patty002_skin055.webp",
@@ -23898,44 +24460,6 @@
         "fg_wilder016_skin057.webp",
         "fg_wilder017_skin057.webp",
         "fg_wilder018_skin057.webp"
-      ]
-    }
-  },
-  "sepia_worker": {
-    "skin001": {
-      "ja": "通常",
-      "en": "Standard",
-      "files": [
-        "fg_sepia_worker001_skin001.webp",
-        "fg_sepia_worker002_skin001.webp",
-        "fg_sepia_worker003_skin001.webp",
-        "fg_sepia_worker004_skin001.webp",
-        "fg_sepia_worker005_skin001.webp",
-        "fg_sepia_worker007_skin001.webp",
-        "fg_sepia_worker006_skin001.webp",
-        "fg_sepia_worker009_skin001.webp",
-        "fg_sepia_worker012_skin001.webp",
-        "fg_sepia_worker008_skin001.webp",
-        "fg_sepia_worker011_skin001.webp",
-        "fg_sepia_worker010_skin001.webp"
-      ]
-    },
-    "skin003": {
-      "ja": "水着",
-      "en": "Swimwear",
-      "files": [
-        "fg_sepia_worker001_skin003.webp",
-        "fg_sepia_worker002_skin003.webp",
-        "fg_sepia_worker003_skin003.webp",
-        "fg_sepia_worker004_skin003.webp",
-        "fg_sepia_worker005_skin003.webp",
-        "fg_sepia_worker007_skin003.webp",
-        "fg_sepia_worker006_skin003.webp",
-        "fg_sepia_worker009_skin003.webp",
-        "fg_sepia_worker012_skin003.webp",
-        "fg_sepia_worker008_skin003.webp",
-        "fg_sepia_worker011_skin003.webp",
-        "fg_sepia_worker010_skin003.webp"
       ]
     }
   },
